@@ -1,6 +1,6 @@
 [
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -24,7 +24,7 @@
   "hue": 300
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -48,7 +48,7 @@
   "hue": 337
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -72,815 +72,759 @@
   "hue": 14
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 1,
-  "sourceUrl": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/11/28/previsao-do-tempo-hoje-para-goiania-go-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+  "sourceUrl": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrxl-qKOLteTq8BZf5CCopRZxk8UlLjX178WcAsxDcHtBcCLgTqNafRqMDbyY",
-   "credit": "G1"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRaZldAE1meExVdHkARf2sAUSbYSfKIP5DJo2SK8VI7Cn7fdYNrPUkVfzpy_Y",
+   "credit": "The Guardian"
   },
   "t": {
    "pt": {
-    "name": "previsão do tempo hoje",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via G1."
+    "name": "aston villa",
+    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via The Guardian."
    },
    "en": {
-    "name": "previsão do tempo hoje",
-    "note": "Trending Google search (Brazil) — 100+ searches · via G1."
+    "name": "aston villa",
+    "note": "Trending Google search (Brazil) — 500+ searches · via The Guardian."
    },
    "es": {
-    "name": "previsão do tempo hoje",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía G1."
+    "name": "aston villa",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía The Guardian."
    }
   },
   "id": "tr4",
   "hue": 51
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 2,
-  "sourceUrl": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/11/27/dolar-bolsa-abertura-27-novembro-2026.ghtm",
+  "sourceUrl": "https://www1.folha.uol.com.br/folhinha/2026/11/ciclones-tornados-e-furacoes-vao-levar-a-sua-casa-embora.shtml",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrI9956C8ObWm1BJ3BI6PR0SCEKnV3-B0OC0ATo25LfWxUTvk3E-J6Turl_xc",
-   "credit": "UOL Economia"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC-xLBJlkNhmg37KL_zuIKpDzsce6jEpy6_w2mVuYACXswLKpInQFIGf4jPFM",
+   "credit": "Folha de S.Paulo"
   },
   "t": {
    "pt": {
-    "name": "valor do dolar hoje",
-    "note": "Busca em alta no Google (Brasil) — 10000+ buscas · via UOL Economia."
+    "name": "tornado",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Folha de S.Paulo."
    },
    "en": {
-    "name": "valor do dolar hoje",
-    "note": "Trending Google search (Brazil) — 10000+ searches · via UOL Economia."
+    "name": "tornado",
+    "note": "Trending Google search (Brazil) — 200+ searches · via Folha de S.Paulo."
    },
    "es": {
-    "name": "valor do dolar hoje",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 10000+ búsquedas · vía UOL Economia."
+    "name": "tornado",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Folha de S.Paulo."
    }
   },
   "id": "tr5",
   "hue": 88
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 3,
-  "sourceUrl": "https://engeplus.com.br/noticia/show-de-frei-gilson-tera-megaestrutura-para-receber-milhares-de-fieis-em-icara",
+  "sourceUrl": "https://www.goal.com/en-in/news/refereeing-surprise-over-al-ahli-s-penalty-against-al-nassr/blt0ee5c88a5ed06f37",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTv7n877WjemDmhdDo5j-Lmltan1Bs1uvjNdl3IV-tLBVCY7jiBvmUMg_f22RQ",
-   "credit": "Portal Engeplus"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2iHebQkZj8grzrEoUeGoNjDMyt-0Qp44zUoGrMA75LRbQ_wDBKEPSSZ3x9Xo",
+   "credit": "Goal.com"
   },
   "t": {
    "pt": {
-    "name": "frei gilson",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Portal Engeplus."
+    "name": "al ahli",
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via Goal.com."
    },
    "en": {
-    "name": "frei gilson",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Portal Engeplus."
+    "name": "al ahli",
+    "note": "Trending Google search (Brazil) — 100+ searches · via Goal.com."
    },
    "es": {
-    "name": "frei gilson",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Portal Engeplus."
+    "name": "al ahli",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía Goal.com."
    }
   },
   "id": "tr6",
   "hue": 125
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 4,
-  "sourceUrl": "https://istoedinheiro.com.br/resultado-mega-sena-3091-26-11-2026",
+  "sourceUrl": "https://extra.globo.com/economia/noticia/2026/11/caixa-lanca-titulo-de-capitalizacao-para-mulheres-com-premios-de-ate-r-2-milhoes-e-apoio-contra-a-violencia-de-genero.ghtml",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ360GWUieWcY13TIJoBBqrjaEXrZWK_JBqLlY2dl59hd1VoAXmMBezrOYQYU",
-   "credit": "ISTOÉ DINHEIRO"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBUv8NrGa0FuKRpAGJBGerzup7MkRJjXMBLYfxHi-t76UChlBDTrpfMLD9enE",
+   "credit": "Extra online"
   },
   "t": {
    "pt": {
-    "name": "loterias sorteio mega sena",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via ISTOÉ DINHEIRO."
+    "name": "título de capitalização",
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via Extra online."
    },
    "en": {
-    "name": "loterias sorteio mega sena",
-    "note": "Trending Google search (Brazil) — 500+ searches · via ISTOÉ DINHEIRO."
+    "name": "título de capitalização",
+    "note": "Trending Google search (Brazil) — 100+ searches · via Extra online."
    },
    "es": {
-    "name": "loterias sorteio mega sena",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía ISTOÉ DINHEIRO."
+    "name": "título de capitalização",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía Extra online."
    }
   },
   "id": "tr7",
   "hue": 162
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 5,
-  "sourceUrl": "https://www.daviscup.com/en/news/italy-semifinal-press-conference-musetti-vavassori",
+  "sourceUrl": "https://www.whoscored.com/news/FWRmfEDLjEWNrced-3TdSQ/show/cng112-20261128-elche-vs-atletico-madrid-confirmed-lineup-1795882947",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOSzM5Wu2WKmP3Tz5Lip7t610QcEJgdc6ScNGpD95Ck890gbN2QHYycT6E4Hs",
-   "credit": "Davis Cup"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3dKoVysVhXc8NBOFKWD7XSpxRabe6mzn-XJVeN7fP1aZNw-w907xxoa_Aq68",
+   "credit": "WhoScored.com"
   },
   "t": {
    "pt": {
-    "name": "cup",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via Davis Cup."
+    "name": "atletico madrid",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via WhoScored.com."
    },
    "en": {
-    "name": "cup",
-    "note": "Trending Google search (Brazil) — 100+ searches · via Davis Cup."
+    "name": "atletico madrid",
+    "note": "Trending Google search (Brazil) — 200+ searches · via WhoScored.com."
    },
    "es": {
-    "name": "cup",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía Davis Cup."
+    "name": "atletico madrid",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía WhoScored.com."
    }
   },
   "id": "tr8",
   "hue": 199
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 6,
-  "sourceUrl": "https://www.businessinsider.com/guides/deals/best-black-friday-video-doorbell-camera-deals-sale-2026-11-27",
+  "sourceUrl": "https://www.gazzetta.it/calcio/fantanews/28-11-2026/torino-lazio-le-formazioni-ufficiali-tutti-i-titolari.shtml",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWIqxnjKPwTMQlhYzX0L-xo7WqzUUI0MF-lCnmJAY4O0_Cv-j2QomqOMzhPUA",
-   "credit": "Business Insider"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzr1_89yQyKSuH-v40tEGV666vTUug0COtzZJ8Qz6hrAwVVYSLoTmU8IdNhI4",
+   "credit": "La Gazzetta dello Sport"
   },
   "t": {
    "pt": {
-    "name": "ring",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via Business Insider."
+    "name": "lazio",
+    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via La Gazzetta dello Sport."
    },
    "en": {
-    "name": "ring",
-    "note": "Trending Google search (Brazil) — 100+ searches · via Business Insider."
+    "name": "lazio",
+    "note": "Trending Google search (Brazil) — 1000+ searches · via La Gazzetta dello Sport."
    },
    "es": {
-    "name": "ring",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía Business Insider."
+    "name": "lazio",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía La Gazzetta dello Sport."
    }
   },
   "id": "tr9",
   "hue": 236
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 1,
-  "sourceUrl": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-november-28-1988/",
+  "region": "BR",
+  "rank": 7,
+  "sourceUrl": "https://www.oregonlive.com/tv/2026/11/watch-chicago-fire-vs-charlotte-fc-today-with-this-black-friday-streaming-deal.html",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEa5gGqbzlxCuoKeG_Swy0F8UbP2kaD6mieuiuEbz6lIybuNLvqvWJPLR8u40",
-   "credit": "CNET"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY3dgMpaSwDsQBY4x5XqMlWFBYjXOY1JcxHYyAz4Z3D68YSxDgjAbIc1kt5zs",
+   "credit": "OregonLive.com"
   },
   "t": {
    "pt": {
-    "name": "today wordle hints",
-    "note": "Busca em alta no Google (EUA) — 100+ buscas · via CNET."
+    "name": "charlotte fc x chicago fire",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via OregonLive.com."
    },
    "en": {
-    "name": "today wordle hints",
-    "note": "Trending Google search (US) — 100+ searches · via CNET."
+    "name": "charlotte fc x chicago fire",
+    "note": "Trending Google search (Brazil) — 200+ searches · via OregonLive.com."
    },
    "es": {
-    "name": "today wordle hints",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía CNET."
+    "name": "charlotte fc x chicago fire",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía OregonLive.com."
    }
   },
   "id": "tr10",
   "hue": 273
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 2,
-  "sourceUrl": "https://www.instagram.com/p/Df-A2Dmygse/",
+  "region": "BR",
+  "rank": 8,
+  "sourceUrl": "https://www.leedsunited.com/en/news/daniel-farke-names-unchanged-line-up-for-coventry-clash",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1jj6gQdvlOFvCvzeIxpwJ2rOElvQzSh0_gBAHJbzzmlTkn7BqhCeyG_oLlEM",
-   "credit": "Instagram"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbNwiz9yHcirG-tcTH2JowudOwv_bou8TnYkxMQsjAFwkBNgVZOfdTrRMZjqA",
+   "credit": "Leeds United"
   },
   "t": {
    "pt": {
-    "name": "demi lovato",
-    "note": "Busca em alta no Google (EUA) — 100+ buscas · via Instagram."
+    "name": "classificações de leeds x coventry city",
+    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via Leeds United."
    },
    "en": {
-    "name": "demi lovato",
-    "note": "Trending Google search (US) — 100+ searches · via Instagram."
+    "name": "classificações de leeds x coventry city",
+    "note": "Trending Google search (Brazil) — 2000+ searches · via Leeds United."
    },
    "es": {
-    "name": "demi lovato",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía Instagram."
+    "name": "classificações de leeds x coventry city",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía Leeds United."
    }
   },
   "id": "tr11",
   "hue": 310
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 3,
-  "sourceUrl": "https://www.forbes.com/sites/paultassi/2026/11/24/where-to-find-lucias-best-hairstyle-in-gta-6/",
+  "rank": 1,
+  "sourceUrl": "https://www.foxweather.com/extreme-weather/strong-magnitude-6-7-earthquake-strikes-far-east-russia",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx7OE0Gqrrqvp3cl9gQD5vIuNUdUbaXTYha4Ri5WyUroRGIUDEbSUqKdmWN3g",
-   "credit": "Forbes"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLEf--ZbNuJs06MnVBiqz0VYz7L4wY-GGhRelTSx4ftPWG2KQJ7VpcPEfHWqs",
+   "credit": "FOX Weather"
   },
   "t": {
    "pt": {
-    "name": "gta 6 fits",
-    "note": "Busca em alta no Google (EUA) — 100+ buscas · via Forbes."
+    "name": "earthquake",
+    "note": "Busca em alta no Google (EUA) — 100000+ buscas · via FOX Weather."
    },
    "en": {
-    "name": "gta 6 fits",
-    "note": "Trending Google search (US) — 100+ searches · via Forbes."
+    "name": "earthquake",
+    "note": "Trending Google search (US) — 100000+ searches · via FOX Weather."
    },
    "es": {
-    "name": "gta 6 fits",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía Forbes."
+    "name": "earthquake",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100000+ búsquedas · vía FOX Weather."
    }
   },
   "id": "tr12",
   "hue": 347
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 4,
-  "sourceUrl": "https://www.cbsnews.com/news/pregnant-prisoner-escapes-corrections-vehicle-new-mexico/",
+  "rank": 2,
+  "sourceUrl": "https://sports.yahoo.com/college-football/articles/ohio-state-michigan-rivalry-quarterback-120007884.html",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJIu2VFCB05hkyeS06kFDUVaLyCarCZZu2dSyz-O3rjEUFhtAie_ulixkzJa0",
-   "credit": "CBS News"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1vZHPtjZ9HWM37WvqrEsiJgHsJjjYQMTPfRqdTI4HSpeVuEZK6-kJ9H0SqLY",
+   "credit": "Yahoo Sports"
   },
   "t": {
    "pt": {
-    "name": "prisoners",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via CBS News."
+    "name": "troy smith",
+    "note": "Busca em alta no Google (EUA) — 5000+ buscas · via Yahoo Sports."
    },
    "en": {
-    "name": "prisoners",
-    "note": "Trending Google search (US) — 200+ searches · via CBS News."
+    "name": "troy smith",
+    "note": "Trending Google search (US) — 5000+ searches · via Yahoo Sports."
    },
    "es": {
-    "name": "prisoners",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía CBS News."
+    "name": "troy smith",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 5000+ búsquedas · vía Yahoo Sports."
    }
   },
   "id": "tr13",
   "hue": 24
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 5,
-  "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/",
+  "rank": 3,
+  "sourceUrl": "https://www.sanluisobispo.com/news/california/earthquakes/article318290610.html",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0awenYdhO4eAIsPFTY2xB9dWAsouwXWO9zhiLPY0N84A8oXk13fC-ftDxGgA",
-   "credit": "PC Gamer"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQONkpjTfdMl51gzYxgcAixZgfW6KY6sl_iLCKmLENwhBi9N_1pMoVri7Oef2k",
+   "credit": "San Luis Obispo Tribune"
   },
   "t": {
    "pt": {
-    "name": "ocelot jugular gta 6",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via PC Gamer."
+    "name": "earthquake california",
+    "note": "Busca em alta no Google (EUA) — 5000+ buscas · via San Luis Obispo Tribune."
    },
    "en": {
-    "name": "ocelot jugular gta 6",
-    "note": "Trending Google search (US) — 200+ searches · via PC Gamer."
+    "name": "earthquake california",
+    "note": "Trending Google search (US) — 5000+ searches · via San Luis Obispo Tribune."
    },
    "es": {
-    "name": "ocelot jugular gta 6",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía PC Gamer."
+    "name": "earthquake california",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 5000+ búsquedas · vía San Luis Obispo Tribune."
    }
   },
   "id": "tr14",
   "hue": 61
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 6,
-  "sourceUrl": "https://www.dailynews.com/2026/11/27/high-surf-advisory-in-place-for-malibu-and-los-angeles-county-beaches-until-early-saturday-evening/",
+  "rank": 4,
+  "sourceUrl": "https://www.modbee.com/news/california/earthquakes/article318289496.html",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQLuW1APacJ0AdjO2Oh9K3iPjmPeUv9CIYVhZ7cI8OwTlKOq0QcDVlrwEJsys",
-   "credit": "Los Angeles Daily News"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwCc5QYeDGhKsQsMTWYtXH2buDSBB7i-AGuJECpB5ks11XzV6VoySVbziLPQY",
+   "credit": "Modesto Bee"
   },
   "t": {
    "pt": {
-    "name": "beach hazards statement",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Los Angeles Daily News."
+    "name": "earthquake 5 minutes ago in los angeles",
+    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via Modesto Bee."
    },
    "en": {
-    "name": "beach hazards statement",
-    "note": "Trending Google search (US) — 200+ searches · via Los Angeles Daily News."
+    "name": "earthquake 5 minutes ago in los angeles",
+    "note": "Trending Google search (US) — 1000+ searches · via Modesto Bee."
    },
    "es": {
-    "name": "beach hazards statement",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Los Angeles Daily News."
+    "name": "earthquake 5 minutes ago in los angeles",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía Modesto Bee."
    }
   },
   "id": "tr15",
   "hue": 98
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 7,
-  "sourceUrl": "https://sports.yahoo.com/mens-college-basketball/articles/gonzaga-may-unlocking-best-version-193604789.html",
+  "region": "AR",
+  "rank": 1,
+  "sourceUrl": "https://caras.perfil.com/noticias/celebridades/mia-cambiaso-album-familiar.phtml",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSEAFZkVqSJ8R_BYkATg1a60wDx9gPG9KrWgP9sArzyDri8YgsiR8Qzdy2BPM",
-   "credit": "Yahoo Sports"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6ju7usSQeseaHiEq6nlHhaumQzqZLHO_4yPFmpbx9cY1RMuM6nJFUX-4UFfg",
+   "credit": "Caras"
   },
   "t": {
    "pt": {
-    "name": "xaivian lee",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Yahoo Sports."
+    "name": "adolfo cambiaso",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Caras."
    },
    "en": {
-    "name": "xaivian lee",
-    "note": "Trending Google search (US) — 200+ searches · via Yahoo Sports."
+    "name": "adolfo cambiaso",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Caras."
    },
    "es": {
-    "name": "xaivian lee",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Yahoo Sports."
+    "name": "adolfo cambiaso",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Caras."
    }
   },
   "id": "tr16",
   "hue": 135
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 8,
-  "sourceUrl": "https://alaskabeacon.com/2026/11/27/new-app-consolidates-alaska-tsunami-hazard-and-preparation-information/",
+  "region": "AR",
+  "rank": 2,
+  "sourceUrl": "https://www.footmercato.net/a379892905367046578-angers-le-president-ecarte-un-changement-dentraineur",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBlguD7HpK6lIJERdX5nF6Etq-aWjBUTkoyJW400FwGUXF_Cg70MVhlFfyfJY",
-   "credit": "Alaska Beacon"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr1yQkx8o03pfVvViz0tLmKvA5yF6BiF_RK-njFmwgkkKeHBgzTkiziXv1DKc",
+   "credit": "Foot Mercato"
   },
   "t": {
    "pt": {
-    "name": "alaska earthquake center",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Alaska Beacon."
+    "name": "angers - lens",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Foot Mercato."
    },
    "en": {
-    "name": "alaska earthquake center",
-    "note": "Trending Google search (US) — 200+ searches · via Alaska Beacon."
+    "name": "angers - lens",
+    "note": "Trending Google search (Argentina) — 100+ searches · via Foot Mercato."
    },
    "es": {
-    "name": "alaska earthquake center",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Alaska Beacon."
+    "name": "angers - lens",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Foot Mercato."
    }
   },
   "id": "tr17",
   "hue": 172
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 1,
-  "sourceUrl": "https://www.tycsports.com/automovilismo/f1-hora-y-donde-ver-en-vivo-la-clasificacion-de-colapinto-en-el-gp-de-qatar-id773102.html",
+  "rank": 3,
+  "sourceUrl": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRObxfbCsnxlmlnW_-I9C-YIsIlrdWmBBfTWlJ2j8klZ_oB6_gCKuKZ5IG8ToM",
-   "credit": "TyC Sports"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRaZldAE1meExVdHkARf2sAUSbYSfKIP5DJo2SK8VI7Cn7fdYNrPUkVfzpy_Y",
+   "credit": "The Guardian"
   },
   "t": {
    "pt": {
-    "name": "f1 colapinto",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via TyC Sports."
+    "name": "ipswich - aston villa",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via The Guardian."
    },
    "en": {
-    "name": "f1 colapinto",
-    "note": "Trending Google search (Argentina) — 200+ searches · via TyC Sports."
+    "name": "ipswich - aston villa",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via The Guardian."
    },
    "es": {
-    "name": "f1 colapinto",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía TyC Sports."
+    "name": "ipswich - aston villa",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía The Guardian."
    }
   },
   "id": "tr18",
   "hue": 209
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 2,
-  "sourceUrl": "https://www.minutouno.com/sociedad/cuando-llega-el-tormenton-que-bajara-la-temperatura-el-amba-luego-tres-dias-sofocante-calor-n6349880",
+  "rank": 4,
+  "sourceUrl": "https://www.bbc.com/sport/football/live/c61wr34wer8wt",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC4ubGPSNQI1NM5Gcin-eAEw6Fj6oKG5JNWHSIBxKLhgrkuWrRhYLdxHBfte4",
-   "credit": "MinutoUno"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+   "credit": "BBC"
   },
   "t": {
    "pt": {
-    "name": "meteorología",
-    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via MinutoUno."
+    "name": "posiciones de hamburgo s.v. contra bayern",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via BBC."
    },
    "en": {
-    "name": "meteorología",
-    "note": "Trending Google search (Argentina) — 500+ searches · via MinutoUno."
+    "name": "posiciones de hamburgo s.v. contra bayern",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via BBC."
    },
    "es": {
-    "name": "meteorología",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía MinutoUno."
+    "name": "posiciones de hamburgo s.v. contra bayern",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía BBC."
    }
   },
   "id": "tr19",
   "hue": 246
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 3,
-  "sourceUrl": "https://www.eltrecetv.com.ar/es-mi-sueno/2026/11/27/el-puma-rodriguez-freno-en-seco-a-joaquin-levinton-y-abel-pintos-en-es-mi-sueno-esto-es-un-concurso-de-canto/",
+  "rank": 5,
+  "sourceUrl": "https://www.gazzetta.it/Calcio/Serie-A/Torino/28-11-2026/torino-lazio-live-risultato-e-marcatori-diretta-serie-a.shtml",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsoDj1gyKSi1C8zInlqS7WppUI_my2BM-Smbp6FWc8GdubarqZHIzHTrAOV6M",
-   "credit": "eltrecetv"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpaMCKymrSAlF3xE3srahUD6mNJESrkjcyZg4F-1Rea9KCnq4nqlUY-T5vRhI",
+   "credit": "La Gazzetta dello Sport"
   },
   "t": {
    "pt": {
-    "name": "es mi sueño",
-    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via eltrecetv."
+    "name": "torino - lazio",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via La Gazzetta dello Sport."
    },
    "en": {
-    "name": "es mi sueño",
-    "note": "Trending Google search (Argentina) — 2000+ searches · via eltrecetv."
+    "name": "torino - lazio",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via La Gazzetta dello Sport."
    },
    "es": {
-    "name": "es mi sueño",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía eltrecetv."
+    "name": "torino - lazio",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía La Gazzetta dello Sport."
    }
   },
   "id": "tr20",
   "hue": 283
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 4,
-  "sourceUrl": "https://bolavip.com/en/soccer/inter-miami-out-of-2026-mls-cup-playoffs-how-many-titles-have-lionel-messi-and-cristiano-ronaldo-won-this-year",
+  "rank": 6,
+  "sourceUrl": "https://www.espn.com.ar/futbol/inglaterra/nota/_/id/17569941/manchester-united-brighton-premier-league-equipo-fecha-hora-tv-vivo",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQewP0txLaUOn5Y-HiYyBos8sFmBYjYlW4AvKB-OGVzOM0ATdgJALMl7u1UWOI",
-   "credit": "Bolavip US"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgA2RWitCksHcpUQ62izkw4AsLNV6LA6ObX1vBltzO9qY-CXoCwdoHRARd9r8",
+   "credit": "ESPN Argentina"
   },
   "t": {
    "pt": {
-    "name": "lionel messi",
-    "note": "Busca em alta no Google (Argentina) — 20000+ buscas · via Bolavip US."
+    "name": "united vs",
+    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via ESPN Argentina."
    },
    "en": {
-    "name": "lionel messi",
-    "note": "Trending Google search (Argentina) — 20000+ searches · via Bolavip US."
+    "name": "united vs",
+    "note": "Trending Google search (Argentina) — 500+ searches · via ESPN Argentina."
    },
    "es": {
-    "name": "lionel messi",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 20000+ búsquedas · vía Bolavip US."
+    "name": "united vs",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía ESPN Argentina."
    }
   },
   "id": "tr21",
   "hue": 320
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 5,
-  "sourceUrl": "https://pescare.com.ar/el-pesquero-mellino-i-se-hundio-en-el-puerto-de-mar-del-plata-la-burocracia-administrativa-otra-vez-a-flote/",
+  "rank": 7,
+  "sourceUrl": "https://www.espn.com.ar/rugby/nota/_/id/17572531/rugby-inglaterra-nueva-zelanda-all-blacks-vivo-nations-championship-resultado-horario",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBWZ6FVM_On2EOVHpo0Y8bNMQKYYgmi40vqWYiE54elJxgKgujsmkVDzJVTW4",
-   "credit": "Pescare"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdb1apapEBfD5iBb1qo-ByyZ8yRnwuwwd9lgIUyiXTcRiCovoan70Pc3fHDRg",
+   "credit": "ESPN Argentina"
   },
   "t": {
    "pt": {
-    "name": "barco pesquero",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Pescare."
+    "name": "inglaterra - nueva zelanda",
+    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via ESPN Argentina."
    },
    "en": {
-    "name": "barco pesquero",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Pescare."
+    "name": "inglaterra - nueva zelanda",
+    "note": "Trending Google search (Argentina) — 2000+ searches · via ESPN Argentina."
    },
    "es": {
-    "name": "barco pesquero",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Pescare."
+    "name": "inglaterra - nueva zelanda",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía ESPN Argentina."
    }
   },
   "id": "tr22",
   "hue": 357
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 6,
-  "sourceUrl": "https://www.infobae.com/teleshow/2026/11/28/el-reproche-de-dario-lopilato-a-mario-pergolini-por-burlarse-al-verlo-lesionado-y-con-muletas-es-increible/",
+  "region": "MX",
+  "rank": 1,
+  "sourceUrl": "https://www.foxweather.com/extreme-weather/strong-magnitude-6-7-earthquake-strikes-far-east-russia",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTICywJ9SHGvyJoOqvTxtVoIqEDFbToGSxpZr6KHlcqh0lDfcMA0HgYqwJi-8k",
-   "credit": "Infobae"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLEf--ZbNuJs06MnVBiqz0VYz7L4wY-GGhRelTSx4ftPWG2KQJ7VpcPEfHWqs",
+   "credit": "FOX Weather"
   },
   "t": {
    "pt": {
-    "name": "dario lopilato",
-    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via Infobae."
+    "name": "earthquake",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via FOX Weather."
    },
    "en": {
-    "name": "dario lopilato",
-    "note": "Trending Google search (Argentina) — 1000+ searches · via Infobae."
+    "name": "earthquake",
+    "note": "Trending Google search (Mexico) — 200+ searches · via FOX Weather."
    },
    "es": {
-    "name": "dario lopilato",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía Infobae."
+    "name": "earthquake",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía FOX Weather."
    }
   },
   "id": "tr23",
   "hue": 34
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 7,
-  "sourceUrl": "https://twaslnews1.twaslnews.com/8417522/",
+  "region": "MX",
+  "rank": 2,
+  "sourceUrl": "https://www.milenio.com/estados/alertan-frio-nieve-iztaccihuatl-popocatepetl-por-tormenta",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa9B-PCjg28LvZq3fFtnD_xhvBKIJk0bOa5i7Js9N0Exut1d006EJiqJd84_c",
-   "credit": "شبكة تواصل الإخبارية"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiaFm8QVMjxsVSJI5Fo0aFK_n4ET-J6BSKmFC67wAFz_8csh3T8MoAPM083sQ",
+   "credit": "MILENIO"
   },
   "t": {
    "pt": {
-    "name": "trail blazers - warriors",
-    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via شبكة تواصل الإخبارية."
+    "name": "nevado de toluca",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via MILENIO."
    },
    "en": {
-    "name": "trail blazers - warriors",
-    "note": "Trending Google search (Argentina) — 1000+ searches · via شبكة تواصل الإخبارية."
+    "name": "nevado de toluca",
+    "note": "Trending Google search (Mexico) — 200+ searches · via MILENIO."
    },
    "es": {
-    "name": "trail blazers - warriors",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía شبكة تواصل الإخبارية."
+    "name": "nevado de toluca",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía MILENIO."
    }
   },
   "id": "tr24",
   "hue": 71
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 1,
-  "sourceUrl": "https://www.nytimes.com/2026/11/25/movies/focker-in-law-review.html",
+  "rank": 3,
+  "sourceUrl": "https://www.eldiariodechihuahua.mx/local/2026/nov/28/reportan-fallas-en-la-app-para-votar-el-presupuesto-participativo-861723.html",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsszstR530I47kgHXZLfXbEpU0KsVTAvASN8xQxqsEfaDyRBKZjvAECZt7Uo4",
-   "credit": "The New York Times"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTebslvOyZt6uAdqVN3VjEWf_oPj2yzwHbQYF90ktQH8mqybbgIJonSsY2xUkM",
+   "credit": "El Diario de Chihuahua"
   },
   "t": {
    "pt": {
-    "name": "ariana grande",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via The New York Times."
+    "name": "chihuahua",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via El Diario de Chihuahua."
    },
    "en": {
-    "name": "ariana grande",
-    "note": "Trending Google search (Mexico) — 100+ searches · via The New York Times."
+    "name": "chihuahua",
+    "note": "Trending Google search (Mexico) — 100+ searches · via El Diario de Chihuahua."
    },
    "es": {
-    "name": "ariana grande",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía The New York Times."
+    "name": "chihuahua",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía El Diario de Chihuahua."
    }
   },
   "id": "tr25",
   "hue": 108
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 2,
-  "sourceUrl": "https://elpais.com/mexico/2026-11-27/la-cnte-echa-un-nuevo-pulso-al-gobierno-y-realiza-cortes-viales-en-oaxaca.html",
+  "rank": 4,
+  "sourceUrl": "https://www.foxsports.com/soccer/saudi-pro-league-al-ahli-saudi-vs-al-taawoun-fc-nov-28-2026-game-boxscore-1101084",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvFn9G92ioyDicRCVXGapoYY0QAghlJREqVbkpZXqKEZSiAPsf3PQ3bu9prd8",
-   "credit": "EL PAÍS"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_8iFQ7w_RrY67PKdUHymvklfXizbrwTsWnP5aB7-Le3iyEhxzfT6I7FZKKRI",
+   "credit": "FOX Sports"
   },
   "t": {
    "pt": {
-    "name": "sección 22 - cnte",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via EL PAÍS."
+    "name": "al-ahli saudi - al taawon",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via FOX Sports."
    },
    "en": {
-    "name": "sección 22 - cnte",
-    "note": "Trending Google search (Mexico) — 100+ searches · via EL PAÍS."
+    "name": "al-ahli saudi - al taawon",
+    "note": "Trending Google search (Mexico) — 200+ searches · via FOX Sports."
    },
    "es": {
-    "name": "sección 22 - cnte",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía EL PAÍS."
+    "name": "al-ahli saudi - al taawon",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía FOX Sports."
    }
   },
   "id": "tr26",
   "hue": 145
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 3,
-  "sourceUrl": "https://oem.com.mx/elsoldehermosillo/local/como-va-sonora-frente-al-frio-salud-reporta-cero-casos-de-hipotermia-e-intoxicacion-33340921",
+  "rank": 5,
+  "sourceUrl": "https://www.espn.com.mx/futbol/inglaterra/nota/_/id/17569941/manchester-united-brighton-premier-league-equipo-fecha-hora-tv-vivo",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDaBGPaOaX5VM-pGk8k9ht9qsCWlLbSd3CiRG7oYpi6Fa4lZ27K3JKYD1PdrM",
-   "credit": "El Sol de México"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSft9fi3l_-tvG3SDWDHftKBBMSW_e8c71NJ20_iyxPIPQYf0By-Nk030XpgSI",
+   "credit": "ESPN México"
   },
   "t": {
    "pt": {
-    "name": "hipotermia",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via El Sol de México."
+    "name": "premier league posiciones",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via ESPN México."
    },
    "en": {
-    "name": "hipotermia",
-    "note": "Trending Google search (Mexico) — 100+ searches · via El Sol de México."
+    "name": "premier league posiciones",
+    "note": "Trending Google search (Mexico) — 100+ searches · via ESPN México."
    },
    "es": {
-    "name": "hipotermia",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía El Sol de México."
+    "name": "premier league posiciones",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía ESPN México."
    }
   },
   "id": "tr27",
   "hue": 182
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 4,
-  "sourceUrl": "https://www.reforma.com/se-le-vuelve-a-zafar-la-cadera-a-alejandra-guzman/ar3323265",
+  "rank": 6,
+  "sourceUrl": "https://bolavip.com/en/soccer/lineups-for-psg-vs-lorient-today-in-2026-27-ligue-1-on-november-28",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5PH8xpF1VvIQSTVb7N-FT3FifWNwd8Xb5sPStgTfw-UMh9-9e2w98pJIaeI8",
-   "credit": "Reforma"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI4rQzndbAYW7vR4Wl30PvqjvCottcRdJAoy0MpTnBtA399q1oVoc_EuS3XA0",
+   "credit": "Bolavip US"
   },
   "t": {
    "pt": {
-    "name": "alejandra guzmán",
-    "note": "Busca em alta no Google (México) — 2000+ buscas · via Reforma."
+    "name": "psg vs lorient",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Bolavip US."
    },
    "en": {
-    "name": "alejandra guzmán",
-    "note": "Trending Google search (Mexico) — 2000+ searches · via Reforma."
+    "name": "psg vs lorient",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Bolavip US."
    },
    "es": {
-    "name": "alejandra guzmán",
-    "note": "Búsqueda en tendencia en Google (México) — 2000+ búsquedas · vía Reforma."
+    "name": "psg vs lorient",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Bolavip US."
    }
   },
   "id": "tr28",
   "hue": 219
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 5,
-  "sourceUrl": "https://www.nmas.com.mx/sociedad/programas-sociales/becas-aprovechamiento-edomex-2026-fechas-registro-apoyo-sor-juana-ines-de-la-cruz-8000/",
+  "rank": 7,
+  "sourceUrl": "https://www.destentor.nl/ga-eagles/live-kan-go-ahead-eagles-voor-een-stunt-zorgen-bij-psv-volg-het-hier~a4d68e05/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKyIPcOD1RlmAbxY0-ARK8qVynMg0ntqnFzwiCRT3PXRA-GcpE6DufwpT8xg0",
-   "credit": "N+"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ7PT1cabgg3FSVnMtlXw7SuWmPgnPeabDM88aQmtvbeTM-xijQyUkaGmu9IY",
+   "credit": "de Stentor"
   },
   "t": {
    "pt": {
-    "name": "beca sor juana ines de la cruz 2026",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via N+."
+    "name": "psv - go ahead eagles",
+    "note": "Busca em alta no Google (México) — 500+ buscas · via de Stentor."
    },
    "en": {
-    "name": "beca sor juana ines de la cruz 2026",
-    "note": "Trending Google search (Mexico) — 200+ searches · via N+."
+    "name": "psv - go ahead eagles",
+    "note": "Trending Google search (Mexico) — 500+ searches · via de Stentor."
    },
    "es": {
-    "name": "beca sor juana ines de la cruz 2026",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía N+."
+    "name": "psv - go ahead eagles",
+    "note": "Búsqueda en tendencia en Google (México) — 500+ búsquedas · vía de Stentor."
    }
   },
   "id": "tr29",
   "hue": 256
  },
  {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 6,
-  "sourceUrl": "https://www.sinembargo.mx/4910939/como-fue-la-historica-nevada-de-1967-en-la-cdmx-y-que-probabilidad-tiene-de-repetirse/",
-  "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEcdf4qqZDK3xqFdtxAox8QYU9zRGAGW9KQMSC0uDlaxQKHG-OMMxmPTnBvlA",
-   "credit": "Sin Embargo"
-  },
-  "t": {
-   "pt": {
-    "name": "nevada de la ciudad de méxico de 1967",
-    "note": "Busca em alta no Google (México) — 1000+ buscas · via Sin Embargo."
-   },
-   "en": {
-    "name": "nevada de la ciudad de méxico de 1967",
-    "note": "Trending Google search (Mexico) — 1000+ searches · via Sin Embargo."
-   },
-   "es": {
-    "name": "nevada de la ciudad de méxico de 1967",
-    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía Sin Embargo."
-   }
-  },
-  "id": "tr30",
-  "hue": 293
- },
- {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 7,
-  "sourceUrl": "https://www.informador.mx/jalisco/clima-en-puerto-vallarta-hoy-el-pronostico-para-el-viernes-27-de-noviembre-de-2026-20261127-0016.html",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTEPZ47gMgmN3o3zBcZ_-D3jF0Fp_fCtOIzJ6yhd5wNV4fAaLtjAv_ntqgSXQ",
-   "credit": "El Informador"
-  },
-  "t": {
-   "pt": {
-    "name": "clima puerto vallarta",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via El Informador."
-   },
-   "en": {
-    "name": "clima puerto vallarta",
-    "note": "Trending Google search (Mexico) — 100+ searches · via El Informador."
-   },
-   "es": {
-    "name": "clima puerto vallarta",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía El Informador."
-   }
-  },
-  "id": "tr31",
-  "hue": 330
- },
- {
-  "collectedAt": "2026-11-28T08:08:07.077Z",
+  "collectedAt": "2026-11-28T17:40:25.137Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
   "rank": 8,
-  "sourceUrl": "https://www.reforma.com/asesinan-a-balazos-a-regidor-pevemista-de-culiacan/ar3323326",
+  "sourceUrl": "https://sports.yahoo.com/soccer/articles/mainz-complete-dramatic-turnaround-against-162800851.html",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmU7f_3vdTfcGndZWsrH8gPcAp1Usy9I8yBqcfc8hlk7JSfF-Blp3wc17Kdxo",
-   "credit": "Reforma"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbDXJU2bfWzzNlEQRzrM7gD6i1oP0GN3nYSwdmFV8HKePVYNvxAyRMcfo2I9c",
+   "credit": "Yahoo Sports"
   },
   "t": {
    "pt": {
-    "name": "julio cesar osuna chaidez",
-    "note": "Busca em alta no Google (México) — 500+ buscas · via Reforma."
+    "name": "posiciones de mainz 05 contra union berlin",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via Yahoo Sports."
    },
    "en": {
-    "name": "julio cesar osuna chaidez",
-    "note": "Trending Google search (Mexico) — 500+ searches · via Reforma."
+    "name": "posiciones de mainz 05 contra union berlin",
+    "note": "Trending Google search (Mexico) — 200+ searches · via Yahoo Sports."
    },
    "es": {
-    "name": "julio cesar osuna chaidez",
-    "note": "Búsqueda en tendencia en Google (México) — 500+ búsquedas · vía Reforma."
+    "name": "posiciones de mainz 05 contra union berlin",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Yahoo Sports."
    }
   },
-  "id": "tr32",
-  "hue": 7
+  "id": "tr30",
+  "hue": 293
  }
 ]
