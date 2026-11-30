@@ -1,6 +1,6 @@
 [
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -24,7 +24,7 @@
   "hue": 300
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -32,15 +32,15 @@
   "sourceUrl": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en?countryCode=BR&period=7",
   "t": {
    "pt": {
-    "name": "#thanksgiving",
+    "name": "#mylivejourney",
     "note": "Hashtag em alta no TikTok (global) — #2 na semana."
    },
    "en": {
-    "name": "#thanksgiving",
+    "name": "#mylivejourney",
     "note": "Trending TikTok hashtag (global) — #2 this week."
    },
    "es": {
-    "name": "#thanksgiving",
+    "name": "#mylivejourney",
     "note": "Hashtag en tendencia en TikTok (global) — #2 de la semana."
    }
   },
@@ -48,7 +48,7 @@
   "hue": 337
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -56,15 +56,15 @@
   "sourceUrl": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en?countryCode=BR&period=7",
   "t": {
    "pt": {
-    "name": "#mylivejourney",
+    "name": "#thanksgiving",
     "note": "Hashtag em alta no TikTok (global) — #3 na semana."
    },
    "en": {
-    "name": "#mylivejourney",
+    "name": "#thanksgiving",
     "note": "Trending TikTok hashtag (global) — #3 this week."
    },
    "es": {
-    "name": "#mylivejourney",
+    "name": "#thanksgiving",
     "note": "Hashtag en tendencia en TikTok (global) — #3 de la semana."
    }
   },
@@ -72,815 +72,731 @@
   "hue": 14
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 1,
-  "sourceUrl": "https://www.houstontexans.com/news/texans-vs-ravens-by-the-numbers-can-houston-finally-beat-baltimore-at-reliant-stadium",
+  "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/29/corinthians-e-santos-estreiam-na-copa-paulista-f-veja-tabela.ghtm",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGfBmda5rJCtn735rd3s_VpCNBL2S3l1j2SmiavhKd88edzlMkrogIaZM_w4g",
-   "credit": "Houston Texans"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrGtT7q4hsKxgBvadBp59kEd8K2JhA9mvBemyIVJ0tVkwnaV5e7IrH7i_N8Wg",
+   "credit": "UOL"
   },
   "t": {
    "pt": {
-    "name": "texans x ravens",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Houston Texans."
+    "name": "corinthians tabela",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via UOL."
    },
    "en": {
-    "name": "texans x ravens",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Houston Texans."
+    "name": "corinthians tabela",
+    "note": "Trending Google search (Brazil) — 200+ searches · via UOL."
    },
    "es": {
-    "name": "texans x ravens",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Houston Texans."
+    "name": "corinthians tabela",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía UOL."
    }
   },
   "id": "tr4",
   "hue": 51
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 2,
-  "sourceUrl": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-standard-liege-v-club-brugge/blt4a0a9928b8bfdbbe",
+  "sourceUrl": "https://www.49ers.com/news/greenlaw-returns-evans-active-vs-seahawks-inactives-week-12-seavssf",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq-ekdirq2JtvUwD9zgWLi2S6lu5kpRMsDrMNG9MH5Vk_7fEoCrPpUjk8uUSQ",
-   "credit": "Goal.com"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjujCuYxVcjV8qwtNvGCvyZopF0JYYwhqTRcqP2n7BXCd8MPKrTvlF5Gu9Tow",
+   "credit": "49ers.com"
   },
   "t": {
    "pt": {
-    "name": "standard liège x club brugge",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Goal.com."
+    "name": "mac jones",
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via 49ers.com."
    },
    "en": {
-    "name": "standard liège x club brugge",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Goal.com."
+    "name": "mac jones",
+    "note": "Trending Google search (Brazil) — 100+ searches · via 49ers.com."
    },
    "es": {
-    "name": "standard liège x club brugge",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Goal.com."
+    "name": "mac jones",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía 49ers.com."
    }
   },
   "id": "tr5",
   "hue": 88
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 3,
-  "sourceUrl": "https://www.gazzetta.it/Formula-1/29-11-2026/live-f1-qatar-la-diretta-della-gara.shtml",
+  "sourceUrl": "https://www.supervasco.com/noticias/loide-augusto-ja-tem-duas-assistencias-em-seu-retorno-ao-vasco-460851.html",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_E09fxvDj7hmk49fPiZEEhtTMJbMWFw1neSvDG_xiyUDBBo4xXwM49ye41bY",
-   "credit": "La Gazzetta dello Sport"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAItJTTZZZTp_P0QAvl26rDlPSjVHglIbStGMVMHFyBEzy5KeqWFNuoOU2sfA",
+   "credit": "SuperVasco"
   },
   "t": {
    "pt": {
-    "name": "antonelli",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via La Gazzetta dello Sport."
+    "name": "loide augusto",
+    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via SuperVasco."
    },
    "en": {
-    "name": "antonelli",
-    "note": "Trending Google search (Brazil) — 100+ searches · via La Gazzetta dello Sport."
+    "name": "loide augusto",
+    "note": "Trending Google search (Brazil) — 500+ searches · via SuperVasco."
    },
    "es": {
-    "name": "antonelli",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía La Gazzetta dello Sport."
+    "name": "loide augusto",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía SuperVasco."
    }
   },
   "id": "tr6",
   "hue": 125
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 4,
-  "sourceUrl": "https://onefootball.com/de/wetten/tipps/borussia-dortmund-vs-bayer-leverkusen-29-11-2026",
+  "sourceUrl": "https://vogue.globo.com/celebridades/noticia/2026/11/nicolas-prattes-emociona-ao-homenagear-zoe-em-aniversario-de-oito-anos-por-voce-que-eu-mudaria-a-minha-vida-inteira.ghtml",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1c6XBCcPZl0dEgfy5610G5bAk7kCCewzXvKfiAzX6AHqtUcjBK_FdrgRJuZs",
-   "credit": "OneFootball"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTju15jzFnC1c_j0t6rNhVey92eUp95gOMdHahw5HIjkOcHlE-hml9reMrt7L0",
+   "credit": "Globo"
   },
   "t": {
    "pt": {
-    "name": "borussia x leverkusen",
-    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via OneFootball."
+    "name": "nicolas prattes",
+    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via Globo."
    },
    "en": {
-    "name": "borussia x leverkusen",
-    "note": "Trending Google search (Brazil) — 2000+ searches · via OneFootball."
+    "name": "nicolas prattes",
+    "note": "Trending Google search (Brazil) — 2000+ searches · via Globo."
    },
    "es": {
-    "name": "borussia x leverkusen",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía OneFootball."
+    "name": "nicolas prattes",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía Globo."
    }
   },
   "id": "tr7",
   "hue": 162
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 5,
-  "sourceUrl": "https://www.ole.com.ar/futbol-internacional/inglaterra/enzofernandez-gol-manchestercity-arsenal-premierleague_0_vK5F0nXHOx.html",
+  "sourceUrl": "https://m.dongqiudi.com/en/news/290064",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiEs3SYqzl399dzAbpKFQV_9QjS95GcqqxDkBYtsIKTYvADbSpdjQxqGE-FVM",
-   "credit": "Olé"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaZhwJiv43FUtgpowVMbTqzpjGHu0v6Evn7f1H5hMe6ebcLD8nPq9YYdHghl0",
+   "credit": "懂球帝"
   },
   "t": {
    "pt": {
-    "name": "enzo fernández",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Olé."
+    "name": "classificações de universidad católica x huachipato",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via 懂球帝."
    },
    "en": {
-    "name": "enzo fernández",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Olé."
+    "name": "classificações de universidad católica x huachipato",
+    "note": "Trending Google search (Brazil) — 200+ searches · via 懂球帝."
    },
    "es": {
-    "name": "enzo fernández",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Olé."
+    "name": "classificações de universidad católica x huachipato",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía 懂球帝."
    }
   },
   "id": "tr8",
   "hue": 199
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 6,
-  "sourceUrl": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/11/28/palmeiras-vence-estudiantes-1-0-e-conquista-sua-quarta-libertadores-clraaaam.htm",
+  "sourceUrl": "https://www.cartacapital.com.br/esporte/zagueiro-do-cruzeiro-reage-a-suposto-interesse-do-vasco-loucura/",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7qcbUtni4-fiuhGfZPgk1NkQCl8LiPE88qqJdA6kuCwabRGVcQ3bfy5ALFWw",
-   "credit": "UOL Notícias"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmSzLQB1fJJUF7G1xuk-SFzL5VGfUr5C8C1ylx1psTrFoVLhJnAT-1gVjQGsw",
+   "credit": "CartaCapital"
   },
   "t": {
    "pt": {
-    "name": "kimi antonelli",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via UOL Notícias."
+    "name": "fabrício bruno",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via CartaCapital."
    },
    "en": {
-    "name": "kimi antonelli",
-    "note": "Trending Google search (Brazil) — 500+ searches · via UOL Notícias."
+    "name": "fabrício bruno",
+    "note": "Trending Google search (Brazil) — 200+ searches · via CartaCapital."
    },
    "es": {
-    "name": "kimi antonelli",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía UOL Notícias."
+    "name": "fabrício bruno",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía CartaCapital."
    }
   },
   "id": "tr9",
   "hue": 236
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "BR",
-  "rank": 7,
-  "sourceUrl": "https://www.bbc.com/sport/football/live/cm5y1p6pyxv0t",
+  "region": "US",
+  "rank": 1,
+  "sourceUrl": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-seahawks-have-no-intention-to-bench-sam-darnold-for-drew-lock",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLEf6V6nTeREHXm9Z3XzXJjPswPlrfwc6T2VcnaDOf8qeOwAx19jvxMxcwUyw",
-   "credit": "BBC"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOIla4U5X3ry3tGMXItEjQfocBmR65CfNRksi3A3iN0Cobez51LYlWb8DFxVM",
+   "credit": "NBC Sports"
   },
   "t": {
    "pt": {
-    "name": "la liga",
-    "note": "Busca em alta no Google (Brasil) — 10000+ buscas · via BBC."
+    "name": "sam darnold",
+    "note": "Busca em alta no Google (EUA) — 5000+ buscas · via NBC Sports."
    },
    "en": {
-    "name": "la liga",
-    "note": "Trending Google search (Brazil) — 10000+ searches · via BBC."
+    "name": "sam darnold",
+    "note": "Trending Google search (US) — 5000+ searches · via NBC Sports."
    },
    "es": {
-    "name": "la liga",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 10000+ búsquedas · vía BBC."
+    "name": "sam darnold",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 5000+ búsquedas · vía NBC Sports."
    }
   },
   "id": "tr10",
   "hue": 273
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "BR",
-  "rank": 8,
-  "sourceUrl": "https://www.thetennisgazette.com/news/lleyton-hewitt-picks-the-hardest-player-to-beat-out-of-roger-federer-rafael-nadal-and-novak-djokovic/",
+  "region": "US",
+  "rank": 2,
+  "sourceUrl": "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/11/29/deebo-samuel-injury-49ers-lose-most-productive-wr-vs-seahawks/93011621007/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStKXdMNQGHQF0bC7s4aEuzQtvVnCk4Oz8Z6trHcaxQ3sCLvIsqiwCEj683qkw",
-   "credit": "The Tennis Gazette"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXCPeCQ1gJpA4qC2VuFOaz2zl5xyEwv75ChA84L-9H_QVyqUZhLRRrp4RuTtU",
+   "credit": "Niners Wire"
   },
   "t": {
    "pt": {
-    "name": "novak djokovic",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via The Tennis Gazette."
+    "name": "deebo samuel injury",
+    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via Niners Wire."
    },
    "en": {
-    "name": "novak djokovic",
-    "note": "Trending Google search (Brazil) — 500+ searches · via The Tennis Gazette."
+    "name": "deebo samuel injury",
+    "note": "Trending Google search (US) — 2000+ searches · via Niners Wire."
    },
    "es": {
-    "name": "novak djokovic",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía The Tennis Gazette."
+    "name": "deebo samuel injury",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía Niners Wire."
    }
   },
   "id": "tr11",
   "hue": 310
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 1,
-  "sourceUrl": "https://bleacherreport.com/articles/25538006-harrison-butkers-future-addressed-andy-reid-after-chiefs-kicker-misses-8th-fg-nfl-season",
+  "rank": 3,
+  "sourceUrl": "https://www.espn.com/nfl/story/_/id/50624170/sources-commanders-eye-week-14-brandon-aiyuk-debut",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXYSXt6Kb5kAWRgAIwvnrfPom_7zGxtr_zRjbR_356DLbo7GqD3jk4KWD-9Fk",
-   "credit": "Bleacher Report"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQs4yLpoZYMdbl8tIjmqdqGYQ4MFkOUF8_Eg9VG4TOxda4idTHZ259g_MWHkZk",
+   "credit": "ESPN"
   },
   "t": {
    "pt": {
-    "name": "justin tucker",
-    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via Bleacher Report."
+    "name": "commanders schedule",
+    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via ESPN."
    },
    "en": {
-    "name": "justin tucker",
-    "note": "Trending Google search (US) — 1000+ searches · via Bleacher Report."
+    "name": "commanders schedule",
+    "note": "Trending Google search (US) — 2000+ searches · via ESPN."
    },
    "es": {
-    "name": "justin tucker",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía Bleacher Report."
+    "name": "commanders schedule",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía ESPN."
    }
   },
   "id": "tr12",
   "hue": 347
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 2,
-  "sourceUrl": "https://www.bayer04.de/en-us/news/bundesliga/matchday-news-attacking-flair-meets-defensive-bulwark",
+  "rank": 4,
+  "sourceUrl": "https://www.nfl.com/videos/trey-mcbride-s-10-yard-reception-moves-cardinals-into-commanders-territory",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSCl8q9SFnkwwXPvhhpFswKd9XC7eoSdVJC7FVnPO_TUARz9oKtMQz7RAm86s",
-   "credit": "Bayer04.de"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4sU5y9O9z_ewganVdy7mHFittBLt8FsazqzhQzALYxGuBFzakV1lSGsvA4No",
+   "credit": "NFL.com"
   },
   "t": {
    "pt": {
-    "name": "dortmund vs leverkusen",
-    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via Bayer04.de."
+    "name": "trey mcbride",
+    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via NFL.com."
    },
    "en": {
-    "name": "dortmund vs leverkusen",
-    "note": "Trending Google search (US) — 2000+ searches · via Bayer04.de."
+    "name": "trey mcbride",
+    "note": "Trending Google search (US) — 2000+ searches · via NFL.com."
    },
    "es": {
-    "name": "dortmund vs leverkusen",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía Bayer04.de."
+    "name": "trey mcbride",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía NFL.com."
    }
   },
   "id": "tr13",
   "hue": 24
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 3,
-  "sourceUrl": "https://www.today.com/pets/dylan-dreyer-mourns-loss-dog-bosco-rcna611768",
+  "rank": 5,
+  "sourceUrl": "https://www.thenewstribune.com/sports/article318281873.html",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE-eY0d4-BQWVLKyCFpAvvhsbGdebjFzr4RU8mMIGDDUd3tPfy5g3dWT9b_qQ",
-   "credit": "TODAY.com"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfCPuXAnG_bCx3wSSDKd5FliLTPlOhKAmzZYYgT0NfhR1c35Ijl1W8V0YHIbA",
+   "credit": "Tacoma News Tribune"
   },
   "t": {
    "pt": {
-    "name": "dylan dreyer",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via TODAY.com."
+    "name": "demarcus lawrence",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Tacoma News Tribune."
    },
    "en": {
-    "name": "dylan dreyer",
-    "note": "Trending Google search (US) — 500+ searches · via TODAY.com."
+    "name": "demarcus lawrence",
+    "note": "Trending Google search (US) — 500+ searches · via Tacoma News Tribune."
    },
    "es": {
-    "name": "dylan dreyer",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía TODAY.com."
+    "name": "demarcus lawrence",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Tacoma News Tribune."
    }
   },
   "id": "tr14",
   "hue": 61
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 4,
-  "sourceUrl": "https://gocards.com/news/2026/11/28/womens-basketball-no-3-cardinals-close-weekend-with-etsu",
+  "rank": 6,
+  "sourceUrl": "https://people.com/olivia-culpo-christian-mccaffrey-embrace-fun-parenting-duties-on-thanksgiving-12282942",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRZf-DxrAm4sT2WrtQLraistWmuy_-eziEwhTsgetmaRL_DDtmsNiVVksLUPM",
-   "credit": "gocards.com"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSURVQLbCbqM0h-5R2kc8sW7qT0C61nJmWoCtMFWy1cmyRBDxZZXr22KIo-rYQ",
+   "credit": "People.com"
   },
   "t": {
    "pt": {
-    "name": "east tn state vs louisville",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via gocards.com."
+    "name": "olivia culpo",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via People.com."
    },
    "en": {
-    "name": "east tn state vs louisville",
-    "note": "Trending Google search (US) — 200+ searches · via gocards.com."
+    "name": "olivia culpo",
+    "note": "Trending Google search (US) — 500+ searches · via People.com."
    },
    "es": {
-    "name": "east tn state vs louisville",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía gocards.com."
+    "name": "olivia culpo",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía People.com."
    }
   },
   "id": "tr15",
   "hue": 98
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 5,
-  "sourceUrl": "https://www.cnn.com/cnn-underscored/deals/nintendo-switch-cyber-monday-deals-2026-11-29",
+  "rank": 7,
+  "sourceUrl": "https://www.mensjournal.com/news/christian-mccaffrey-wife-olivia-culpo-sports-illustrated-swimsuit-photos",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5U5VoclHfvCeqhtFDoRo-i_koGX_jZ0Cens2N1IzB87dnWrkHBcZlP8TJeNI",
-   "credit": "CNN"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ90dUBpda5-t6ZRWTF-ZTnwDWX69aVYkirnzCccPlTOZSzCoRgUxr0PwuDCGU",
+   "credit": "Men&apos;s Journal"
   },
   "t": {
    "pt": {
-    "name": "nintendo switch cyber monday deals",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via CNN."
+    "name": "christian mccaffrey wife",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Men&apos;s Journal."
    },
    "en": {
-    "name": "nintendo switch cyber monday deals",
-    "note": "Trending Google search (US) — 500+ searches · via CNN."
+    "name": "christian mccaffrey wife",
+    "note": "Trending Google search (US) — 500+ searches · via Men&apos;s Journal."
    },
    "es": {
-    "name": "nintendo switch cyber monday deals",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía CNN."
+    "name": "christian mccaffrey wife",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Men&apos;s Journal."
    }
   },
   "id": "tr16",
   "hue": 135
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 6,
-  "sourceUrl": "https://247sports.com/nfl/cleveland-browns/article/browns-get-bad-injury-news-on-thanksgiving-before-raiders-game-293362453/",
+  "rank": 8,
+  "sourceUrl": "https://www.espn.com/college-football/game/_/gameId/401860926/boise-st-colorado-st",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4hevoYVmWekNv8w1mv9ueRVxE2BdhRJihTlz2YaluI_GU3tJgi_NdaZF8cOU",
-   "credit": "247Sports"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIOHJLBoi2ZaAH5WxKbQ2wAnwqOG648Y5suE2CX_mqbHkO6q9Xt1oiA9au3Tk",
+   "credit": "ESPN"
   },
   "t": {
    "pt": {
-    "name": "denzel boston",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via 247Sports."
+    "name": "49",
+    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via ESPN."
    },
    "en": {
-    "name": "denzel boston",
-    "note": "Trending Google search (US) — 500+ searches · via 247Sports."
+    "name": "49",
+    "note": "Trending Google search (US) — 1000+ searches · via ESPN."
    },
    "es": {
-    "name": "denzel boston",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía 247Sports."
+    "name": "49",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía ESPN."
    }
   },
   "id": "tr17",
   "hue": 172
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 1,
-  "sourceUrl": "https://www.clarin.com/deportes/rosario-central-vs-barracas-central-vivo-hora-formaciones-ver-cuartos-final-torneo-clausura_0_PhSSNQ0ija.html",
+  "sourceUrl": "https://www.tiempodesanjuan.com/deportes/en-vivo-a-todo-o-nada-en-mendoza-desamparados-busca-la-gloria-ante-pacifico-para-quedar-a-un-paso-del-ascenso_1795955037",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyP8oCK6JrZFvxKIuBlt3So9vei0ro7ZmLm4IUOFnm8cwp5L9cYZUlygqAAyE",
-   "credit": "Clarin.com"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnt9T2sNRbdX8HLV-E-eaZhYPwq2QOUkK3sFrjA-hOrkg0-UWoBYuU5D0xSP0",
+   "credit": "Tiempo de San Juan"
   },
   "t": {
    "pt": {
-    "name": "rosario central vs barracas central",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Clarin.com."
+    "name": "pacifico vs desamparados",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via Tiempo de San Juan."
    },
    "en": {
-    "name": "rosario central vs barracas central",
-    "note": "Trending Google search (Argentina) — 200+ searches · via Clarin.com."
+    "name": "pacifico vs desamparados",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via Tiempo de San Juan."
    },
    "es": {
-    "name": "rosario central vs barracas central",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Clarin.com."
+    "name": "pacifico vs desamparados",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía Tiempo de San Juan."
    }
   },
   "id": "tr18",
   "hue": 209
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 2,
-  "sourceUrl": "https://www.labrujula24.com/notas/2026/11/29/odisea-en-aeroparque-un-vuelo-de-aerolineas-argentinas-llego-a-bahia-con-mas-de-13-horas-de-demora-n533242/",
+  "sourceUrl": "https://www.espn.com.ar/futbol/colombia/nota/_/id/17576914/medellin-vs-once-caldas-liga-betplay-equipo-fecha-hora-tv-en-vivo",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT85oYfwnhxKq7GbcDIVRetPG12QVIfplKHxHp8Ennl9vI1kDNMrDg99wkKi6Q",
-   "credit": "La Brújula 24"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqlkJdRdqq-VMDklS-TRt8xMNe0_QyP1y7-KinLXOR0rDHgfATO3i2TIjopOg",
+   "credit": "ESPN Argentina"
   },
   "t": {
    "pt": {
-    "name": "aerolíneas argentinas",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via La Brújula 24."
+    "name": "medellín - once caldas",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via ESPN Argentina."
    },
    "en": {
-    "name": "aerolíneas argentinas",
-    "note": "Trending Google search (Argentina) — 200+ searches · via La Brújula 24."
+    "name": "medellín - once caldas",
+    "note": "Trending Google search (Argentina) — 100+ searches · via ESPN Argentina."
    },
    "es": {
-    "name": "aerolíneas argentinas",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía La Brújula 24."
+    "name": "medellín - once caldas",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía ESPN Argentina."
    }
   },
   "id": "tr19",
   "hue": 246
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 3,
-  "sourceUrl": "https://www.ruhrnachrichten.de/bvb/borussia-dortmund-kader-topspiel-leverkusen-kurzfristiger-ausfall-kovac-elf-w1279914-2002317369/",
+  "sourceUrl": "https://www.clarin.com/sociedad/detectaron-caso-sarampion-hombre-volvio-viaje-mexico-buscan-contactos-estrechos_0_E8V9SvtbMt.html",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA5GCuKN_uQOHpGSplOWy2F31nauY8Tb0C_VhW7SQtzPnCfvI0972GicLteq8",
-   "credit": "Ruhr Nachrichten"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVc1sjb66XV7uHiQlUZbe8FW2cWEicuG90f47SkytDeEP2vyBQ5hRRPUFxKuI",
+   "credit": "Clarin.com"
   },
   "t": {
    "pt": {
-    "name": "dortmund - leverkusen",
-    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via Ruhr Nachrichten."
+    "name": "sarampión",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Clarin.com."
    },
    "en": {
-    "name": "dortmund - leverkusen",
-    "note": "Trending Google search (Argentina) — 500+ searches · via Ruhr Nachrichten."
+    "name": "sarampión",
+    "note": "Trending Google search (Argentina) — 100+ searches · via Clarin.com."
    },
    "es": {
-    "name": "dortmund - leverkusen",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía Ruhr Nachrichten."
+    "name": "sarampión",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Clarin.com."
    }
   },
   "id": "tr20",
   "hue": 283
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 4,
-  "sourceUrl": "https://sports.yahoo.com/articles/lando-norris-vs-oscar-piastri-195927762.html",
+  "sourceUrl": "https://www.rionegro.com.ar/deportes/futbol/cipolletti-recibe-a-sarmiento-de-la-banda-en-busca-de-otra-final-en-el-federal-a-4818659/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT32qAj1lGpPI6WkZfDdDZETBXDp2Z7CPeqDCet9nuuqeueO8M4Phpxflv5N-k",
-   "credit": "Yahoo Sports"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwfTNml8cgki1GwMdo6hfg8LqNAQOLRNxENPWW8WgOD2Jqt5zGzI1onPYnIb0",
+   "credit": "Diario Río Negro"
   },
   "t": {
    "pt": {
-    "name": "piastri",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Yahoo Sports."
+    "name": "douglas haig",
+    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via Diario Río Negro."
    },
    "en": {
-    "name": "piastri",
-    "note": "Trending Google search (Argentina) — 200+ searches · via Yahoo Sports."
+    "name": "douglas haig",
+    "note": "Trending Google search (Argentina) — 2000+ searches · via Diario Río Negro."
    },
    "es": {
-    "name": "piastri",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Yahoo Sports."
+    "name": "douglas haig",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía Diario Río Negro."
    }
   },
   "id": "tr21",
   "hue": 320
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 5,
-  "sourceUrl": "https://www.independent.co.uk/sport/football/mikel-arteta-suspension-booking-arsenal-brentford-premier-league-b3093501.html",
+  "sourceUrl": "https://www.primeraedicion.com.ar/nota/101164641/passalacqua-escenario-politico-misiones-recesion-argentina/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmMtdnjTXD1HL_PTWWsdTF3A47fGrwRKQdkiJGGe6BMMx9CD517UTiCBMxPkA",
-   "credit": "The Independent"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMH845-pH1195nVmfDxgl0sfsPkL0nrvRqAl5nGcB06aldB7wxK-L4J0SIuUg",
+   "credit": "Primera Edición"
   },
   "t": {
    "pt": {
-    "name": "city vs arsenal",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via The Independent."
+    "name": "aranda",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Primera Edición."
    },
    "en": {
-    "name": "city vs arsenal",
-    "note": "Trending Google search (Argentina) — 200+ searches · via The Independent."
+    "name": "aranda",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Primera Edición."
    },
    "es": {
-    "name": "city vs arsenal",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía The Independent."
+    "name": "aranda",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Primera Edición."
    }
   },
   "id": "tr22",
   "hue": 357
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 6,
-  "sourceUrl": "https://elpais.com/opinion/2026-11-29/lo-que-esta-en-juego.html",
+  "sourceUrl": "https://onefootball.com/en/news/how-to-watch-boca-v-gimnasia-in-clausura-2026-live-on-tv-and-online-43867061",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGj9dnE1JOW1LR-T3dETUdRnCVnxl-jXDxmQqkt4NgxSHeHs1QQ2EW0UHnxdQ",
-   "credit": "EL PAÍS"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGNQEph4-ctcNuuNv5TQ6GLCF1h83GjZvPT_hTvii8pwKlJkQNKHyEWGXeveU",
+   "credit": "OneFootball"
   },
   "t": {
    "pt": {
-    "name": "el pais españa",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via EL PAÍS."
+    "name": "alineaciones de boca juniors contra club de gimnasia y esgrima la plata",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via OneFootball."
    },
    "en": {
-    "name": "el pais españa",
-    "note": "Trending Google search (Argentina) — 100+ searches · via EL PAÍS."
+    "name": "alineaciones de boca juniors contra club de gimnasia y esgrima la plata",
+    "note": "Trending Google search (Argentina) — 200+ searches · via OneFootball."
    },
    "es": {
-    "name": "el pais españa",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía EL PAÍS."
+    "name": "alineaciones de boca juniors contra club de gimnasia y esgrima la plata",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía OneFootball."
    }
   },
   "id": "tr23",
   "hue": 34
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 7,
-  "sourceUrl": "https://www.bbc.com/sport/formula1/live/c8ejd78rg54t",
+  "sourceUrl": "https://www.infocielo.com/deportes/nacho-fernandez-en-modo-figura-nueve-participaciones-en-goles-en-sus-ultimos-nueve-partidos-con-gimnasia",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgHE618XCrhugtZAbQbaJoqHsWYlWLMpbRcZ0D-ji4CD2Zq935130BTXsQKC8",
-   "credit": "BBC"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYOSBi812RjZ_tq0yvAAcxXQpfSK8iOrmac2pqd8DqTBHZwdHUVIr8UZ4S9LI",
+   "credit": "Infocielo"
   },
   "t": {
    "pt": {
-    "name": "kimi antonelli",
-    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via BBC."
+    "name": "ignacio martín fernández",
+    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via Infocielo."
    },
    "en": {
-    "name": "kimi antonelli",
-    "note": "Trending Google search (Argentina) — 1000+ searches · via BBC."
+    "name": "ignacio martín fernández",
+    "note": "Trending Google search (Argentina) — 2000+ searches · via Infocielo."
    },
    "es": {
-    "name": "kimi antonelli",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía BBC."
+    "name": "ignacio martín fernández",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía Infocielo."
    }
   },
   "id": "tr24",
   "hue": 71
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 8,
-  "sourceUrl": "https://www.fcbarcelona.com/en/football/first-team/news/4615414/preview-fc-barcelona-v-deportivo",
+  "sourceUrl": "https://www.copaargentina.org/es/news/12009_Venta-de-entradas-para-la-Final-entre-Boca-y-Platense.html",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTe-tFPZE3coNKI2DFW7-SsE7uxlxEvSlXRbkZoQkYj-7paMUxxihhGpi4oRQA",
-   "credit": "FC Barcelona Website"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQasoi0Ug0JYZ9Zz_9WrQd6t8CjGJTecQDhRZ3wtoPMTqoWt_pfcTXt13PdA0I",
+   "credit": "Copa Argentina / Web oficial de la Copa Argentina"
   },
   "t": {
    "pt": {
-    "name": "lamine yamal",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via FC Barcelona Website."
+    "name": "boca vs platense",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Copa Argentina / Web oficial de la Copa Argentina."
    },
    "en": {
-    "name": "lamine yamal",
-    "note": "Trending Google search (Argentina) — 200+ searches · via FC Barcelona Website."
+    "name": "boca vs platense",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Copa Argentina / Web oficial de la Copa Argentina."
    },
    "es": {
-    "name": "lamine yamal",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía FC Barcelona Website."
+    "name": "boca vs platense",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Copa Argentina / Web oficial de la Copa Argentina."
    }
   },
   "id": "tr25",
   "hue": 108
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
   "rank": 1,
-  "sourceUrl": "https://news.kalshi.com/p/titans-vs-jaguars-odds-jacksonville-priced-at-87-as-lawrence-looks-to-rebound-against-1-9-tennessee",
+  "sourceUrl": "https://www.chivasdecorazon.com.mx/es/noticias/41875/Cul-es-la-novedad-en-los-convocados-de-Chivas-para-conseguir-el-boleto-a-Semifinales-del-AP26",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzVARB-Q7xioKBkfOt56tD38QZeHNu64EsQpbqztn7KLOwxSffx5xa7Uwl8o4",
-   "credit": "Kalshi News"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNO5-_S5W9KlAGcEtz8rRibxgZF12qI_Jfq7bg4xgsbgIhoG3wWVX5rxmeJ6Q",
+   "credit": "Chivas"
   },
   "t": {
    "pt": {
-    "name": "jaguars - titans",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via Kalshi News."
+    "name": "guadalajara - pachuca",
+    "note": "Busca em alta no Google (México) — 100000+ buscas · via Chivas."
    },
    "en": {
-    "name": "jaguars - titans",
-    "note": "Trending Google search (Mexico) — 200+ searches · via Kalshi News."
+    "name": "guadalajara - pachuca",
+    "note": "Trending Google search (Mexico) — 100000+ searches · via Chivas."
    },
    "es": {
-    "name": "jaguars - titans",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Kalshi News."
+    "name": "guadalajara - pachuca",
+    "note": "Búsqueda en tendencia en Google (México) — 100000+ búsquedas · vía Chivas."
    }
   },
   "id": "tr26",
   "hue": 145
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
   "rank": 2,
-  "sourceUrl": "https://motleedsnews.com/transfers/the-yassir-zabiri-reveal-that-should-make-up-leeds-uniteds-mind-in-transfer-pursuit",
+  "sourceUrl": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17571883/brock-purdy-lesion-tobillo-no-jugara-49ers-vs-seahawks",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYhdfDEi1Y0MJ80-uRCQou6t-i-v5cLG-_yrESQI1RhBKnw5wtAyTwwyRP6Hw",
-   "credit": "MOT Leeds News"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSF-ym0IoJurfjv-MoKUc26kk6KMpDAflc9QtoDMxrqzlQwx2rQwN135WdpNpE",
+   "credit": "ESPN Deportes"
   },
   "t": {
    "pt": {
-    "name": "yassir zabiri",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via MOT Leeds News."
+    "name": "san francisco vs",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via ESPN Deportes."
    },
    "en": {
-    "name": "yassir zabiri",
-    "note": "Trending Google search (Mexico) — 200+ searches · via MOT Leeds News."
+    "name": "san francisco vs",
+    "note": "Trending Google search (Mexico) — 200+ searches · via ESPN Deportes."
    },
    "es": {
-    "name": "yassir zabiri",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía MOT Leeds News."
+    "name": "san francisco vs",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía ESPN Deportes."
    }
   },
   "id": "tr27",
   "hue": 182
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
   "rank": 3,
-  "sourceUrl": "https://www.goal.com/es-mx/noticias/echteld-guia-al-az-a-una-gran-remontada-en-la-europa-league-con-cambios-decisivos/blt3082b1b97eeccf63",
+  "sourceUrl": "https://airlive.net/news/2026/11/29/three-delta-pilots-on-separate-flights-declared-themselves-unfit-to-fly-due-to-fatigue-in-the-same-afternoon/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu2NXx8NIS9VYVmzOv71b3-XC24j3X-nKxXGuxoSGXwQUvjBw8_Sy2fg6psFQ",
-   "credit": "Goal.com"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdhkELnFarzmnmG62T-wApRd_6yMkqKPhk2mS0t-eKtJZb50EXOFiDIZ3CNYQ",
+   "credit": "airlive"
   },
   "t": {
    "pt": {
-    "name": "az alkmaar vs",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Goal.com."
+    "name": "delta air lines",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via airlive."
    },
    "en": {
-    "name": "az alkmaar vs",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Goal.com."
+    "name": "delta air lines",
+    "note": "Trending Google search (Mexico) — 100+ searches · via airlive."
    },
    "es": {
-    "name": "az alkmaar vs",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Goal.com."
+    "name": "delta air lines",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía airlive."
    }
   },
   "id": "tr28",
   "hue": 219
  },
  {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
+  "collectedAt": "2026-11-30T00:30:51.040Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
   "rank": 4,
-  "sourceUrl": "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-borussia-dortmund-bayer-leverkusen-hier-im-live-ticker-6b08331578855274ac4ab581",
+  "sourceUrl": "https://www.espn.com.mx/futbol/colombia/nota/_/id/17576914/medellin-vs-once-caldas-liga-betplay-equipo-fecha-hora-tv-en-vivo",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToe-Ih5BdR9eiEbBXy4C8YSeUiO8X5DEl-uiRxpEFKtB1Rhz7u4wafxvaXC7k",
-   "credit": "SPORT BILD"
-  },
-  "t": {
-   "pt": {
-    "name": "dortmund - leverkusen",
-    "note": "Busca em alta no Google (México) — 1000+ buscas · via SPORT BILD."
-   },
-   "en": {
-    "name": "dortmund - leverkusen",
-    "note": "Trending Google search (Mexico) — 1000+ searches · via SPORT BILD."
-   },
-   "es": {
-    "name": "dortmund - leverkusen",
-    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía SPORT BILD."
-   }
-  },
-  "id": "tr29",
-  "hue": 256
- },
- {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 5,
-  "sourceUrl": "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261129-toulouse-vs-rennes-lineups-prediction-betting-picks-odds",
-  "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRchzPEucZR57R2gqsQ9hmyFNhAVDK21CTdg03NcLYgLEDh2c2Bq8GYOXT5QOc",
-   "credit": "Oddschecker"
-  },
-  "t": {
-   "pt": {
-    "name": "toulouse vs",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Oddschecker."
-   },
-   "en": {
-    "name": "toulouse vs",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Oddschecker."
-   },
-   "es": {
-    "name": "toulouse vs",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Oddschecker."
-   }
-  },
-  "id": "tr30",
-  "hue": 293
- },
- {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 6,
-  "sourceUrl": "https://www.espn.com.mx/futbol/espana/nota/_/id/17574096/arsenal-vs-manchester-city-premier-importancia",
-  "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR4mO1lvCtbfe9rexT76uq_tzdC-40q4AazkffOxlQRZkHcKPIUITJdmh2L7A",
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqlkJdRdqq-VMDklS-TRt8xMNe0_QyP1y7-KinLXOR0rDHgfATO3i2TIjopOg",
    "credit": "ESPN México"
   },
   "t": {
    "pt": {
-    "name": "city",
-    "note": "Busca em alta no Google (México) — 1000+ buscas · via ESPN México."
+    "name": "medellín - once caldas",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via ESPN México."
    },
    "en": {
-    "name": "city",
-    "note": "Trending Google search (Mexico) — 1000+ searches · via ESPN México."
+    "name": "medellín - once caldas",
+    "note": "Trending Google search (Mexico) — 200+ searches · via ESPN México."
    },
    "es": {
-    "name": "city",
-    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía ESPN México."
+    "name": "medellín - once caldas",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía ESPN México."
    }
   },
-  "id": "tr31",
-  "hue": 330
- },
- {
-  "collectedAt": "2026-11-29T17:59:50.284Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 7,
-  "sourceUrl": "https://www.tufutbolero.com/en/news/timber-escapes-red-card-after-pulling-doku-s-hair-at-city-41e42d",
-  "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX-mewKPtB8alRxUygOgn029pB0FRK_1W75hWFiUnCDq84_aOXIrFAtohwbTU",
-   "credit": "Tu Futbolero"
-  },
-  "t": {
-   "pt": {
-    "name": "manchester city vs arsenal",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Tu Futbolero."
-   },
-   "en": {
-    "name": "manchester city vs arsenal",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Tu Futbolero."
-   },
-   "es": {
-    "name": "manchester city vs arsenal",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Tu Futbolero."
-   }
-  },
-  "id": "tr32",
-  "hue": 7
+  "id": "tr29",
+  "hue": 256
  }
 ]
