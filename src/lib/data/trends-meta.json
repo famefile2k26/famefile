@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-07T00:25:27.774Z",
+ "collectedAt": "2026-12-07T13:54:12.104Z",
  "sources": {
   "tiktok-hashtag-BR": 3,
   "tiktok-music-BR": {
@@ -17,20 +17,15 @@
    "title": "TikTok One Creative Suite"
   },
   "tiktok-creator-BR": {
-   "apis": [
-    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
-    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
-    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
-    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info"
-   ],
-   "codes": [
-    40000,
-    40000,
-    40000
-   ],
-   "title": "TikTok One Creative Suite"
+   "apis": [],
+   "codes": [],
+   "title": "Loading https://ads.tiktok.com/creative/creativeCenter/trends?countryCode=BR&period=7"
   },
-  "tiktok-hashtag-US": 3,
+  "tiktok-hashtag-US": {
+   "apis": [],
+   "codes": [],
+   "title": "Loading https://ads.tiktok.com/creative/creativeCenter/trends?countryCode=US&period=7"
+  },
   "tiktok-music-US": {
    "apis": [
     "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
@@ -112,16 +107,16 @@
    ],
    "codes": [
     40000,
-    40000,
+    40100,
     40000
    ],
    "title": "TikTok One Creative Suite"
   },
-  "google-BR": 8,
-  "google-US": 7,
+  "google-BR": 6,
+  "google-US": 5,
   "google-AR": 7,
-  "google-MX": 6
+  "google-MX": 7
  },
  "curated": 0,
- "total": 31
+ "total": 28
 }
