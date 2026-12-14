@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-14T01:10:37.532Z",
+ "collectedAt": "2026-12-14T19:44:01.127Z",
  "sources": {
   "tiktok-hashtag-BR": 3,
   "tiktok-music-BR": {
@@ -11,8 +11,8 @@
    ],
    "codes": [
     40100,
-    40100,
-    40000
+    40000,
+    40100
    ],
    "title": "TikTok One Creative Suite"
   },
@@ -24,8 +24,8 @@
     "200 https://ads.tiktok.com/creative_radar_api/v1/user/info"
    ],
    "codes": [
-    40100,
     40000,
+    40100,
     40000
    ],
    "title": "TikTok One Creative Suite"
@@ -39,28 +39,13 @@
     "200 https://ads.tiktok.com/creative_radar_api/v1/user/info"
    ],
    "codes": [
-    40100,
-    40100,
+    40000,
+    40000,
     40000
    ],
    "title": "TikTok One Creative Suite"
   },
   "tiktok-creator-US": {
-   "apis": [
-    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
-    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
-    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
-    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info"
-   ],
-   "codes": [
-    40000,
-    40000,
-    40000
-   ],
-   "title": "TikTok One Creative Suite"
-  },
-  "tiktok-hashtag-AR": 3,
-  "tiktok-music-AR": {
    "apis": [
     "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
     "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
@@ -74,6 +59,21 @@
    ],
    "title": "TikTok One Creative Suite"
   },
+  "tiktok-hashtag-AR": 3,
+  "tiktok-music-AR": {
+   "apis": [
+    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
+    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
+    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
+    "200 https://ads.tiktok.com/creative_radar_api/v1/user/info"
+   ],
+   "codes": [
+    40000,
+    40000,
+    40000
+   ],
+   "title": "TikTok One Creative Suite"
+  },
   "tiktok-creator-AR": {
    "apis": [
     "200 https://ads.tiktok.com/creative_radar_api/v1/user/info",
@@ -83,7 +83,7 @@
    ],
    "codes": [
     40000,
-    40100,
+    40000,
     40000
    ],
    "title": "TikTok One Creative Suite"
@@ -112,16 +112,16 @@
    ],
    "codes": [
     40100,
-    40100,
+    40000,
     40000
    ],
    "title": "TikTok One Creative Suite"
   },
-  "google-BR": 6,
-  "google-US": 6,
-  "google-AR": 5,
-  "google-MX": 6
+  "google-BR": 8,
+  "google-US": 7,
+  "google-AR": 8,
+  "google-MX": 8
  },
  "curated": 0,
- "total": 26
+ "total": 34
 }

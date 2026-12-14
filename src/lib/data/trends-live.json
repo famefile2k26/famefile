@@ -1,6 +1,6 @@
 [
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -24,7 +24,7 @@
   "hue": 300
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -48,7 +48,7 @@
   "hue": 337
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -56,15 +56,15 @@
   "sourceUrl": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en?countryCode=BR&period=7",
   "t": {
    "pt": {
-    "name": "#jackyliang",
+    "name": "#punchthemonkey",
     "note": "Hashtag em alta no TikTok (global) — #3 na semana."
    },
    "en": {
-    "name": "#jackyliang",
+    "name": "#punchthemonkey",
     "note": "Trending TikTok hashtag (global) — #3 this week."
    },
    "es": {
-    "name": "#jackyliang",
+    "name": "#punchthemonkey",
     "note": "Hashtag en tendencia en TikTok (global) — #3 de la semana."
    }
   },
@@ -72,647 +72,871 @@
   "hue": 14
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 1,
-  "sourceUrl": "https://www.poder360.com.br/poder-internacional/aval-a-embaixador-dos-eua-pode-depender-de-reuniao-lula-trump-no-g20/",
+  "sourceUrl": "https://video.gazzetta.it/video-spalletti-ne-cambia-otto-in-dubbio-varela-juventus-monza-probabili-formazioni/698306a1-435b-4503-886a-1ff711af9xlk",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShTSDQMJLotTVzaSAF9oM4ByKsD0SesjQkzpcjzz8cVrxL3LOQTQ3lNjatnM8",
-   "credit": "Poder360"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkBHpKqskRYUrV8jCpXKoLIARfN-SVPfF210-LYYopmgIqgm5Txw0YaTYzHN8",
+   "credit": "La Gazzetta dello Sport"
   },
   "t": {
    "pt": {
-    "name": "embaixador dos estados unidos no brasil",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Poder360."
+    "name": "juventus",
+    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via La Gazzetta dello Sport."
    },
    "en": {
-    "name": "embaixador dos estados unidos no brasil",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Poder360."
+    "name": "juventus",
+    "note": "Trending Google search (Brazil) — 1000+ searches · via La Gazzetta dello Sport."
    },
    "es": {
-    "name": "embaixador dos estados unidos no brasil",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Poder360."
+    "name": "juventus",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía La Gazzetta dello Sport."
    }
   },
   "id": "tr4",
   "hue": 51
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 2,
-  "sourceUrl": "https://oglobo.globo.com/brasil/noticia/2026/12/13/inmet-emite-tres-alertas-de-tempestade-para-a-regiao-sul-e-preve-risco-maximo-no-rs.ghtml",
+  "sourceUrl": "https://m.dongqiudi.com/en/news/404345",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJUv2PJaUrqmH6u8pgOLYKyuIhM6yNsdaNwYUQZ6mcZg43yr5gfPE6q-7b9LQ",
-   "credit": "O GLOBO"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnouPp4pVK2uHla6mWa2C9oDVUnQu8XZM8F1zxEFwatQ1UBO7CZ64bIg_1guQ",
+   "credit": "懂球帝"
   },
   "t": {
    "pt": {
-    "name": "granizo",
-    "note": "Busca em alta no Google (Brasil) — 50000+ buscas · via O GLOBO."
+    "name": "nordsjaelland",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via 懂球帝."
    },
    "en": {
-    "name": "granizo",
-    "note": "Trending Google search (Brazil) — 50000+ searches · via O GLOBO."
+    "name": "nordsjaelland",
+    "note": "Trending Google search (Brazil) — 200+ searches · via 懂球帝."
    },
    "es": {
-    "name": "granizo",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 50000+ búsquedas · vía O GLOBO."
+    "name": "nordsjaelland",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía 懂球帝."
    }
   },
   "id": "tr5",
   "hue": 88
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 3,
-  "sourceUrl": "https://www.packers.com/news/packers-list-five-questionable-rule-out-two-vs-bills-week-14-injury-report",
+  "sourceUrl": "https://estado.rs.gov.br/pagamento-do-ipva-2027-comeca-na-quarta-feira-16-com-estreia-do-pix-automatico-e-descontos-de-ate-26-21",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGl3_YhUlfkrB2IlKvR2ZngRj1-VS8fIeHmgKuoJQ4GFuNbU1qXgysns9PUxM",
-   "credit": "Green Bay Packers – packers.com"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuxfzhBJY-Vk8_rGRLrd6s3ycWQtEYBfHB0lNqUAQoZf3ebNxC8iSP5f8MYyA",
+   "credit": "Portal do Estado do Rio Grande do Sul"
   },
   "t": {
    "pt": {
-    "name": "packers x bills",
-    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via Green Bay Packers – packers.com."
+    "name": "imposto sobre a propriedade de veículos automotores",
+    "note": "Busca em alta no Google (Brasil) — 20000+ buscas · via Portal do Estado do Rio Grande do Sul."
    },
    "en": {
-    "name": "packers x bills",
-    "note": "Trending Google search (Brazil) — 1000+ searches · via Green Bay Packers – packers.com."
+    "name": "imposto sobre a propriedade de veículos automotores",
+    "note": "Trending Google search (Brazil) — 20000+ searches · via Portal do Estado do Rio Grande do Sul."
    },
    "es": {
-    "name": "packers x bills",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía Green Bay Packers – packers.com."
+    "name": "imposto sobre a propriedade de veículos automotores",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 20000+ búsquedas · vía Portal do Estado do Rio Grande do Sul."
    }
   },
   "id": "tr6",
   "hue": 125
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 4,
-  "sourceUrl": "https://www.estadao.com.br/minha-serie/play/biel-vira-um-golpista-de-sucesso-entenda-o-final-de-rauls-serie-brasileira-da-netflix/",
+  "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/presidente-diz-que-corinthians-vai-ceder-por-andre-evitar-dano-maior.ghtm",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpisY20DmYBRrRxYXaUu2xrpWuQMaT4CXHmZzIvFOVAu49F7Afs8TTeVhv47k",
-   "credit": "Estadão"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ48UyHjI9T__slZiTQEBB-tYme8mMfjdd86pUsf32q0ZNRPex3AH3mJ7U-wac",
+   "credit": "UOL"
   },
   "t": {
    "pt": {
-    "name": "elenco de rauls",
-    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via Estadão."
+    "name": "andré",
+    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via UOL."
    },
    "en": {
-    "name": "elenco de rauls",
-    "note": "Trending Google search (Brazil) — 2000+ searches · via Estadão."
+    "name": "andré",
+    "note": "Trending Google search (Brazil) — 500+ searches · via UOL."
    },
    "es": {
-    "name": "elenco de rauls",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía Estadão."
+    "name": "andré",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía UOL."
    }
   },
   "id": "tr7",
   "hue": 162
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 5,
-  "sourceUrl": "https://gshow.globo.com/realities/bbb/bbb-27/noticia/bbb-27-natureza-inspira-decoracao-da-casa-mais-vigiada-do-brasil.ghtml",
+  "sourceUrl": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/cinzas-do-cantor-netinho-sao-jogadas-no-mar-de-praia-na-bahia.ghtml",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTI_snyf6Y7VmoQwzZiFaRMxUcwcryocWeeU05oewF4voo_SxpQd-RARRi1r-s",
-   "credit": "Gshow"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlyfyJRfwt-oRQLfWRP1HZvqEohcHXfMz-7cwnf4B-EQcPjWvfU7_XxxKAHrU",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "tadeu schmidt",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via Gshow."
+    "name": "cantor",
+    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via G1."
    },
    "en": {
-    "name": "tadeu schmidt",
-    "note": "Trending Google search (Brazil) — 500+ searches · via Gshow."
+    "name": "cantor",
+    "note": "Trending Google search (Brazil) — 1000+ searches · via G1."
    },
    "es": {
-    "name": "tadeu schmidt",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía Gshow."
+    "name": "cantor",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía G1."
    }
   },
   "id": "tr8",
   "hue": 199
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 6,
-  "sourceUrl": "https://gshow.globo.com/realities/bbb/bbb-27/noticia/quem-ganhou-a-promocao-do-bbb-veja-os-escolhidos-em-sorteio-ao-vivo.ghtml",
+  "sourceUrl": "https://www.abola.pt/futebol/jogo/benfica-sc-braga-11216373/liveblog",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHu2icj-f_Y3lOglFNQudHmmEXqA-egKyS0q4P4tiY_bR7g3VFmEQq7XAIa9k",
-   "credit": "Gshow"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmr6RD4c9VXhN7XpvOmxTRDoDWhzyjBARu3uxBJ5lG3i4D3lXfJuBBXUcGPhg",
+   "credit": "A Bola"
   },
   "t": {
    "pt": {
-    "name": "bbb",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Gshow."
+    "name": "benfica x braga",
+    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via A Bola."
    },
    "en": {
-    "name": "bbb",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Gshow."
+    "name": "benfica x braga",
+    "note": "Trending Google search (Brazil) — 1000+ searches · via A Bola."
    },
    "es": {
-    "name": "bbb",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Gshow."
+    "name": "benfica x braga",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía A Bola."
    }
   },
   "id": "tr9",
   "hue": 236
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 1,
-  "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-indigo-cancels-flights-amid-microsoft-services-outage",
+  "region": "BR",
+  "rank": 7,
+  "sourceUrl": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/14/cade-aprova-combinacao-dos-negocios-de-couros-entre-jbs-e-viva.htm",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0wpmrI3MBoThQxEt9ZdpzypoKQ8Ck_cjuyUiHmCT-zxsTKuAb9oZj6j-yQow",
-   "credit": "Bloomberg.com"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR18U6U5bU_CiEBciae2golivBXQUlOL96-orwSbspgi8hOc3CxaO8bPCumc1c",
+   "credit": "UOL Notícias"
   },
   "t": {
    "pt": {
-    "name": "microsoft outage",
-    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via Bloomberg.com."
+    "name": "jbs",
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via UOL Notícias."
    },
    "en": {
-    "name": "microsoft outage",
-    "note": "Trending Google search (US) — 1000+ searches · via Bloomberg.com."
+    "name": "jbs",
+    "note": "Trending Google search (Brazil) — 100+ searches · via UOL Notícias."
    },
    "es": {
-    "name": "microsoft outage",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía Bloomberg.com."
+    "name": "jbs",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía UOL Notícias."
    }
   },
   "id": "tr10",
   "hue": 273
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 2,
-  "sourceUrl": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
+  "region": "BR",
+  "rank": 8,
+  "sourceUrl": "https://www.goal.com/br/not%C3%ADcias/espanyol-x-celta-de-vigo-ao-vivo-hoje-onde-assistir-ao-jogo-na-tv-e-por-streaming/bltd4ecaf781578e59f",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqw4k0u2ZX6yCgHctSuS70Bzj36J0524ajzm6lqREAAbPOlSNPU2U3P5Rxw5I",
-   "credit": "Insider Gaming"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYWtkMvVkgewgYV6nPy-UcCE0kts9k7hX0pWtQMKSPr-FmpXEjjSaX8U2aEHE",
+   "credit": "Goal.com"
   },
   "t": {
    "pt": {
-    "name": "tarkov servers",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Insider Gaming."
+    "name": "espanyol x celta de vigo",
+    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via Goal.com."
    },
    "en": {
-    "name": "tarkov servers",
-    "note": "Trending Google search (US) — 500+ searches · via Insider Gaming."
+    "name": "espanyol x celta de vigo",
+    "note": "Trending Google search (Brazil) — 2000+ searches · via Goal.com."
    },
    "es": {
-    "name": "tarkov servers",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Insider Gaming."
+    "name": "espanyol x celta de vigo",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía Goal.com."
    }
   },
   "id": "tr11",
   "hue": 310
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 3,
-  "sourceUrl": "https://bleacherreport.com/articles/25544804-russell-wilson-puts-josh-allen-notice-ahead-bills-vs-packers-its-decision-time",
+  "rank": 1,
+  "sourceUrl": "https://www.vavel.com/en-us/soccer/2026/12/14/1283593-benfica-vs-braga-live-score-primeira-liga.html",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK2WtMeFMQlUGlKu3-mUi2qvcZhlM_w3UREj46Sam0e-eEdkzuGf6KxWEVYAk",
-   "credit": "Bleacher Report"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROMUbtC--u2mxetV5Z-LPTcACp9VpJyNx4p_eQoOqU7CUwLcFv3DfiREvTNGE",
+   "credit": "VAVEL.com"
   },
   "t": {
    "pt": {
-    "name": "dj moore",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Bleacher Report."
+    "name": "benfica vs braga",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via VAVEL.com."
    },
    "en": {
-    "name": "dj moore",
-    "note": "Trending Google search (US) — 500+ searches · via Bleacher Report."
+    "name": "benfica vs braga",
+    "note": "Trending Google search (US) — 500+ searches · via VAVEL.com."
    },
    "es": {
-    "name": "dj moore",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Bleacher Report."
+    "name": "benfica vs braga",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía VAVEL.com."
    }
   },
   "id": "tr12",
   "hue": 347
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 4,
-  "sourceUrl": "https://people.com/cameron-diaz-mom-of-3-says-we-dont-celebrate-mothers-enough-bad-day-premiere-12365535",
+  "rank": 2,
+  "sourceUrl": "https://mashable.com/tech/dec-14-gta-6-ps5-deal",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm2ss58wON7JdaG7hxTJzPH3rX5nLC2nz4_0Ej2FzyANHwAiZFFP85G-tpqyQ",
-   "credit": "People.com"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmnmPzGYF4oGQj5lIfF7I3cW9xhSqN7mvFR5YCluNdZFL9fExtaMpwAeCxC18",
+   "credit": "Mashable"
   },
   "t": {
    "pt": {
-    "name": "bad day cameron diaz",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via People.com."
+    "name": "gta 6 ps5 discount",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Mashable."
    },
    "en": {
-    "name": "bad day cameron diaz",
-    "note": "Trending Google search (US) — 200+ searches · via People.com."
+    "name": "gta 6 ps5 discount",
+    "note": "Trending Google search (US) — 500+ searches · via Mashable."
    },
    "es": {
-    "name": "bad day cameron diaz",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía People.com."
+    "name": "gta 6 ps5 discount",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Mashable."
    }
   },
   "id": "tr13",
   "hue": 24
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 5,
-  "sourceUrl": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
+  "rank": 3,
+  "sourceUrl": "https://pericos.es/2026/12/14/once-titular-del-espanyol-para-enfrentarse-al-celta-de-vigo/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-TUcdJ41nQicungpSLSPn1UFvBXImrrQg2MHg6S-EdrIGzrXzxjsKxQoDTl8",
-   "credit": "NFL.com"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQngDXf0ZMTBMrl_kL2CbTqbbXUgzY47y37lGAogm6E5ltIBBX7I_VF4rNl30c",
+   "credit": "Pericos.es"
   },
   "t": {
    "pt": {
-    "name": "raiders nfl standings",
-    "note": "Busca em alta no Google (EUA) — 200000+ buscas · via NFL.com."
+    "name": "rcd espanyol - celta de vigo",
+    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via Pericos.es."
    },
    "en": {
-    "name": "raiders nfl standings",
-    "note": "Trending Google search (US) — 200000+ searches · via NFL.com."
+    "name": "rcd espanyol - celta de vigo",
+    "note": "Trending Google search (US) — 2000+ searches · via Pericos.es."
    },
    "es": {
-    "name": "raiders nfl standings",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200000+ búsquedas · vía NFL.com."
+    "name": "rcd espanyol - celta de vigo",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía Pericos.es."
    }
   },
   "id": "tr14",
   "hue": 61
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 6,
-  "sourceUrl": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-packers-c-sean-rhyan-is-active-for-tonights-game-vs-bills",
+  "rank": 4,
+  "sourceUrl": "https://www.bbc.com/sport/football/live/cqx2wdldnrdgt",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTw_YUdOyvrnp-u_iv8PLHV1ZS5BN9wilEncnA6ECozu4_dMyyy_q3yaS7daw",
-   "credit": "NBC Sports"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+   "credit": "BBC"
   },
   "t": {
    "pt": {
-    "name": "packers schedule",
-    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via NBC Sports."
+    "name": "espanyol vs celta",
+    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via BBC."
    },
    "en": {
-    "name": "packers schedule",
-    "note": "Trending Google search (US) — 2000+ searches · via NBC Sports."
+    "name": "espanyol vs celta",
+    "note": "Trending Google search (US) — 1000+ searches · via BBC."
    },
    "es": {
-    "name": "packers schedule",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía NBC Sports."
+    "name": "espanyol vs celta",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía BBC."
    }
   },
   "id": "tr15",
   "hue": 98
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 1,
-  "sourceUrl": "https://eldoce.tv/cuarteteando/2026/12/13/que-caradura-que-sos-durisima-respuesta-de-ulises-a-la-denuncia-de-magui-olave-por-competencia-desleal/",
+  "region": "US",
+  "rank": 5,
+  "sourceUrl": "https://www.yahoo.com/news/articles/plane-makes-dramatic-emergency-landing-185811024.html",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQh13YM3ODvjbrcQ4_0YjeMR3NL5t4CRPASn2Vk5maryRNxpw0GkVKgWlg4asc",
-   "credit": "eldoce"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqauaNVj6owBmHL1bvyJLYrFVPBiS9uwu6TXB4uGCP1y-CkFOglbskVztdaMQ",
+   "credit": "Yahoo"
   },
   "t": {
    "pt": {
-    "name": "magui olave",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via eldoce."
+    "name": "skydive",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Yahoo."
    },
    "en": {
-    "name": "magui olave",
-    "note": "Trending Google search (Argentina) — 200+ searches · via eldoce."
+    "name": "skydive",
+    "note": "Trending Google search (US) — 500+ searches · via Yahoo."
    },
    "es": {
-    "name": "magui olave",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía eldoce."
+    "name": "skydive",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Yahoo."
    }
   },
   "id": "tr16",
   "hue": 135
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 2,
-  "sourceUrl": "https://www.espn.com.ar/hockey-sobre-cesped/nota/_/id/17636979/hockey-las-leonas-fih-pro-league-vivo-gran-bretana-cordoba",
+  "region": "US",
+  "rank": 6,
+  "sourceUrl": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe-NkL2_NTWC3v7maK4VVTNVeTuOeS9FeD3mzGjw96jYETILtysjgwxvX6b-0",
-   "credit": "ESPN Argentina"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3ibkH3yP7Nptd7zVvH3rJentg25tFt5yMOSdZNCZDpj2WlidXTiPyMlDK6nk",
+   "credit": "BBC"
   },
   "t": {
    "pt": {
-    "name": "las leonas",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via ESPN Argentina."
+    "name": "hull vs spurs",
+    "note": "Busca em alta no Google (EUA) — 5000+ buscas · via BBC."
    },
    "en": {
-    "name": "las leonas",
-    "note": "Trending Google search (Argentina) — 200+ searches · via ESPN Argentina."
+    "name": "hull vs spurs",
+    "note": "Trending Google search (US) — 5000+ searches · via BBC."
    },
    "es": {
-    "name": "las leonas",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía ESPN Argentina."
+    "name": "hull vs spurs",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 5000+ búsquedas · vía BBC."
    }
   },
   "id": "tr17",
   "hue": 172
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 3,
-  "sourceUrl": "https://www.clarin.com/economia/dolar-hoy-dolar-blue-vivo-cotizacion-riesgo-pais-ultimas-noticias-14-diciembre_0_Z0CSTaP9yT.html",
+  "region": "US",
+  "rank": 7,
+  "sourceUrl": "https://sportsbook.fanduel.com/soccer/czech-1-liga/teplice-v-sparta-prague-36413528",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ3y1vo3NGmYbjjAo4RqA_5xCJ88oJ59uq2T6OT1qPW7G8xplPxtyR2HJoXCc",
-   "credit": "Clarin.com"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmoNqDF8139oVSYVAtyMWVV-YiKuRo2xWL83avnwkbNOHWPPRT8OoRymoA--M",
+   "credit": "FanDuel Sportsbook"
   },
   "t": {
    "pt": {
-    "name": "cotización",
-    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via Clarin.com."
+    "name": "sparta prague",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via FanDuel Sportsbook."
    },
    "en": {
-    "name": "cotización",
-    "note": "Trending Google search (Argentina) — 1000+ searches · via Clarin.com."
+    "name": "sparta prague",
+    "note": "Trending Google search (US) — 200+ searches · via FanDuel Sportsbook."
    },
    "es": {
-    "name": "cotización",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía Clarin.com."
+    "name": "sparta prague",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía FanDuel Sportsbook."
    }
   },
   "id": "tr18",
   "hue": 209
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 4,
-  "sourceUrl": "https://www.elancasti.com.ar/informacion-general/decretan-asueto-la-administracion-publica-el-viernes-18-diciembre-n627862",
+  "rank": 1,
+  "sourceUrl": "https://sicnoticias.pt/desporto/futebol-nacional/2026-12-14-video-marco-silva-critica-arbitragem-antes-do-duelo-com-o-sc-braga-erro-claro-fa71e908",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWtIr5IozB7emD2bJlXjzo1iT79xyS886LM02kXKXTJS8rHJTBaOOmcQtvJys",
-   "credit": "El Ancasti"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSr9WzYehYz4qsd1pBnirRJLHjGF8VM4Qj92849GRm0xeOzolfmBiBsEwGfz_Q",
+   "credit": "SIC Notícias"
   },
   "t": {
    "pt": {
-    "name": "empleado público",
-    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via El Ancasti."
+    "name": "benfica - braga",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via SIC Notícias."
    },
    "en": {
-    "name": "empleado público",
-    "note": "Trending Google search (Argentina) — 1000+ searches · via El Ancasti."
+    "name": "benfica - braga",
+    "note": "Trending Google search (Argentina) — 200+ searches · via SIC Notícias."
    },
    "es": {
-    "name": "empleado público",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía El Ancasti."
+    "name": "benfica - braga",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía SIC Notícias."
    }
   },
   "id": "tr19",
   "hue": 246
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 5,
-  "sourceUrl": "https://www.ole.com.ar/futbol-internacional/america/fernando-gago-campeon-primera-vez-universidad-chile-final-copa-chile-penales-colo-colo_0_SVW6lrt0T6.html",
+  "rank": 2,
+  "sourceUrl": "https://www.lavoz.com.ar/ciudadanos/unc-aplican-maxima-pena-profesor-violencia-genero-juicio-llego-decada-despues_0_jFVaJQHVbE.html",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJuHysektCh62eGGIAovNixUHx0xwyoyXLzTZUHGqasZfZ9RqyzOy71s9cMlY",
-   "credit": "Olé"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb1nwfdLCPFhTnSIdyUeqLI9eZNxOopB7JIg1BUpIqLaOXgsSiobCknA5avlc",
+   "credit": "La Voz del Interior"
   },
   "t": {
    "pt": {
-    "name": "colo",
-    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via Olé."
+    "name": "profesor",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via La Voz del Interior."
    },
    "en": {
-    "name": "colo",
-    "note": "Trending Google search (Argentina) — 2000+ searches · via Olé."
+    "name": "profesor",
+    "note": "Trending Google search (Argentina) — 100+ searches · via La Voz del Interior."
    },
    "es": {
-    "name": "colo",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía Olé."
+    "name": "profesor",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía La Voz del Interior."
    }
   },
   "id": "tr20",
   "hue": 283
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 1,
-  "sourceUrl": "https://www.chivasdecorazon.com.mx/es/noticias/41834/Quines-son-los-convocados-de-Chivas-para-buscar-el-liderato-del-AP26-ante-Cruz-Azul",
+  "region": "AR",
+  "rank": 3,
+  "sourceUrl": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-primera-hoy-lunes-14-diciembre_0_KzNqDTbcq8.html",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDtPrZiR8smUwhoJT9-oExVE2fQJyrmiLcJmuOHtFrJAK4MyFLuDHEMlP2_iM",
-   "credit": "Chivas"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9K9uIGAas0SUyq-eQPwzDD7joRW1qUoJvSd2d9houYsIkJ1hoyPJQ9b6KVyU",
+   "credit": "Clarin.com"
   },
   "t": {
    "pt": {
-    "name": "chivas versus cruz azul",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Chivas."
+    "name": "quiniela matutina",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Clarin.com."
    },
    "en": {
-    "name": "chivas versus cruz azul",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Chivas."
+    "name": "quiniela matutina",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Clarin.com."
    },
    "es": {
-    "name": "chivas versus cruz azul",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Chivas."
+    "name": "quiniela matutina",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Clarin.com."
    }
   },
   "id": "tr21",
   "hue": 320
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 2,
-  "sourceUrl": "https://www.bbc.com/news/articles/cwj3kdx61ln8o",
+  "region": "AR",
+  "rank": 4,
+  "sourceUrl": "https://as.com/futbol/primera/espanyol-celta-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHxs_gN5HfrUgYLtzL6OsjogY05KbCaDGWPAay2LnA2e733LWLHgV_G0hXah4",
-   "credit": "BBC"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6GK_sd0xOaZnBCTT7HCflh4F5l0U-4N8wly5b9cgIEdqzE9K0f-aobhvlYwA",
+   "credit": "Diario AS"
   },
   "t": {
    "pt": {
-    "name": "prime",
-    "note": "Busca em alta no Google (México) — 1000+ buscas · via BBC."
+    "name": "rcd espanyol - celta de vigo",
+    "note": "Busca em alta no Google (Argentina) — 10000+ buscas · via Diario AS."
    },
    "en": {
-    "name": "prime",
-    "note": "Trending Google search (Mexico) — 1000+ searches · via BBC."
+    "name": "rcd espanyol - celta de vigo",
+    "note": "Trending Google search (Argentina) — 10000+ searches · via Diario AS."
    },
    "es": {
-    "name": "prime",
-    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía BBC."
+    "name": "rcd espanyol - celta de vigo",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 10000+ búsquedas · vía Diario AS."
    }
   },
   "id": "tr22",
   "hue": 357
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 3,
-  "sourceUrl": "https://laexpresion.com.mx/2026/12/13/riesgos-xuper-tv-peliculas-gratis/",
+  "region": "AR",
+  "rank": 5,
+  "sourceUrl": "https://www.lanacion.com.ar/economia/inflacion-tras-el-dato-porteno-varias-consultoras-bajaron-sus-proyecciones-y-noviembre-podria-marcar-nid14122026/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRl5SwnYyAUNjfC7XbR-xrynPImYr64InCF0l9Grm9On_XEcC8ZqDQbI3jF6ek",
-   "credit": "La Expresión - Periódico Digital"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRKDls6W7Gp6ywPTT2hk67rpK4wF1tpJW2ByENqrf4DhnVFqDgugfmxlxU-RM",
+   "credit": "La Nación"
   },
   "t": {
    "pt": {
-    "name": "xuper tv",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via La Expresión - Periódico Digital."
+    "name": "inflacion noviembre 2026",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via La Nación."
    },
    "en": {
-    "name": "xuper tv",
-    "note": "Trending Google search (Mexico) — 200+ searches · via La Expresión - Periódico Digital."
+    "name": "inflacion noviembre 2026",
+    "note": "Trending Google search (Argentina) — 200+ searches · via La Nación."
    },
    "es": {
-    "name": "xuper tv",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía La Expresión - Periódico Digital."
+    "name": "inflacion noviembre 2026",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía La Nación."
    }
   },
   "id": "tr23",
   "hue": 34
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 4,
-  "sourceUrl": "https://www.espn.com.mx/futbol/mexico/nota/_/id/17630838/chivas-vs-cruz-azul-en-vivo-final-vuelta-apertura-2026",
+  "region": "AR",
+  "rank": 6,
+  "sourceUrl": "https://www.lanacion.com.ar/el-mundo/gran-bretana-denuncia-un-ciberataque-de-rusia-a-su-sector-energetico-y-lanza-una-inquietante-nid14122026/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7ki4ikmLGFj_XvO7TiioqHxPTqNkyFO-qoRoN0SMkSPPGtTk0ey8VlVPhhoA",
-   "credit": "ESPN México"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5VAv34gH6ZyGfovtHw52rfC2bn9DWLxC8PeWnCwGw1cLgwT81F0PaGO4Hbdc",
+   "credit": "La Nación"
   },
   "t": {
    "pt": {
-    "name": "chivas vs cruz azul",
-    "note": "Busca em alta no Google (México) — 200000+ buscas · via ESPN México."
+    "name": "ciberataque",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via La Nación."
    },
    "en": {
-    "name": "chivas vs cruz azul",
-    "note": "Trending Google search (Mexico) — 200000+ searches · via ESPN México."
+    "name": "ciberataque",
+    "note": "Trending Google search (Argentina) — 100+ searches · via La Nación."
    },
    "es": {
-    "name": "chivas vs cruz azul",
-    "note": "Búsqueda en tendencia en Google (México) — 200000+ búsquedas · vía ESPN México."
+    "name": "ciberataque",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía La Nación."
    }
   },
   "id": "tr24",
   "hue": 71
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 5,
-  "sourceUrl": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
+  "region": "AR",
+  "rank": 7,
+  "sourceUrl": "https://www.espn.com.ar/futbol/italia/nota/_/id/17639534/juventus-vs-monza-en-vivo-serie-a",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF8IGjGX-Sjg-9DDIi7RrNArKE9AFwZ7eqxu4upw4jX2338HdlpsOFsXKGtlw",
-   "credit": "ESPN"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGudwX6dfcuCImU8rMC1ct5A3eYkNkYeFyajbK9O0gDn_Icy2ks-1y7BjX0mw",
+   "credit": "ESPN Argentina"
   },
   "t": {
    "pt": {
-    "name": "matthew stafford",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via ESPN."
+    "name": "juventus - monza",
+    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via ESPN Argentina."
    },
    "en": {
-    "name": "matthew stafford",
-    "note": "Trending Google search (Mexico) — 100+ searches · via ESPN."
+    "name": "juventus - monza",
+    "note": "Trending Google search (Argentina) — 2000+ searches · via ESPN Argentina."
    },
    "es": {
-    "name": "matthew stafford",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía ESPN."
+    "name": "juventus - monza",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía ESPN Argentina."
    }
   },
   "id": "tr25",
   "hue": 108
  },
  {
-  "collectedAt": "2026-12-14T01:10:37.532Z",
+  "collectedAt": "2026-12-14T19:44:01.127Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 6,
-  "sourceUrl": "https://www.elfinanciero.com.mx/estados/2026/12/12/video-mujer-da-a-luz-en-estacionamiento-de-hospital-en-merida-familia-denuncia-que-le-negaron-atencion/",
+  "region": "AR",
+  "rank": 8,
+  "sourceUrl": "https://tn.com.ar/deportes/futbol/2026/12/14/atalanta-vs-genoa-en-vivo-por-la-fecha-15-de-la-serie-a-de-italia-hora-donde-ver-y-formaciones/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjEJq4G4HIQqb5F2jJ9XJ9uFJLuhKCtEAEguAHA2xMMu3kE570au7hqQ0-O6s",
-   "credit": "El Financiero"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN8gEci-LsupSCU4gBmZTj5Mu5GQL_KOnDVHOLyTVTi6xDMOaChCZm6KHlkE0",
+   "credit": "TN"
   },
   "t": {
    "pt": {
-    "name": "privacidad",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via El Financiero."
+    "name": "atalanta contra genoa",
+    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via TN."
    },
    "en": {
-    "name": "privacidad",
-    "note": "Trending Google search (Mexico) — 200+ searches · via El Financiero."
+    "name": "atalanta contra genoa",
+    "note": "Trending Google search (Argentina) — 500+ searches · via TN."
    },
    "es": {
-    "name": "privacidad",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía El Financiero."
+    "name": "atalanta contra genoa",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía TN."
    }
   },
   "id": "tr26",
   "hue": 145
+ },
+ {
+  "collectedAt": "2026-12-14T19:44:01.127Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 1,
+  "sourceUrl": "https://www.goal.com/en-ng/tickets-travel/match/espanyol-barcelona-tickets/A~bltfdb2d2e4839277bb",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmyti45vtQaw9vxiyDyUmf74sLHLb2O3I7aR916dtl4AUAvcVyou2b9bKfhGU",
+   "credit": "Goal.com"
+  },
+  "t": {
+   "pt": {
+    "name": "espanyol",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via Goal.com."
+   },
+   "en": {
+    "name": "espanyol",
+    "note": "Trending Google search (Mexico) — 200+ searches · via Goal.com."
+   },
+   "es": {
+    "name": "espanyol",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Goal.com."
+   }
+  },
+  "id": "tr27",
+  "hue": 182
+ },
+ {
+  "collectedAt": "2026-12-14T19:44:01.127Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 2,
+  "sourceUrl": "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html",
+  "image": {
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzeSBUccz0eCSmYgLdQXChT5i7gKReHNSg4KsizgJTrfnFpmbFhLVcLgIgVwo",
+   "credit": "Sports Mole"
+  },
+  "t": {
+   "pt": {
+    "name": "espanyol vs",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Sports Mole."
+   },
+   "en": {
+    "name": "espanyol vs",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Sports Mole."
+   },
+   "es": {
+    "name": "espanyol vs",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Sports Mole."
+   }
+  },
+  "id": "tr28",
+  "hue": 219
+ },
+ {
+  "collectedAt": "2026-12-14T19:44:01.127Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 3,
+  "sourceUrl": "https://www.bbc.com/sport/football/articles/c6kgvpdy1jd9o",
+  "image": {
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQypVLrKhBbstwX2iTDSwM4WnM82B4xrUu-yUOw33RA43iItorzVG3FxDTzIS8",
+   "credit": "BBC"
+  },
+  "t": {
+   "pt": {
+    "name": "juventus vs. udinese",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via BBC."
+   },
+   "en": {
+    "name": "juventus vs. udinese",
+    "note": "Trending Google search (Mexico) — 100+ searches · via BBC."
+   },
+   "es": {
+    "name": "juventus vs. udinese",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía BBC."
+   }
+  },
+  "id": "tr29",
+  "hue": 256
+ },
+ {
+  "collectedAt": "2026-12-14T19:44:01.127Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 4,
+  "sourceUrl": "https://www.blackwhitereadallover.com/previews-reviews/43642/juventus-hapoel-beer-sheva-2026-europa-league-league-phase-final-score-result-initial-reaction-random-observations",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1n6cJnq1Gn1ZsgnF11T2QZtaGrLmkJtF5JfDcceVJ2Y3hwGbuXX6_kak5Kjc",
+   "credit": "Black &amp; White &amp; Read All Over"
+  },
+  "t": {
+   "pt": {
+    "name": "h. beer sheva vs. juventus",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Black &amp; White &amp; Read All Over."
+   },
+   "en": {
+    "name": "h. beer sheva vs. juventus",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Black &amp; White &amp; Read All Over."
+   },
+   "es": {
+    "name": "h. beer sheva vs. juventus",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Black &amp; White &amp; Read All Over."
+   }
+  },
+  "id": "tr30",
+  "hue": 293
+ },
+ {
+  "collectedAt": "2026-12-14T19:44:01.127Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 5,
+  "sourceUrl": "https://rccelta.es/en/equipo/actualidad/celta-squad-list-for-the-final-away-trip-of-the-year-against-espanyol/",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKIWDw81hPwde9FveT73_CFCYTWdMhoD8hAowS5dbl3BoWM8AHaBb7NyR_zak",
+   "credit": "Celta"
+  },
+  "t": {
+   "pt": {
+    "name": "rcd espanyol - celta de vigo",
+    "note": "Busca em alta no Google (México) — 1000+ buscas · via Celta."
+   },
+   "en": {
+    "name": "rcd espanyol - celta de vigo",
+    "note": "Trending Google search (Mexico) — 1000+ searches · via Celta."
+   },
+   "es": {
+    "name": "rcd espanyol - celta de vigo",
+    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía Celta."
+   }
+  },
+  "id": "tr31",
+  "hue": 330
+ },
+ {
+  "collectedAt": "2026-12-14T19:44:01.127Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 6,
+  "sourceUrl": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html",
+  "image": {
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaVV08DobcWMYV5PAWwncejpqcNgPRvTtYLUF2JEEkn8Qvl6BdPhWSSQBtHFA",
+   "credit": "Sports Mole"
+  },
+  "t": {
+   "pt": {
+    "name": "benfica vs",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via Sports Mole."
+   },
+   "en": {
+    "name": "benfica vs",
+    "note": "Trending Google search (Mexico) — 200+ searches · via Sports Mole."
+   },
+   "es": {
+    "name": "benfica vs",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Sports Mole."
+   }
+  },
+  "id": "tr32",
+  "hue": 7
+ },
+ {
+  "collectedAt": "2026-12-14T19:44:01.127Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 7,
+  "sourceUrl": "https://es-us.vida-estilo.yahoo.com/la-unica-pelicula-y-la-serie-de-tv-que-necesitas-ver-para-entender-avengers-doomsday-175743567.html",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVV_xp-9dKcx1OQ2QQY73whqnvovPcywzqo3J4T49cbB9dfY19JRHBXr89VPg",
+   "credit": "Yahoo en Español Vida y Estilo"
+  },
+  "t": {
+   "pt": {
+    "name": "estreno doomsday",
+    "note": "Busca em alta no Google (México) — 1000+ buscas · via Yahoo en Español Vida y Estilo."
+   },
+   "en": {
+    "name": "estreno doomsday",
+    "note": "Trending Google search (Mexico) — 1000+ searches · via Yahoo en Español Vida y Estilo."
+   },
+   "es": {
+    "name": "estreno doomsday",
+    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía Yahoo en Español Vida y Estilo."
+   }
+  },
+  "id": "tr33",
+  "hue": 44
+ },
+ {
+  "collectedAt": "2026-12-14T19:44:01.127Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 8,
+  "sourceUrl": "https://sicnoticias.pt/desporto/futebol-nacional/2026-12-14-video-marco-silva-critica-arbitragem-antes-do-duelo-com-o-sc-braga-erro-claro-fa71e908",
+  "image": {
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSr9WzYehYz4qsd1pBnirRJLHjGF8VM4Qj92849GRm0xeOzolfmBiBsEwGfz_Q",
+   "credit": "SIC Notícias"
+  },
+  "t": {
+   "pt": {
+    "name": "benfica",
+    "note": "Busca em alta no Google (México) — 500+ buscas · via SIC Notícias."
+   },
+   "en": {
+    "name": "benfica",
+    "note": "Trending Google search (Mexico) — 500+ searches · via SIC Notícias."
+   },
+   "es": {
+    "name": "benfica",
+    "note": "Búsqueda en tendencia en Google (México) — 500+ búsquedas · vía SIC Notícias."
+   }
+  },
+  "id": "tr34",
+  "hue": 81
  }
 ]
