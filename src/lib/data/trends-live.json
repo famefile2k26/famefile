@@ -1,6 +1,6 @@
 [
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -24,7 +24,7 @@
   "hue": 300
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -48,7 +48,7 @@
   "hue": 337
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -72,683 +72,627 @@
   "hue": 14
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 1,
-  "sourceUrl": "https://www.rfi.fr/en/sports/20261218-marvel-ous-maxey-guides-sixers-past-mavs",
+  "sourceUrl": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/18/morre-maria-ignez-barbosa-presidente-do-fundo-social-de-santos.ghtml",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL9jz9gxXz7kM4gxV--tkccfMP0ROngBzn_PFiiiKcA7R4lSQW__INI34hyGE",
-   "credit": "RFI"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzFeFvDOHbSN5NWY77jC7lzFtp8bXIiA08ODiH6EcUFmW2b5BKNpKYYFnHkTY",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "76ers x dallas mavericks",
-    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via RFI."
+    "name": "paulo alexandre barbosa",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via G1."
    },
    "en": {
-    "name": "76ers x dallas mavericks",
-    "note": "Trending Google search (Brazil) — 2000+ searches · via RFI."
+    "name": "paulo alexandre barbosa",
+    "note": "Trending Google search (Brazil) — 200+ searches · via G1."
    },
    "es": {
-    "name": "76ers x dallas mavericks",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía RFI."
+    "name": "paulo alexandre barbosa",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía G1."
    }
   },
   "id": "tr4",
   "hue": 51
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 2,
-  "sourceUrl": "https://www.espn.com/nba/recap?gameId=401910132",
+  "sourceUrl": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/17/cleitinho-pede-a-presidente-da-cemig-fim-de-patrocinio-de-r-30-milhoes-ao-minascentro.ghtml",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8SmoWThodDFPbI9Fxau_c41sFaHiiB6KJaBdjeDy0GsqC7vZSLNVzJWmqzUA",
-   "credit": "ESPN"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPPJV8Cr3nQiU81CgC2uQgO9cj2NGcbxYdXprmRVzAoLfPW3bHiKGAhZTQMZc",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "nickeil alexander-walker",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via ESPN."
+    "name": "cemig",
+    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via G1."
    },
    "en": {
-    "name": "nickeil alexander-walker",
-    "note": "Trending Google search (Brazil) — 500+ searches · via ESPN."
+    "name": "cemig",
+    "note": "Trending Google search (Brazil) — 500+ searches · via G1."
    },
    "es": {
-    "name": "nickeil alexander-walker",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía ESPN."
+    "name": "cemig",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía G1."
    }
   },
   "id": "tr5",
   "hue": 88
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 3,
-  "sourceUrl": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
+  "sourceUrl": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/14/martinelli-recebe-sondagens-de-diferentes-mercados-e-fluminense-determina-piso-para-venda.ghtml",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQu5PZxcXgtmJ5xu0GV7bK2RqfO-bYTh0fZfsHIXAaIktTP1vkLUcK1KEIwQc4",
-   "credit": "IGN"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo0dZ4UMbVyYPhTRb1vxjdAvxpBXe98Zlp0O23vfHtjd9RYQNB3N3Lne2v_pg",
+   "credit": "ge"
   },
   "t": {
    "pt": {
-    "name": "avengers secret wars",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via IGN."
+    "name": "palmeiras martinelli",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via ge."
    },
    "en": {
-    "name": "avengers secret wars",
-    "note": "Trending Google search (Brazil) — 100+ searches · via IGN."
+    "name": "palmeiras martinelli",
+    "note": "Trending Google search (Brazil) — 200+ searches · via ge."
    },
    "es": {
-    "name": "avengers secret wars",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía IGN."
+    "name": "palmeiras martinelli",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía ge."
    }
   },
   "id": "tr6",
   "hue": 125
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 4,
-  "sourceUrl": "https://screenrant.com/avengers-doomsday-fantastic-four-vanessa-kirby-mcu-future/",
+  "sourceUrl": "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLy_qBLGf-6ADvXfpazc_CDrIUzwtr3HhnclPsUBhdjSX4qFOkBE88RtITIbQ",
-   "credit": "ScreenRant"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxtFCQEBEaJ4jo7fhb7lagqPwOLTe5DnpEwQgpCP_rR_tCgkGMKMzPqF_vUdc",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "vanessa kirby",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via ScreenRant."
+    "name": "salario minimo",
+    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via G1."
    },
    "en": {
-    "name": "vanessa kirby",
-    "note": "Trending Google search (Brazil) — 100+ searches · via ScreenRant."
+    "name": "salario minimo",
+    "note": "Trending Google search (Brazil) — 2000+ searches · via G1."
    },
    "es": {
-    "name": "vanessa kirby",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía ScreenRant."
+    "name": "salario minimo",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía G1."
    }
   },
   "id": "tr7",
   "hue": 162
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 5,
-  "sourceUrl": "https://g1.globo.com/pop-arte/noticia/2026/12/16/com-elenco-e-diretor-ideais-rauls-acerta-ao-expor-o-impacto-real-por-tras-dos-golpes-virtuais.ghtml",
+  "sourceUrl": "https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=116328",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdxjFy7AXJdj_JSXVgGmYj7EXzfvaSSmCOoFgrhCaKcAPQsc6NQ5YRGvFkyxo",
-   "credit": "G1"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyouDdNBr6ESBbNXJLfPYoNUq9pHaIPRC2qQArWyy8zg6tzIlP8NZSk-lhvvs",
+   "credit": "TJSP"
   },
   "t": {
    "pt": {
-    "name": "rauls elenco",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via G1."
+    "name": "recesso",
+    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via TJSP."
    },
    "en": {
-    "name": "rauls elenco",
-    "note": "Trending Google search (Brazil) — 500+ searches · via G1."
+    "name": "recesso",
+    "note": "Trending Google search (Brazil) — 2000+ searches · via TJSP."
    },
    "es": {
-    "name": "rauls elenco",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía G1."
+    "name": "recesso",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía TJSP."
    }
   },
   "id": "tr8",
   "hue": 199
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "BR",
-  "rank": 6,
-  "sourceUrl": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/17/santos-renova-com-everton-cebolinha.ghtml",
+  "region": "US",
+  "rank": 1,
+  "sourceUrl": "https://www.cidrap.umn.edu/measles/wisconsin-eclipses-pennsylvania-most-measles-cases-us",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTn3RBZroQNI6f8bclr0NHkmwr6COpHwyheAAoUlREeCAQbBRZmud24BPayNk",
-   "credit": "ge"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt-gDMNKGNOMGn12G9caTKQ-PbIVxmmMw2l9a2kG65C5qYTrkni6SSGr0cR_0",
+   "credit": "CIDRAP"
   },
   "t": {
    "pt": {
-    "name": "everton cebolinha santos",
-    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via ge."
+    "name": "wisconsin measles amish outbreak",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via CIDRAP."
    },
    "en": {
-    "name": "everton cebolinha santos",
-    "note": "Trending Google search (Brazil) — 1000+ searches · via ge."
+    "name": "wisconsin measles amish outbreak",
+    "note": "Trending Google search (US) — 200+ searches · via CIDRAP."
    },
    "es": {
-    "name": "everton cebolinha santos",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía ge."
+    "name": "wisconsin measles amish outbreak",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía CIDRAP."
    }
   },
   "id": "tr9",
   "hue": 236
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "BR",
-  "rank": 7,
-  "sourceUrl": "https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/",
+  "region": "US",
+  "rank": 2,
+  "sourceUrl": "https://collider.com/doctor-who-spinoff-war-between-the-land-and-the-sea-disney-plus-release-date/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx6-jql2CiB-bARRBxFvT78eIxDn4bDLk1kj652ieXSvHIKXzYWq_b9Ij4NTI",
-   "credit": "Deadline"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQykLEoPkIRkF5dY30E-pjfsBQ9oEzMCM8u1bB4DDH-P2k_YWXY4XzkybE59Bg",
+   "credit": "Collider"
   },
   "t": {
    "pt": {
-    "name": "attack on titan",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via Deadline."
+    "name": "disney+",
+    "note": "Busca em alta no Google (EUA) — 5000+ buscas · via Collider."
    },
    "en": {
-    "name": "attack on titan",
-    "note": "Trending Google search (Brazil) — 100+ searches · via Deadline."
+    "name": "disney+",
+    "note": "Trending Google search (US) — 5000+ searches · via Collider."
    },
    "es": {
-    "name": "attack on titan",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía Deadline."
+    "name": "disney+",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 5000+ búsquedas · vía Collider."
    }
   },
   "id": "tr10",
   "hue": 273
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "BR",
-  "rank": 8,
-  "sourceUrl": "https://www.cbr.com/thunderbotls-action-disney-plus-success-december-2026/",
+  "region": "US",
+  "rank": 3,
+  "sourceUrl": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZRJmAq9Uihv8k6IsUsQ80FBPz_nb9nYxkE_8FuVwzvxqiBplYI4ymZjwOxU",
-   "credit": "Comic Book Resources"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfjxpqClkZ9wBH7OLoPLSxmpuRxgN1LI5mxOqNCyEv7p3PM4FDxe_KJdCMIfs",
+   "credit": "The Guardian"
   },
   "t": {
    "pt": {
-    "name": "thunderbolts",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Comic Book Resources."
+    "name": "christmas music",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via The Guardian."
    },
    "en": {
-    "name": "thunderbolts",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Comic Book Resources."
+    "name": "christmas music",
+    "note": "Trending Google search (US) — 500+ searches · via The Guardian."
    },
    "es": {
-    "name": "thunderbolts",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Comic Book Resources."
+    "name": "christmas music",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía The Guardian."
    }
   },
   "id": "tr11",
   "hue": 310
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 1,
-  "sourceUrl": "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
+  "rank": 4,
+  "sourceUrl": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiv3jXqlkKW8ewPcEGhVz2_3ZLn_XLVHNm65laTnUpXk9IJ3axrUrqMz4nOcE",
-   "credit": "The Root"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrJJqY7rhd98LuhQKCY1DL3lzY3ibJq1EZBPZpVgzsSCozCThBqn0HZN8UJzI",
+   "credit": "XBOX Wire"
   },
   "t": {
    "pt": {
-    "name": "tom hiddleston",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via The Root."
+    "name": "xbox game pass",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via XBOX Wire."
    },
    "en": {
-    "name": "tom hiddleston",
-    "note": "Trending Google search (US) — 200+ searches · via The Root."
+    "name": "xbox game pass",
+    "note": "Trending Google search (US) — 200+ searches · via XBOX Wire."
    },
    "es": {
-    "name": "tom hiddleston",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía The Root."
+    "name": "xbox game pass",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía XBOX Wire."
    }
   },
   "id": "tr12",
   "hue": 347
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 2,
-  "sourceUrl": "https://www.tmz.com/2026/12/17/kendall-jenner-jacob-elordi-aspen-ski-date/",
+  "rank": 5,
+  "sourceUrl": "https://eldiariony.com/2026/12/17/nueva-jersey-busca-quitar-el-impuesto-a-640-diners-y-darles-creditos-de-25000-para-evitar-que-sigan-cerrando/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSOyMaw3tIHucrE8yiXR1azQd0rQjSP1pFqkkWwlT80CnXeOXd644RqY4UDM4",
-   "credit": "TMZ"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkwAu6fzdsOnfbiPe1x_qg2Ru8z_ehdJ5coyoJKePU65qgLPrbvEGGXu44t-Q",
+   "credit": "El Diario NY"
   },
   "t": {
    "pt": {
-    "name": "kendall jenner",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via TMZ."
+    "name": "impuesto",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via El Diario NY."
    },
    "en": {
-    "name": "kendall jenner",
-    "note": "Trending Google search (US) — 200+ searches · via TMZ."
+    "name": "impuesto",
+    "note": "Trending Google search (US) — 200+ searches · via El Diario NY."
    },
    "es": {
-    "name": "kendall jenner",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía TMZ."
+    "name": "impuesto",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía El Diario NY."
    }
   },
   "id": "tr13",
   "hue": 24
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 3,
-  "sourceUrl": "https://www.slashfilm.com/2347185/avengers-doomsday-marvel-timeline-explained/",
+  "rank": 6,
+  "sourceUrl": "https://www.theguardian.com/culture/video/2026/dec/17/avengers-doomsday-v-streamers-is-cinema-winning-again",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRg6wkB-46t-63KyK80-fY0TEMwuYJEtXuy8f_1dWb6zNdPKo2qAQeYEVXBniU",
-   "credit": "SlashFilm"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpUMMQNvrVMAsfNMFSw3L9U9W4fJ8A7GXpEOqmu6F5R_bx0yeXkKH1J4thbUc",
+   "credit": "The Guardian"
   },
   "t": {
    "pt": {
-    "name": "loki",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via SlashFilm."
+    "name": "disney plus",
+    "note": "Busca em alta no Google (EUA) — 5000+ buscas · via The Guardian."
    },
    "en": {
-    "name": "loki",
-    "note": "Trending Google search (US) — 500+ searches · via SlashFilm."
+    "name": "disney plus",
+    "note": "Trending Google search (US) — 5000+ searches · via The Guardian."
    },
    "es": {
-    "name": "loki",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía SlashFilm."
+    "name": "disney plus",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 5000+ búsquedas · vía The Guardian."
    }
   },
   "id": "tr14",
   "hue": 61
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 4,
-  "sourceUrl": "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
+  "region": "AR",
+  "rank": 1,
+  "sourceUrl": "https://www.infobae.com/sociedad/policiales/2026/12/18/desactivaron-un-paquete-con-explosivos-en-el-edificio-central-de-ypf/",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU",
-   "credit": "MovieWeb"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbtS4mhpAVqyjueh5Ob_JAxCkCLKLiGI1Y84u9Sg43rIBljJDG2g5gCCHL5jU",
+   "credit": "Infobae"
   },
   "t": {
    "pt": {
-    "name": "next marvel movie after doomsday",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via MovieWeb."
+    "name": "ypf",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via Infobae."
    },
    "en": {
-    "name": "next marvel movie after doomsday",
-    "note": "Trending Google search (US) — 200+ searches · via MovieWeb."
+    "name": "ypf",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via Infobae."
    },
    "es": {
-    "name": "next marvel movie after doomsday",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía MovieWeb."
+    "name": "ypf",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía Infobae."
    }
   },
   "id": "tr15",
   "hue": 98
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 5,
-  "sourceUrl": "https://www.newsweek.com/green-card-holders-new-citizenship-application-change-social-media-12837660",
+  "region": "AR",
+  "rank": 2,
+  "sourceUrl": "https://www.rionegro.com.ar/servicios/se-mantiene-el-clima-inestable-en-neuquen-y-rio-negro-donde-se-esperan-lluvias-y-como-seguira-el-viento-4841059/",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-t6RdQ-oVMMpGN0lsz3h2qF_XmPsT9z50mpdLEK_d8--EiJHGOAzmuck4DUw",
-   "credit": "Newsweek"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR69ivmoy58f-26h45paEVXxWOaP--o-JRrhcXYjSSPiSYYmjuIqvHeuEVMSvE",
+   "credit": "Diario Río Negro"
   },
   "t": {
    "pt": {
-    "name": "green card social media requirement",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Newsweek."
+    "name": "viento",
+    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via Diario Río Negro."
    },
    "en": {
-    "name": "green card social media requirement",
-    "note": "Trending Google search (US) — 500+ searches · via Newsweek."
+    "name": "viento",
+    "note": "Trending Google search (Argentina) — 500+ searches · via Diario Río Negro."
    },
    "es": {
-    "name": "green card social media requirement",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Newsweek."
+    "name": "viento",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía Diario Río Negro."
    }
   },
   "id": "tr16",
   "hue": 135
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 6,
-  "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/vanessa-kirby-reveals-strange-reality-183452797.html",
+  "region": "AR",
+  "rank": 3,
+  "sourceUrl": "https://www.lacapital.com.ar/informacion-general/rosario-y-la-provincia-santa-fe-tendran-asueto-administrativo-el-24-y-el-31-diciembre-n10298195.html",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxg2EeuWKEajGwiAXR76Jz-1Rzk_UA8HdmPXSDkVQYM6yqo34ZdU9LnqHJ6W4",
-   "credit": "Yahoo"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMXTfXEHJOmHhqpvt3D1IJyUe370blZCFbE8JQneiQm535YSvjMExak9tl0J4",
+   "credit": "La Capital"
   },
   "t": {
    "pt": {
-    "name": "vanessa kirby",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Yahoo."
+    "name": "la capital",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via La Capital."
    },
    "en": {
-    "name": "vanessa kirby",
-    "note": "Trending Google search (US) — 500+ searches · via Yahoo."
+    "name": "la capital",
+    "note": "Trending Google search (Argentina) — 100+ searches · via La Capital."
    },
    "es": {
-    "name": "vanessa kirby",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Yahoo."
+    "name": "la capital",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía La Capital."
    }
   },
   "id": "tr17",
   "hue": 172
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 7,
-  "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/articles/viola-davis-smiles-she-makes-181020641.html",
+  "region": "AR",
+  "rank": 4,
+  "sourceUrl": "https://www.lanacion.com.ar/clima/mendoza/clima-en-mendoza-observatorio-hoy-cual-es-el-pronostico-del-tiempo-para-el-18-de-diciembre-de-2026-nid17122026/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlC8vYD8sY6kUHLuMhWsvLfhEC99fYuwsAK1af0-YgwRobEXWizPdgaUA6bWQ",
-   "credit": "Yahoo"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ4cISFxT0LcQsXFqUUi7gh8QFgtzi-r7EZ9v2epKLNerxpyMwy116M7yLRU0",
+   "credit": "La Nación"
   },
   "t": {
    "pt": {
-    "name": "viola davis",
-    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via Yahoo."
+    "name": "clima mendoza",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via La Nación."
    },
    "en": {
-    "name": "viola davis",
-    "note": "Trending Google search (US) — 2000+ searches · via Yahoo."
+    "name": "clima mendoza",
+    "note": "Trending Google search (Argentina) — 200+ searches · via La Nación."
    },
    "es": {
-    "name": "viola davis",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía Yahoo."
+    "name": "clima mendoza",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía La Nación."
    }
   },
   "id": "tr18",
   "hue": 209
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 8,
-  "sourceUrl": "https://people.com/simu-liu-anthony-mackie-comment-bonding-over-hating-actor-12390349",
+  "region": "AR",
+  "rank": 5,
+  "sourceUrl": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-el-viernes-arranca-alerta-amarillo-y-tendria-una-maxima-30-n10298229.html",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTpMTgFDAdKRIRscwunCLPXT4bR0gh7DOTnEat0WrBZIdZPO-3YIxYcbguWf0",
-   "credit": "People.com"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNUiA71V3MnWndtV4P2dbwF9hg3QR4ELjqgCqhAmz7UluH5df88yUeqLRIQY8",
+   "credit": "La Capital"
   },
   "t": {
    "pt": {
-    "name": "simu liu",
-    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via People.com."
+    "name": "aire de santa fe",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via La Capital."
    },
    "en": {
-    "name": "simu liu",
-    "note": "Trending Google search (US) — 1000+ searches · via People.com."
+    "name": "aire de santa fe",
+    "note": "Trending Google search (Argentina) — 200+ searches · via La Capital."
    },
    "es": {
-    "name": "simu liu",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía People.com."
+    "name": "aire de santa fe",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía La Capital."
    }
   },
   "id": "tr19",
   "hue": 246
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 1,
-  "sourceUrl": "https://www.infobae.com/espana/cultura/2026/12/17/vengadores-doomsday-llega-a-los-cines-con-infinity-vision-una-forma-especial-de-ver-el-cine-que-tiene-letra-pequena/",
+  "rank": 6,
+  "sourceUrl": "https://www.ciudad.com.ar/espectaculos/2026/12/17/el-importante-logro-academico-que-alcanzo-sofia-bonelli-la-novia-de-claudio-paul-caniggia/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHYTaZbV-kYcE6inZwbJrwImrdBwWOrJ6e1u7WwwgAjGQsiAiGNKDUb-PTjGE",
-   "credit": "Infobae"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_-zRfw53PJ0qZsUgXnmZL_3fODFZUNwTmgqwYG-rMlLki4RrzIrwfJUAVXNE",
+   "credit": "Ciudad Magazine"
   },
   "t": {
    "pt": {
-    "name": "hay escena post credito en doomsday",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Infobae."
+    "name": "sofia bonelli",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Ciudad Magazine."
    },
    "en": {
-    "name": "hay escena post credito en doomsday",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Infobae."
+    "name": "sofia bonelli",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Ciudad Magazine."
    },
    "es": {
-    "name": "hay escena post credito en doomsday",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Infobae."
+    "name": "sofia bonelli",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Ciudad Magazine."
    }
   },
   "id": "tr20",
   "hue": 283
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 2,
-  "sourceUrl": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
+  "region": "MX",
+  "rank": 1,
+  "sourceUrl": "https://wgme.com/news/local/weather-12-17-2026",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0Ywevn-LMz-d1kfojnFpSGN8xtXSi8kZV0AeoudK-YnBvUElgkuiy60Cu5Ok",
-   "credit": "IndieWire"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM5sgm62xA_i5ktFuzSO7dCyFroX6kogzLZP-3wfrMh97jAcmOiUwLpiKbfrw",
+   "credit": "WGME"
   },
   "t": {
    "pt": {
-    "name": "avengers",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via IndieWire."
+    "name": "weather",
+    "note": "Busca em alta no Google (México) — 1000+ buscas · via WGME."
    },
    "en": {
-    "name": "avengers",
-    "note": "Trending Google search (Argentina) — 100+ searches · via IndieWire."
+    "name": "weather",
+    "note": "Trending Google search (Mexico) — 1000+ searches · via WGME."
    },
    "es": {
-    "name": "avengers",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía IndieWire."
+    "name": "weather",
+    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía WGME."
    }
   },
   "id": "tr21",
   "hue": 320
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 3,
-  "sourceUrl": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
+  "region": "MX",
+  "rank": 2,
+  "sourceUrl": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQu5PZxcXgtmJ5xu0GV7bK2RqfO-bYTh0fZfsHIXAaIktTP1vkLUcK1KEIwQc4",
-   "credit": "IGN"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsDXppUWEXpGy2tXBcBGccBS8L_I5eEyfIg6qUrUgNjkHwsEasdHRWIG6E0SU",
+   "credit": "CNN"
   },
   "t": {
    "pt": {
-    "name": "avengers secret wars",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via IGN."
+    "name": "cuba",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via CNN."
    },
    "en": {
-    "name": "avengers secret wars",
-    "note": "Trending Google search (Argentina) — 200+ searches · via IGN."
+    "name": "cuba",
+    "note": "Trending Google search (Mexico) — 200+ searches · via CNN."
    },
    "es": {
-    "name": "avengers secret wars",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía IGN."
+    "name": "cuba",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía CNN."
    }
   },
   "id": "tr22",
   "hue": 357
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 4,
-  "sourceUrl": "https://www.diariodecuyo.com.ar/policiales/murio-un-camionero-un-brutal-vuelco-ruta-20-la-altura-25-mayo-n6591493",
+  "region": "MX",
+  "rank": 3,
+  "sourceUrl": "https://actu.fr/auvergne-rhone-alpes/saint-etienne_42218/meteo-une-periode-agitee-vent-et-neige-dans-la-loire-a-quoi-s-attendre-avant-noel_65197685.html",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZx03uLf1pHyZtDhBrnEiZ7rfE9QKSZERWKunXt2MIsrAjqDEb2bRzVHE82zE",
-   "credit": "Diario de Cuyo"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0lmcLQHQID4lrTFTCEuIqyeRhm9XvnG9gsnMxZz9IHaS6xadRAFXPrEid_Oc",
+   "credit": "Actu.fr"
   },
   "t": {
    "pt": {
-    "name": "canal 13",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Diario de Cuyo."
+    "name": "météo",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Actu.fr."
    },
    "en": {
-    "name": "canal 13",
-    "note": "Trending Google search (Argentina) — 200+ searches · via Diario de Cuyo."
+    "name": "météo",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Actu.fr."
    },
    "es": {
-    "name": "canal 13",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Diario de Cuyo."
+    "name": "météo",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Actu.fr."
    }
   },
   "id": "tr23",
   "hue": 34
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 5,
-  "sourceUrl": "https://www.lanacion.com.ar/seguridad/una-causa-por-drogas-puso-al-descubierto-el-vinculo-de-un-funcionario-judicial-con-una-banda-narco-nid17122026/",
+  "region": "MX",
+  "rank": 4,
+  "sourceUrl": "https://quintanaroo.quadratin.com.mx/desconecta-todo-habra-apagon-en-playa-del-carmen-tulum-y-puerto-morelos/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3r_qNgaxcfASPUUc7jxBvLa2yQGMXJ9HSDngTLZqKWRP35zM6PpXB6MyRWK8",
-   "credit": "La Nación"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRSr_R9U7z3ePqykidjaUWpy3ZvlvX0IKYa6Ijx0jFYcDLijx7HWGb80SKbqs",
+   "credit": "Quadratin Quintana Roo"
   },
   "t": {
    "pt": {
-    "name": "juzgado",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via La Nación."
+    "name": "apagón eléctrico",
+    "note": "Busca em alta no Google (México) — 1000+ buscas · via Quadratin Quintana Roo."
    },
    "en": {
-    "name": "juzgado",
-    "note": "Trending Google search (Argentina) — 200+ searches · via La Nación."
+    "name": "apagón eléctrico",
+    "note": "Trending Google search (Mexico) — 1000+ searches · via Quadratin Quintana Roo."
    },
    "es": {
-    "name": "juzgado",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía La Nación."
+    "name": "apagón eléctrico",
+    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía Quadratin Quintana Roo."
    }
   },
   "id": "tr24",
   "hue": 71
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 6,
-  "sourceUrl": "https://elplanetaurbano.com/2026/12/manu-x-ginobili-5-claves-del-documental-sobre-la-leyenda-del-basquet-argentino/",
+  "region": "MX",
+  "rank": 5,
+  "sourceUrl": "https://www.milenio.com/espectaculos/famosos/christian-nodal-y-angela-aguilar-estrenan-intro-de-su-nuevo-vlog",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhZ9h3bbElXPY_j47bz4oymXovIO35tBswkxpiqU7-Te-Isg_FOqdlNdLTf3c",
-   "credit": "El Planeta Urbano"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWphIYuVOfs9ZHAmA8Rx6mDPMWMZzv2k2JhWVWd7t6tiuJAlb2UHtGnPGMqlI",
+   "credit": "MILENIO"
   },
   "t": {
    "pt": {
-    "name": "manu ginobili",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via El Planeta Urbano."
+    "name": "christian nodal &amp; ángela aguilar",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via MILENIO."
    },
    "en": {
-    "name": "manu ginobili",
-    "note": "Trending Google search (Argentina) — 200+ searches · via El Planeta Urbano."
+    "name": "christian nodal &amp; ángela aguilar",
+    "note": "Trending Google search (Mexico) — 100+ searches · via MILENIO."
    },
    "es": {
-    "name": "manu ginobili",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía El Planeta Urbano."
+    "name": "christian nodal &amp; ángela aguilar",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía MILENIO."
    }
   },
   "id": "tr25",
   "hue": 108
  },
  {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "AR",
-  "rank": 7,
-  "sourceUrl": "https://tn.com.ar/show/famosos/2026/12/17/marta-fort-se-lamento-por-no-poder-festejar-navidad-con-rocio-marengo-yo-siempre-intente-unir-a-todos/",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReGvcDk_o65eyFsGjJe3amigWI4z-CSkq9XMaNwdYiVoHq7x_qwdxVz4a52-Q",
-   "credit": "TN"
-  },
-  "t": {
-   "pt": {
-    "name": "marta fort",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via TN."
-   },
-   "en": {
-    "name": "marta fort",
-    "note": "Trending Google search (Argentina) — 200+ searches · via TN."
-   },
-   "es": {
-    "name": "marta fort",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía TN."
-   }
-  },
-  "id": "tr26",
-  "hue": 145
- },
- {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "AR",
-  "rank": 8,
-  "sourceUrl": "https://www.ambito.com/finanzas/los-bonos-dolares-pierden-impulso-respaldo-eeuu-pero-el-riesgo-pais-sigue-debajo-los-900-puntos-n6356905",
-  "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJNWbeK_kuTqOP2JD-zqZKK-0IExPGKHfH-BTwEqvoFIOciISMt3VyQuJttjs",
-   "credit": "Ambito"
-  },
-  "t": {
-   "pt": {
-    "name": "ámbito financiero",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Ambito."
-   },
-   "en": {
-    "name": "ámbito financiero",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Ambito."
-   },
-   "es": {
-    "name": "ámbito financiero",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Ambito."
-   }
-  },
-  "id": "tr27",
-  "hue": 182
- },
- {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
+  "collectedAt": "2026-12-18T13:04:53.730Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 1,
+  "rank": 6,
   "sourceUrl": "https://www.unotv.com/clima/lluvia-frente-frio-mexico/",
   "image": {
    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNGsPeR7d_Iv-227dXXGHr_V77qYWaxuaFT8kTt1SkprnFdJjg9MA7ZhFEYSM",
@@ -756,215 +700,19 @@
   },
   "t": {
    "pt": {
-    "name": "lluvia",
-    "note": "Busca em alta no Google (México) — 500+ buscas · via UnoTV."
+    "name": "frente frío",
+    "note": "Busca em alta no Google (México) — 200000+ buscas · via UnoTV."
    },
    "en": {
-    "name": "lluvia",
-    "note": "Trending Google search (Mexico) — 500+ searches · via UnoTV."
+    "name": "frente frío",
+    "note": "Trending Google search (Mexico) — 200000+ searches · via UnoTV."
    },
    "es": {
-    "name": "lluvia",
-    "note": "Búsqueda en tendencia en Google (México) — 500+ búsquedas · vía UnoTV."
+    "name": "frente frío",
+    "note": "Búsqueda en tendencia en Google (México) — 200000+ búsquedas · vía UnoTV."
    }
   },
-  "id": "tr28",
-  "hue": 219
- },
- {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 2,
-  "sourceUrl": "https://www.denofgeek.com/movies/avengers-doomsday-james-marsden-rebecca-romijn-kelsey-grammer-goodybe-x-men/",
-  "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHhUiPheSsUnDI8Uu-yJxgZI6-LTpWuoNU5qJ-a2SAT-3yBUxaQ57TIsUCVE0",
-   "credit": "Den of Geek"
-  },
-  "t": {
-   "pt": {
-    "name": "james marsden",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Den of Geek."
-   },
-   "en": {
-    "name": "james marsden",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Den of Geek."
-   },
-   "es": {
-    "name": "james marsden",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Den of Geek."
-   }
-  },
-  "id": "tr29",
-  "hue": 256
- },
- {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 3,
-  "sourceUrl": "https://www.tvazteca.com/aztecauno/la-granja-vip/premios-granjeros-2026-lista-completa-de-ganadores-por-categoria-de-la-granja-vip-segunda-temporada/",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSN3H8s2Uvn5ospk0s-akxXJYsFE3lpYWKUf0KncIttHv8XSX2IO4WJ0TYify0",
-   "credit": "TV Azteca"
-  },
-  "t": {
-   "pt": {
-    "name": "la granja vip cómo votar",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via TV Azteca."
-   },
-   "en": {
-    "name": "la granja vip cómo votar",
-    "note": "Trending Google search (Mexico) — 200+ searches · via TV Azteca."
-   },
-   "es": {
-    "name": "la granja vip cómo votar",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía TV Azteca."
-   }
-  },
-  "id": "tr30",
-  "hue": 293
- },
- {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 4,
-  "sourceUrl": "https://variety.com/2026/film/news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1236974223/",
-  "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5PYQ0pudYtGivZ7umJzyigDHOAT3T0e9xX0nELhJykRKxglHoQO6MIpIZdZc",
-   "credit": "Variety"
-  },
-  "t": {
-   "pt": {
-    "name": "patrick stewart",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Variety."
-   },
-   "en": {
-    "name": "patrick stewart",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Variety."
-   },
-   "es": {
-    "name": "patrick stewart",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Variety."
-   }
-  },
-  "id": "tr31",
-  "hue": 330
- },
- {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 5,
-  "sourceUrl": "https://racer.com/2026/12/17/wolff-confident-russell-will-rebound-in-2027",
-  "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQP8LDxnDtitjR8Lw0S_wO8xYXEOuyq2aufpMhHyT5cn9NNM1E4S_KW3HPcs1s",
-   "credit": "RACER - Racing News"
-  },
-  "t": {
-   "pt": {
-    "name": "mercedes formula 1",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via RACER - Racing News."
-   },
-   "en": {
-    "name": "mercedes formula 1",
-    "note": "Trending Google search (Mexico) — 100+ searches · via RACER - Racing News."
-   },
-   "es": {
-    "name": "mercedes formula 1",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía RACER - Racing News."
-   }
-  },
-  "id": "tr32",
-  "hue": 7
- },
- {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 6,
-  "sourceUrl": "https://www.nfl.com/news/week-15-thursday-night-inactives-san-francisco-49ers-at-los-angeles-chargers",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjicpQMGwAyvukjIMMtO6Ml9oZKdo-U5kzatTD5teENkOH76tPzQzu6Y0lJcI",
-   "credit": "NFL.com"
-  },
-  "t": {
-   "pt": {
-    "name": "san francisco 49ers vs chargers",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via NFL.com."
-   },
-   "en": {
-    "name": "san francisco 49ers vs chargers",
-    "note": "Trending Google search (Mexico) — 200+ searches · via NFL.com."
-   },
-   "es": {
-    "name": "san francisco 49ers vs chargers",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía NFL.com."
-   }
-  },
-  "id": "tr33",
-  "hue": 44
- },
- {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 7,
-  "sourceUrl": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_X_Aus21-hjvsVxT_aI4l97QzPBKQFtrgqKEyKSrXHV0gC3ztrSC1kxLrBmI",
-   "credit": "ESPN"
-  },
-  "t": {
-   "pt": {
-    "name": "49ers standings",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via ESPN."
-   },
-   "en": {
-    "name": "49ers standings",
-    "note": "Trending Google search (Mexico) — 200+ searches · via ESPN."
-   },
-   "es": {
-    "name": "49ers standings",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía ESPN."
-   }
-  },
-  "id": "tr34",
-  "hue": 81
- },
- {
-  "collectedAt": "2026-12-18T05:39:49.102Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 8,
-  "sourceUrl": "https://www.elfinanciero.com.mx/empresas/2026/12/17/que-pasara-con-tu-numero-y-servicio-luego-de-que-movistar-fue-comprada-por-oxio/",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx5DTGZkf_CaSJgv2EYNUmHU5Cq-fRCTwOIChQmAcyC0F_E2Qw56hVQxwYDpk",
-   "credit": "El Financiero"
-  },
-  "t": {
-   "pt": {
-    "name": "movistar",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via El Financiero."
-   },
-   "en": {
-    "name": "movistar",
-    "note": "Trending Google search (Mexico) — 200+ searches · via El Financiero."
-   },
-   "es": {
-    "name": "movistar",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía El Financiero."
-   }
-  },
-  "id": "tr35",
-  "hue": 118
+  "id": "tr26",
+  "hue": 145
  }
 ]
