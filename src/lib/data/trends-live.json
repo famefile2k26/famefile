@@ -1,6 +1,6 @@
 [
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -24,7 +24,7 @@
   "hue": 300
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -32,15 +32,15 @@
   "sourceUrl": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en?countryCode=BR&period=7",
   "t": {
    "pt": {
-    "name": "#buckyirving",
+    "name": "#zerotohero",
     "note": "Hashtag em alta no TikTok (global) — #2 na semana."
    },
    "en": {
-    "name": "#buckyirving",
+    "name": "#zerotohero",
     "note": "Trending TikTok hashtag (global) — #2 this week."
    },
    "es": {
-    "name": "#buckyirving",
+    "name": "#zerotohero",
     "note": "Hashtag en tendencia en TikTok (global) — #2 de la semana."
    }
   },
@@ -48,7 +48,7 @@
   "hue": 337
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -72,899 +72,759 @@
   "hue": 14
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 1,
-  "sourceUrl": "https://g1.globo.com/mundo/noticia/2026/12/21/presidente-do-mexico-pede-que-nao-haja-intervencao-militar-em-cuba.ghtml",
+  "sourceUrl": "https://noticiasdatv.uol.com.br/noticia/audiencias/final-de-reis-supera-ratinho-mas-record-perde-vice-lideranca-com-quilos-mortais-161220",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7vTZdOqg0wvXyAsfC7Gt1a_U-hLEEev7dDJdcLbjBcrTYhd4B8YonyCmetFA",
-   "credit": "G1"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZbb6RUdSuuUsVWoxgxMI9q7UBu-S1RJW8fGioFiJ0mQCasbM7lbMAk75Z53Y",
+   "credit": "Notícias da TV"
   },
   "t": {
    "pt": {
-    "name": "china",
-    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via G1."
+    "name": "ratinho",
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via Notícias da TV."
    },
    "en": {
-    "name": "china",
-    "note": "Trending Google search (Brazil) — 1000+ searches · via G1."
+    "name": "ratinho",
+    "note": "Trending Google search (Brazil) — 100+ searches · via Notícias da TV."
    },
    "es": {
-    "name": "china",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía G1."
+    "name": "ratinho",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía Notícias da TV."
    }
   },
   "id": "tr4",
   "hue": 51
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 2,
-  "sourceUrl": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/21/iza-e-paolla-oliveira-ensaio-de-rua-imperatriz-leopoldinense.ghtml",
+  "sourceUrl": "https://basketnews.com/news-261697-what-happened-to-ja-morant-blazers-star-suffers-injury-exit-vs-nets.html",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOtlqO-kbyZlI0ICL2_Jxp0T2Dz22pewA8N53lmOYOcWfbbXaJyUd_oa2ZrZk",
-   "credit": "G1"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1cnzV8-azKcLZUZ04gPO-8pbp9hRCvsf7pkvspDXMW79IGCWoFExcjsS4_Nc",
+   "credit": "BasketNews.com"
   },
   "t": {
    "pt": {
-    "name": "paola oliveira",
-    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via G1."
+    "name": "ja morant",
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via BasketNews.com."
    },
    "en": {
-    "name": "paola oliveira",
-    "note": "Trending Google search (Brazil) — 1000+ searches · via G1."
+    "name": "ja morant",
+    "note": "Trending Google search (Brazil) — 100+ searches · via BasketNews.com."
    },
    "es": {
-    "name": "paola oliveira",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía G1."
+    "name": "ja morant",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía BasketNews.com."
    }
   },
   "id": "tr5",
   "hue": 88
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 3,
-  "sourceUrl": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week",
+  "sourceUrl": "https://redeglobo.globo.com/novidades/filmes/noticia/tela-quente-veja-o-filme-desta-segunda-feira-21-na-tv-globo.ghtml",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEwXnVRCWUh-i6ucuMhleH6q3kIpJHO8t786LPZpFkWwrdu-eccAVunfluB8A",
-   "credit": "ESPN"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUdLeNdAGrxP9k19kb8cBduLG5e6NL2KGYiuVJfLOMApoJwR3T5NMNiba4aRU",
+   "credit": "Globo"
   },
   "t": {
    "pt": {
-    "name": "joel embiid",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via ESPN."
+    "name": "the flash",
+    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via Globo."
    },
    "en": {
-    "name": "joel embiid",
-    "note": "Trending Google search (Brazil) — 100+ searches · via ESPN."
+    "name": "the flash",
+    "note": "Trending Google search (Brazil) — 500+ searches · via Globo."
    },
    "es": {
-    "name": "joel embiid",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía ESPN."
+    "name": "the flash",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía Globo."
    }
   },
   "id": "tr6",
   "hue": 125
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 4,
-  "sourceUrl": "https://te24.it/2026/12/21/meteo-natale-tra-nebbia-e-temperature-miti-in-montagna-a-capodanno-possibile-svolta-fredda/",
+  "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGo8LS97aC8lu8WKuK1BNu2qS_ubDncSxwaxL5ySMVIkLrGLTlBokSq0A3eCk",
-   "credit": "https://te24.it/"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJQAQL8q_LQEsRkZrTmW7LK1n7DtbDbiNzRnGeSPVto2sGbOWbkViYpwI-7h8",
+   "credit": "Bloomberg.com"
   },
   "t": {
    "pt": {
-    "name": "neve",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via https://te24.it/."
+    "name": "flash",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Bloomberg.com."
    },
    "en": {
-    "name": "neve",
-    "note": "Trending Google search (Brazil) — 200+ searches · via https://te24.it/."
+    "name": "flash",
+    "note": "Trending Google search (Brazil) — 200+ searches · via Bloomberg.com."
    },
    "es": {
-    "name": "neve",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía https://te24.it/."
+    "name": "flash",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Bloomberg.com."
    }
   },
   "id": "tr7",
   "hue": 162
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 5,
-  "sourceUrl": "https://www.elcorreo.com/athletic/var-cuesta-roja-williams-expulsado-diez-anos-20261221220138-nt.html",
+  "sourceUrl": "https://www.nba.com/watch/video/charlotte-hornets-vs-philadelphia-76ers-1st-half-highlights-4?plsrc=nba&amp;collection=lebron-james",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSJBGLTCs9V_DvparYTfVUR1xMrlFWpCn1HqVPMD46E3b9IqbJXm0QZRnDhb4",
-   "credit": "El Correo"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBlperrm6eDqnwtQRRUtptiFOwVy-vS8HpulpJTVkD3KDzqvqpSIkItp7e1ps",
+   "credit": "NBA.com"
   },
   "t": {
    "pt": {
-    "name": "iñaki williams",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via El Correo."
+    "name": "philadelphia 76ers",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via NBA.com."
    },
    "en": {
-    "name": "iñaki williams",
-    "note": "Trending Google search (Brazil) — 200+ searches · via El Correo."
+    "name": "philadelphia 76ers",
+    "note": "Trending Google search (Brazil) — 200+ searches · via NBA.com."
    },
    "es": {
-    "name": "iñaki williams",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía El Correo."
+    "name": "philadelphia 76ers",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía NBA.com."
    }
   },
   "id": "tr8",
   "hue": 199
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 6,
-  "sourceUrl": "https://investnews.com.br/negocios/csn-negocia-emprestimo-para-aliviar-caixa/",
+  "sourceUrl": "https://www.elle.com/culture/celebrities/a74720659/justin-trudeau-katy-perry-relationship-details-mug-of-life-interview/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQesciPau1UqVsHLkrDnzzE47Vv-sVTrJ5ZPuQcKlLZrLCU9z97cRaKMdg5S0A",
-   "credit": "InvestNews"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFMeR1Oe-L2n1Xw-t24O-UCT1EzSI9omVdXKu5I6ky--gn1uZNF_qtBak4k7o",
+   "credit": "ELLE"
   },
   "t": {
    "pt": {
-    "name": "csna3",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via InvestNews."
+    "name": "justin trudeau",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via ELLE."
    },
    "en": {
-    "name": "csna3",
-    "note": "Trending Google search (Brazil) — 200+ searches · via InvestNews."
+    "name": "justin trudeau",
+    "note": "Trending Google search (Brazil) — 200+ searches · via ELLE."
    },
    "es": {
-    "name": "csna3",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía InvestNews."
+    "name": "justin trudeau",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía ELLE."
    }
   },
   "id": "tr9",
   "hue": 236
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 7,
-  "sourceUrl": "https://ge.globo.com/rs/futebol/noticia/2026/12/21/gremio-avanca-em-troca-com-o-flamengo-por-luiz-araujo-saiba.ghtml",
+  "sourceUrl": "https://g1.globo.com/ba/bahia/videos-batv/video/731-mil-mulheres-sofreram-violencia-na-bahia-em-um-ano-15354253.ghtml",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaclw8LwekfL5zkhYh9osnVNdMGuHsmoDlzxufeNE_37r7GekjP7af-IcfCbw",
-   "credit": "ge"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQK-_oZ6AdBt1Wut2ISe05LX8R-GjLFE3NDGDbn5DqbPki3Wkz5rPPvu1JrDmw",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "irmão luiz araújo",
-    "note": "Busca em alta no Google (Brasil) — 5000+ buscas · via ge."
+    "name": "ibge",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via G1."
    },
    "en": {
-    "name": "irmão luiz araújo",
-    "note": "Trending Google search (Brazil) — 5000+ searches · via ge."
+    "name": "ibge",
+    "note": "Trending Google search (Brazil) — 200+ searches · via G1."
    },
    "es": {
-    "name": "irmão luiz araújo",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 5000+ búsquedas · vía ge."
+    "name": "ibge",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía G1."
    }
   },
   "id": "tr10",
   "hue": 273
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 8,
-  "sourceUrl": "https://as.com/futbol/internacional/chelsea-aston-villa-en-directo-premier-league-hoy-en-vivo-f202612-d/",
+  "sourceUrl": "https://www.vavel.com/br/basquete/2026/12/22/1284747-pacers-x-lakers-ao-vivo-nba.html",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb_Q54eHo2T5p0UxntrXSHCouv-o8hpKUq1STuNr2zBobTUCw1JkYrebG1TEU",
-   "credit": "Diario AS"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTH87lk35BTZFSOCX7kKVkjPzaP9AnX32zV82WDrgtkDuXxQcbIEegUF-U1P0Y",
+   "credit": "VAVEL.com"
   },
   "t": {
    "pt": {
-    "name": "emiliano martínez",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Diario AS."
+    "name": "lakers x pacers",
+    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via VAVEL.com."
    },
    "en": {
-    "name": "emiliano martínez",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Diario AS."
+    "name": "lakers x pacers",
+    "note": "Trending Google search (Brazil) — 2000+ searches · via VAVEL.com."
    },
    "es": {
-    "name": "emiliano martínez",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Diario AS."
+    "name": "lakers x pacers",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía VAVEL.com."
    }
   },
   "id": "tr11",
   "hue": 310
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 1,
-  "sourceUrl": "https://dailycannon.com/2026/12/arsenal-scout-froholdt-porto-liverpool/",
+  "sourceUrl": "https://www.denverstiffs.com/preview-nuggets-travel-to-los-angeles-to-face-aaron-gordon-and-the-clippers/",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFajElsmkHLxomqbehGu-MFX1spIKRqQd317TjP6zlA-BbD1oyyWhRyDf0nyU",
-   "credit": "Daily Cannon"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCWcCff8r0psVsq1YQWRfu1D5Q8SQhDY7wMKpid-yZTfcmCosMQQJFiUXBHqA",
+   "credit": "Denver Stiffs"
   },
   "t": {
    "pt": {
-    "name": "porto fc",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Daily Cannon."
+    "name": "nuggets vs clippers",
+    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via Denver Stiffs."
    },
    "en": {
-    "name": "porto fc",
-    "note": "Trending Google search (US) — 500+ searches · via Daily Cannon."
+    "name": "nuggets vs clippers",
+    "note": "Trending Google search (US) — 2000+ searches · via Denver Stiffs."
    },
    "es": {
-    "name": "porto fc",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Daily Cannon."
+    "name": "nuggets vs clippers",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía Denver Stiffs."
    }
   },
   "id": "tr12",
   "hue": 347
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 2,
-  "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/tulsa-golden-hurricane-vs-san-francisco-dons-prediction-odds-2026-12-21/",
+  "sourceUrl": "https://www.nba.com/watch/video/game-recap-trail-blazers-119-hornets-108-dec-19",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCH3rnA9A8cYyr7m4Eazv4gsqo0Wug2AX1YCslySQTpg4rAXxbmvNRpefj9lc",
-   "credit": "Sportsgambler"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSa3WQk-tbmf2leK1eUnRqkZBhOnNwA1PBJpXH_c4jT9msndDgt2F21rweEysI",
+   "credit": "NBA.com"
   },
   "t": {
    "pt": {
-    "name": "tulsa basketball",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Sportsgambler."
+    "name": "ja morant",
+    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via NBA.com."
    },
    "en": {
-    "name": "tulsa basketball",
-    "note": "Trending Google search (US) — 200+ searches · via Sportsgambler."
+    "name": "ja morant",
+    "note": "Trending Google search (US) — 2000+ searches · via NBA.com."
    },
    "es": {
-    "name": "tulsa basketball",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Sportsgambler."
+    "name": "ja morant",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía NBA.com."
    }
   },
   "id": "tr13",
   "hue": 24
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 3,
-  "sourceUrl": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
+  "sourceUrl": "https://www.ninersnation.com/san-francisco-49ers-odds/167534/49ers-vs-chiefs-odds-week-16-opening-lines-point-spread-total",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSYVKiDAPuvkq-mSA8TS-KQ_q0hxgHmAzWZMLVID2Txkec1zYFf3BM_ZS-Z20",
-   "credit": "Yahoo Finance"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNpEuSxEiujj_MMrPjH6P9Sl8mO7PNvXobB8R81sT8C1mVN0nqmt7ecj8FeKk",
+   "credit": "Niners Nation"
   },
   "t": {
    "pt": {
-    "name": "stock",
-    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via Yahoo Finance."
+    "name": "fred warner",
+    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via Niners Nation."
    },
    "en": {
-    "name": "stock",
-    "note": "Trending Google search (US) — 2000+ searches · via Yahoo Finance."
+    "name": "fred warner",
+    "note": "Trending Google search (US) — 2000+ searches · via Niners Nation."
    },
    "es": {
-    "name": "stock",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía Yahoo Finance."
+    "name": "fred warner",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía Niners Nation."
    }
   },
   "id": "tr14",
   "hue": 61
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 4,
-  "sourceUrl": "https://www.sportsmole.co.uk/football/rio-ave/news/rio-ave-vs-benfica-prediction-team-news-lineups_611543.html",
+  "sourceUrl": "https://gizmodo.com/avengers-secret-wars-has-invaded-marvels-instagram-accounts-2000854898",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1n0dJykh976baq0YS9lCUVkKkkczq9H3PLYl6QF-ifMYnZAdhWWCmo2srYPA",
-   "credit": "Sports Mole"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRb63zpr-9N2PSDzKfL187ckLdBg069m0MgqLm0Nf7rIn8RVgqsvrFpi4cneWk",
+   "credit": "Gizmodo"
   },
   "t": {
    "pt": {
-    "name": "rio ave f.c. vs benfica standings",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Sports Mole."
+    "name": "thor loki after avengers doomsday",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Gizmodo."
    },
    "en": {
-    "name": "rio ave f.c. vs benfica standings",
-    "note": "Trending Google search (US) — 200+ searches · via Sports Mole."
+    "name": "thor loki after avengers doomsday",
+    "note": "Trending Google search (US) — 500+ searches · via Gizmodo."
    },
    "es": {
-    "name": "rio ave f.c. vs benfica standings",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Sports Mole."
+    "name": "thor loki after avengers doomsday",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Gizmodo."
    }
   },
   "id": "tr15",
   "hue": 98
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 5,
-  "sourceUrl": "https://people.com/princess-beatrice-husband-leaves-sweet-comment-kate-middleton-prince-william-christmas-card-12403205",
+  "sourceUrl": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-21/ja-morant-nose-wont-return-monday-vs-nets",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkGat5H1CIDy9-CHcMjpd7dmiB6mLWergeFELmjno5Tz4SVXRQCtv9I0Ut_w8",
-   "credit": "People.com"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQI5_r8NIbACy_DcRbUmJuWIKLPgaKx3L9Ygwu9iIqu5fDxaG34_rQIqZgFf8",
+   "credit": "NBC Sports"
   },
   "t": {
    "pt": {
-    "name": "edoardo mapelli mozzi",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via People.com."
+    "name": "ja morant injury",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via NBC Sports."
    },
    "en": {
-    "name": "edoardo mapelli mozzi",
-    "note": "Trending Google search (US) — 500+ searches · via People.com."
+    "name": "ja morant injury",
+    "note": "Trending Google search (US) — 200+ searches · via NBC Sports."
    },
    "es": {
-    "name": "edoardo mapelli mozzi",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía People.com."
+    "name": "ja morant injury",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía NBC Sports."
    }
   },
   "id": "tr16",
   "hue": 135
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 6,
-  "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
+  "sourceUrl": "https://sports.yahoo.com/nfl/articles/andy-reid-aims-join-bill-225611686.html",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2cPYSPKWJUSbIZy6le3Vj7SLZSKdLtlhgyuhwgxuaJb_ZJpopviXVQNeYhBI",
-   "credit": "ESPN"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDaFlakC5UHO34MzoIVY-d5O-t0RsemEuGv46t79rRQj53VbWvoKZhdi4Mv6k",
+   "credit": "Yahoo Sports"
   },
   "t": {
    "pt": {
-    "name": "epl",
-    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via ESPN."
+    "name": "andy reid",
+    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via Yahoo Sports."
    },
    "en": {
-    "name": "epl",
-    "note": "Trending Google search (US) — 2000+ searches · via ESPN."
+    "name": "andy reid",
+    "note": "Trending Google search (US) — 2000+ searches · via Yahoo Sports."
    },
    "es": {
-    "name": "epl",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía ESPN."
+    "name": "andy reid",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía Yahoo Sports."
    }
   },
   "id": "tr17",
   "hue": 172
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 7,
-  "sourceUrl": "https://www.hola.com/us/celebrities/20261221942295/jennifer-lopez-ben-affleck-new-romance-rumors-after-divorce/",
+  "region": "AR",
+  "rank": 1,
+  "sourceUrl": "https://bolavip.com/en/nba/los-angeles-lakers-news-and-rumors-today-december-21-2026",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMrC7KbuplYIbuulSqtUMZ-BcCMppGzZCZDBRfJvTPAH149dyDJCILI1cRmzs",
-   "credit": "HOLA"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgRoXqFh740iY3KG71lj1Qzx_B6DUGNzNU_MrmrsV4B4PY3fUau96aEK33e44",
+   "credit": "Bolavip US"
   },
   "t": {
    "pt": {
-    "name": "ben affleck",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via HOLA."
+    "name": "lakers - pacers",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Bolavip US."
    },
    "en": {
-    "name": "ben affleck",
-    "note": "Trending Google search (US) — 500+ searches · via HOLA."
+    "name": "lakers - pacers",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Bolavip US."
    },
    "es": {
-    "name": "ben affleck",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía HOLA."
+    "name": "lakers - pacers",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Bolavip US."
    }
   },
   "id": "tr18",
   "hue": 209
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 8,
-  "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+  "region": "AR",
+  "rank": 2,
+  "sourceUrl": "https://www.eltrecetv.com.ar/la-noche-de-mirtha/2026/12/21/el-inolvidable-comienzo-del-especial-de-mirtha-legrand-sorpresa-musical-y-mucha-emocion/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdwicGZISQocIsBXh_oPTSvx_dA-yTLNWen1Y3jG7yYHBt5s0I3HfdsHZTxbs",
-   "credit": "Al Jazeera"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ81VFins-O3pLhtLi_rLJM9e-4NggxEMQ_2CymNdm61_tNoV2wYwt70u2IiwI",
+   "credit": "eltrecetv"
   },
   "t": {
    "pt": {
-    "name": "iraq",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Al Jazeera."
+    "name": "susana gimenez",
+    "note": "Busca em alta no Google (Argentina) — 10000+ buscas · via eltrecetv."
    },
    "en": {
-    "name": "iraq",
-    "note": "Trending Google search (US) — 200+ searches · via Al Jazeera."
+    "name": "susana gimenez",
+    "note": "Trending Google search (Argentina) — 10000+ searches · via eltrecetv."
    },
    "es": {
-    "name": "iraq",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Al Jazeera."
+    "name": "susana gimenez",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 10000+ búsquedas · vía eltrecetv."
    }
   },
   "id": "tr19",
   "hue": 246
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 1,
-  "sourceUrl": "https://www.sportsmole.co.uk/football/rio-ave/news/rio-ave-vs-benfica-prediction-team-news-lineups_611543.html",
+  "rank": 3,
+  "sourceUrl": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1n0dJykh976baq0YS9lCUVkKkkczq9H3PLYl6QF-ifMYnZAdhWWCmo2srYPA",
-   "credit": "Sports Mole"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC4DVd-Kfi2BkB-AzWqNkJE-budWHhYTNbcSTUgYoEatbUod7YMLzpWnJC2oI",
+   "credit": "GamesIndustry.biz"
   },
   "t": {
    "pt": {
-    "name": "posiciones de rio ave contra benfica",
-    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via Sports Mole."
+    "name": "roblox replay",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via GamesIndustry.biz."
    },
    "en": {
-    "name": "posiciones de rio ave contra benfica",
-    "note": "Trending Google search (Argentina) — 500+ searches · via Sports Mole."
+    "name": "roblox replay",
+    "note": "Trending Google search (Argentina) — 100+ searches · via GamesIndustry.biz."
    },
    "es": {
-    "name": "posiciones de rio ave contra benfica",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía Sports Mole."
+    "name": "roblox replay",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía GamesIndustry.biz."
    }
   },
   "id": "tr20",
   "hue": 283
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 2,
-  "sourceUrl": "https://www.avfc.co.uk/news/2026/december/15/news-alysson-named-november-potm/",
+  "rank": 4,
+  "sourceUrl": "https://radiomitre.cienradios.com/espectaculos/de-que-murio-danielito-tinayre-el-hijo-de-mirtha-legrand-la-enfermdad-que-lo-aparto-de-la-vida-publica-en-1999/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSBR3P8D6qJGHGGQk8MolsUdFjee8mWYsaG5DMh0-f3SwyYpVB_6xUIVPf8A8",
-   "credit": "Aston Villa"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbH622uFnlBYBfll6XIMrFLWtOW3jAsDM4Ee_Rr6yMwtTgJsyfazxj0rZmZnE",
+   "credit": "Radio Mitre"
   },
   "t": {
    "pt": {
-    "name": "alysson",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Aston Villa."
+    "name": "daniel tinayre",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via Radio Mitre."
    },
    "en": {
-    "name": "alysson",
-    "note": "Trending Google search (Argentina) — 200+ searches · via Aston Villa."
+    "name": "daniel tinayre",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via Radio Mitre."
    },
    "es": {
-    "name": "alysson",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Aston Villa."
+    "name": "daniel tinayre",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía Radio Mitre."
    }
   },
   "id": "tr21",
   "hue": 320
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 3,
-  "sourceUrl": "https://pe.usembassy.gov/lockheed-martin-welcomes-peruvian-delegation-to-greenville-f-16-production-facility/",
+  "rank": 5,
+  "sourceUrl": "https://gshow.globo.com/cultura-pop/musica/noticia/xuxa-encanta-o-maracana-ao-entrar-com-sasha-gravida-no-palco.ghtml",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYDgSGjEoZR5Hi88rmxC27VERMbf02t2TDg1bd1sG690jPh8l494YeHdIsqsE",
-   "credit": "U.S. Embassy in Peru (.gov)"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWnDR4n-vM10i717ZnX1q81lNl2E4upo77p3aYh1NU4erArZcWKvqLoZ8C63g",
+   "credit": "Gshow"
   },
   "t": {
    "pt": {
-    "name": "lockheed martin f-16 fighting falcon",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via U.S. Embassy in Peru (.gov)."
+    "name": "nave de xuxa",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via Gshow."
    },
    "en": {
-    "name": "lockheed martin f-16 fighting falcon",
-    "note": "Trending Google search (Argentina) — 200+ searches · via U.S. Embassy in Peru (.gov)."
+    "name": "nave de xuxa",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via Gshow."
    },
    "es": {
-    "name": "lockheed martin f-16 fighting falcon",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía U.S. Embassy in Peru (.gov)."
+    "name": "nave de xuxa",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía Gshow."
    }
   },
   "id": "tr22",
   "hue": 357
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 4,
-  "sourceUrl": "https://roundtable.io/sports/soccer/premier-league/XohD5PLpfivlhGCtNm6W",
+  "rank": 6,
+  "sourceUrl": "https://www.canal13sanjuan.com/policial/ruedas-hacia-arriba--un-vuelco-en-santa-lucia-obligo-a-desviar-el-transito_a6b27c3691aa56c598110f0bd",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuVuz_xrqPnavtbnoiXWpN78ckq1OSKVcK1422RVv7CUIHtDzg4GhS0CtZLTU",
-   "credit": "roundtable.io"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRUwIT23olENrgt2JekKWntNkaP9_R6BIp6bSbFyIal9nMQr8AcoS8s-kDVQk",
+   "credit": "Diario 13 San Juan"
   },
   "t": {
    "pt": {
-    "name": "aston villa",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via roundtable.io."
+    "name": "canal 13",
+    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via Diario 13 San Juan."
    },
    "en": {
-    "name": "aston villa",
-    "note": "Trending Google search (Argentina) — 200+ searches · via roundtable.io."
+    "name": "canal 13",
+    "note": "Trending Google search (Argentina) — 500+ searches · via Diario 13 San Juan."
    },
    "es": {
-    "name": "aston villa",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía roundtable.io."
+    "name": "canal 13",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía Diario 13 San Juan."
    }
   },
   "id": "tr23",
   "hue": 34
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 5,
-  "sourceUrl": "https://www.clarin.com/politica/numero-serie-prueba-direcciono-compra-avion-fuerza-aerea-doble-valor_0_HhsAGs3wXF.html",
+  "region": "MX",
+  "rank": 1,
+  "sourceUrl": "https://elpais.com/mexico/2026-12-21/venezuela-extradita-a-mexico-a-erika-herrera-la-suegra-de-carolina-flores-acusada-de-su-feminicidio.html",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWPBRbODDv_BRxJOGZKfIdWmWbRYmN4VLmwOr2n-bXTIh0oWrxSdu7pEnVD5c",
-   "credit": "Clarin.com"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgjyfvZP2uwJMPfUXaRQ2fAKQLnejSm7znLW65zOWwBAWrhYJIsDD1xVaRKWk",
+   "credit": "EL PAÍS"
   },
   "t": {
    "pt": {
-    "name": "avión",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Clarin.com."
+    "name": "fiscalía general de la república",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via EL PAÍS."
    },
    "en": {
-    "name": "avión",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Clarin.com."
+    "name": "fiscalía general de la república",
+    "note": "Trending Google search (Mexico) — 100+ searches · via EL PAÍS."
    },
    "es": {
-    "name": "avión",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Clarin.com."
+    "name": "fiscalía general de la república",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía EL PAÍS."
    }
   },
   "id": "tr24",
   "hue": 71
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 6,
-  "sourceUrl": "https://www.abola.pt/noticias/farioli-volta-a-formula-campea-o-onze-do-fc-porto-em-famalicao-2026122119181613428",
+  "region": "MX",
+  "rank": 2,
+  "sourceUrl": "https://www.bostonherald.com/2026/12/21/patriots-chiefs-inactives-two-draft-picks-are-healthy-scratches-in-week-15/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtOp9ZKQ3tH68cAEGmKLHOwBukPNKGGPjYe-kPB4Dkd3FkGCavnL1BnmHFYiQ",
-   "credit": "A Bola"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbOMNbqboT5atc6Eh5ABKsw2RXpQbN4xzGdlXuTJAJGc8H3Ox5xS_fC3L5teg",
+   "credit": "Boston Herald"
   },
   "t": {
    "pt": {
-    "name": "famalicão - porto",
-    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via A Bola."
+    "name": "drake maye",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Boston Herald."
    },
    "en": {
-    "name": "famalicão - porto",
-    "note": "Trending Google search (Argentina) — 500+ searches · via A Bola."
+    "name": "drake maye",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Boston Herald."
    },
    "es": {
-    "name": "famalicão - porto",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía A Bola."
+    "name": "drake maye",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Boston Herald."
    }
   },
   "id": "tr25",
   "hue": 108
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 7,
-  "sourceUrl": "https://www.wcnc.com/article/news/local/charlotte-weather-radar-gap-bill-passes-us-house/275-0f15a6d5-a029-4596-bf76-29c0fd025eb0",
+  "region": "MX",
+  "rank": 3,
+  "sourceUrl": "https://www.tvazteca.com/aztecadeportes/chivas-pierde-a-importante-refuerzo-llegaria-a-grecia-tras-sondeo-de-dos-importantes-equipos/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwu-h0HdbsorfLCiX3ZPo2vYJiQgKxpr3dpQWv3eOS_IZXL5IqRgXtC6jdr-Q",
-   "credit": "WCNC"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQQNqnLBz0krSomw4_9zcoakWWZw1KU3vXPoPUleIgsZXm8F5wQzOVuuP5t0I",
+   "credit": "TV Azteca"
   },
   "t": {
    "pt": {
-    "name": "radar",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via WCNC."
+    "name": "alí ávila",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via TV Azteca."
    },
    "en": {
-    "name": "radar",
-    "note": "Trending Google search (Argentina) — 100+ searches · via WCNC."
+    "name": "alí ávila",
+    "note": "Trending Google search (Mexico) — 100+ searches · via TV Azteca."
    },
    "es": {
-    "name": "radar",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía WCNC."
+    "name": "alí ávila",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía TV Azteca."
    }
   },
   "id": "tr26",
   "hue": 145
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 8,
-  "sourceUrl": "https://www.infobae.com/deportes/2026/12/21/el-particular-ranking-de-los-mejores-10-pilotos-de-la-historia-de-la-formula-1-que-llamo-la-atencion-en-que-puesto-quedo-fangio-y-una-insolita-ausencia/",
+  "region": "MX",
+  "rank": 4,
+  "sourceUrl": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZYFZW_pxr5dEMiVymMAiGxtQtCEAz2f_mIFD_VVPrBgIbPCGODL_xVENIi1k",
-   "credit": "Infobae"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC4DVd-Kfi2BkB-AzWqNkJE-budWHhYTNbcSTUgYoEatbUod7YMLzpWnJC2oI",
+   "credit": "GamesIndustry.biz"
   },
   "t": {
    "pt": {
-    "name": "historia de la fórmula 1",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Infobae."
+    "name": "roblox replay",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via GamesIndustry.biz."
    },
    "en": {
-    "name": "historia de la fórmula 1",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Infobae."
+    "name": "roblox replay",
+    "note": "Trending Google search (Mexico) — 100+ searches · via GamesIndustry.biz."
    },
    "es": {
-    "name": "historia de la fórmula 1",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Infobae."
+    "name": "roblox replay",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía GamesIndustry.biz."
    }
   },
   "id": "tr27",
   "hue": 182
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 1,
-  "sourceUrl": "https://www.bbc.com/sport/football/articles/c9m22nxnnl0eo",
+  "rank": 5,
+  "sourceUrl": "https://bolavip.com/en/nba/los-angeles-lakers-news-and-rumors-today-december-21-2026",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3LEIWubd4O3s7MqbCUNt6gq6QKG3yIRuvnhjqkz-UarirS0oYidd5Qt1zZeY",
-   "credit": "BBC"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgRoXqFh740iY3KG71lj1Qzx_B6DUGNzNU_MrmrsV4B4PY3fUau96aEK33e44",
+   "credit": "Bolavip US"
   },
   "t": {
    "pt": {
-    "name": "aston villa vs chelsea",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via BBC."
+    "name": "lakers - pacers",
+    "note": "Busca em alta no Google (México) — 2000+ buscas · via Bolavip US."
    },
    "en": {
-    "name": "aston villa vs chelsea",
-    "note": "Trending Google search (Mexico) — 100+ searches · via BBC."
+    "name": "lakers - pacers",
+    "note": "Trending Google search (Mexico) — 2000+ searches · via Bolavip US."
    },
    "es": {
-    "name": "aston villa vs chelsea",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía BBC."
+    "name": "lakers - pacers",
+    "note": "Búsqueda en tendencia en Google (México) — 2000+ búsquedas · vía Bolavip US."
    }
   },
   "id": "tr28",
   "hue": 219
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 2,
-  "sourceUrl": "https://www.sportsmole.co.uk/football/rio-ave/news/rio-ave-vs-benfica-prediction-team-news-lineups_611543.html",
+  "rank": 6,
+  "sourceUrl": "https://www.record.com.mx/lucha-libre/octagon-asegura-gano-aaa-wwe-derechos-nombre-empresa-sigue-utilizando-personaje-2026122117492515746",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1n0dJykh976baq0YS9lCUVkKkkczq9H3PLYl6QF-ifMYnZAdhWWCmo2srYPA",
-   "credit": "Sports Mole"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLcXTqWy-ue8G25aFR3vIRUm5TEPxX3Cw6pMJi3aq2UpQIdtyrLs2aJXOCVD8",
+   "credit": "Récord"
   },
   "t": {
    "pt": {
-    "name": "posiciones de rio ave contra benfica",
-    "note": "Busca em alta no Google (México) — 500+ buscas · via Sports Mole."
+    "name": "octagón",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via Récord."
    },
    "en": {
-    "name": "posiciones de rio ave contra benfica",
-    "note": "Trending Google search (Mexico) — 500+ searches · via Sports Mole."
+    "name": "octagón",
+    "note": "Trending Google search (Mexico) — 200+ searches · via Récord."
    },
    "es": {
-    "name": "posiciones de rio ave contra benfica",
-    "note": "Búsqueda en tendencia en Google (México) — 500+ búsquedas · vía Sports Mole."
+    "name": "octagón",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Récord."
    }
   },
   "id": "tr29",
   "hue": 256
  },
  {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 3,
-  "sourceUrl": "https://www.elcorreo.com/athletic/var-cuesta-roja-williams-expulsado-diez-anos-20261221220138-nt.html",
-  "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSJBGLTCs9V_DvparYTfVUR1xMrlFWpCn1HqVPMD46E3b9IqbJXm0QZRnDhb4",
-   "credit": "El Correo"
-  },
-  "t": {
-   "pt": {
-    "name": "iñaki williams",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via El Correo."
-   },
-   "en": {
-    "name": "iñaki williams",
-    "note": "Trending Google search (Mexico) — 200+ searches · via El Correo."
-   },
-   "es": {
-    "name": "iñaki williams",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía El Correo."
-   }
-  },
-  "id": "tr30",
-  "hue": 293
- },
- {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 4,
-  "sourceUrl": "https://www.sportsmole.co.uk/football/porto/preview/famalicao-vs-porto-prediction-team-news-lineups_611546.html",
-  "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAVT1Rbla7ieG4gR8_DphlWHJzRbGDArTTkrmbzWHBWmAkHzLTiwsXDNZH9Pg",
-   "credit": "Sports Mole"
-  },
-  "t": {
-   "pt": {
-    "name": "porto vs",
-    "note": "Busca em alta no Google (México) — 1000+ buscas · via Sports Mole."
-   },
-   "en": {
-    "name": "porto vs",
-    "note": "Trending Google search (Mexico) — 1000+ searches · via Sports Mole."
-   },
-   "es": {
-    "name": "porto vs",
-    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía Sports Mole."
-   }
-  },
-  "id": "tr31",
-  "hue": 330
- },
- {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 5,
-  "sourceUrl": "https://as.com/futbol/internacional/chelsea-aston-villa-en-directo-premier-league-hoy-en-vivo-f202612-d/",
-  "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb_Q54eHo2T5p0UxntrXSHCouv-o8hpKUq1STuNr2zBobTUCw1JkYrebG1TEU",
-   "credit": "Diario AS"
-  },
-  "t": {
-   "pt": {
-    "name": "emiliano martínez",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Diario AS."
-   },
-   "en": {
-    "name": "emiliano martínez",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Diario AS."
-   },
-   "es": {
-    "name": "emiliano martínez",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Diario AS."
-   }
-  },
-  "id": "tr32",
-  "hue": 7
- },
- {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 6,
-  "sourceUrl": "https://www.espn.com.mx/futbol/espana/nota/_/id/17657184/betis-de-pellegrini-y-sevilla-de-suazo-ya-tienen-rivales-en-la-copa-del-rey",
-  "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuxEydAKu6wj-80UJZCF9X3HLghhfgD5Qy-Ub_4NWfGdSpb9Z__q0_u8_KBLI",
-   "credit": "ESPN México"
-  },
-  "t": {
-   "pt": {
-    "name": "betis fc",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via ESPN México."
-   },
-   "en": {
-    "name": "betis fc",
-    "note": "Trending Google search (Mexico) — 100+ searches · via ESPN México."
-   },
-   "es": {
-    "name": "betis fc",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía ESPN México."
-   }
-  },
-  "id": "tr33",
-  "hue": 44
- },
- {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
+  "collectedAt": "2026-12-22T02:45:26.670Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
   "rank": 7,
-  "sourceUrl": "https://www.standard.co.uk/sport/football/chelsea-fc-palmer-jackson-transfer-b1309810.html",
+  "sourceUrl": "https://nesn.com/new-england-patriots/news/patriots-rhamondre-stevenson-could-match-julian-edelman-against-chiefs/6dcfdf1ee319505f73dbed41",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK_dP2EQWPO_wOwcpQ20lrosCojoyiZjwYjEe-khlg9OzqehyKjiAjXbfbF0c",
-   "credit": "London Evening Standard"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTa5j1WaYEBql5H8UcmUdMrSrnyI8xQQ0GPnKlQ4AoSxfrOzIEel7hX_BuzRHk",
+   "credit": "NESN"
   },
   "t": {
    "pt": {
-    "name": "nicolas jackson",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via London Evening Standard."
+    "name": "rhamondre stevenson",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via NESN."
    },
    "en": {
-    "name": "nicolas jackson",
-    "note": "Trending Google search (Mexico) — 100+ searches · via London Evening Standard."
+    "name": "rhamondre stevenson",
+    "note": "Trending Google search (Mexico) — 100+ searches · via NESN."
    },
    "es": {
-    "name": "nicolas jackson",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía London Evening Standard."
+    "name": "rhamondre stevenson",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía NESN."
    }
   },
-  "id": "tr34",
-  "hue": 81
- },
- {
-  "collectedAt": "2026-12-21T21:11:26.781Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 8,
-  "sourceUrl": "https://www.avfc.co.uk/news/2026/december/15/news-alysson-named-november-potm/",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSBR3P8D6qJGHGGQk8MolsUdFjee8mWYsaG5DMh0-f3SwyYpVB_6xUIVPf8A8",
-   "credit": "Aston Villa"
-  },
-  "t": {
-   "pt": {
-    "name": "alysson",
-    "note": "Busca em alta no Google (México) — 500+ buscas · via Aston Villa."
-   },
-   "en": {
-    "name": "alysson",
-    "note": "Trending Google search (Mexico) — 500+ searches · via Aston Villa."
-   },
-   "es": {
-    "name": "alysson",
-    "note": "Búsqueda en tendencia en Google (México) — 500+ búsquedas · vía Aston Villa."
-   }
-  },
-  "id": "tr35",
-  "hue": 118
+  "id": "tr30",
+  "hue": 293
  }
 ]
