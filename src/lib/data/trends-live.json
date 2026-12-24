@@ -1,6 +1,6 @@
 [
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -24,7 +24,7 @@
   "hue": 300
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -48,7 +48,7 @@
   "hue": 337
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -72,731 +72,787 @@
   "hue": 14
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 1,
-  "sourceUrl": "https://www.espn.com/college-football/story/_/id/50865956/qb-nico-iamaleava-returning-ucla-2027-season",
+  "sourceUrl": "https://www1.folha.uol.com.br/mercado/2026/12/bancos-terao-horario-especial-no-natal-e-no-ano-novo-veja-como-ficam-os-pagamentos.shtml",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdWzMNye_er02Dc-sv91odvqG8pRDDUiMa2zOjCb_FycWnuXIsomEe_C5aRmI",
-   "credit": "ESPN"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAoxUUJ_lOE_05cAuBlBIa4OmpkfIHTSXiD71AW7OgM6nIWrYXCG6_-1hlE9Y",
+   "credit": "Folha de S.Paulo"
   },
   "t": {
    "pt": {
-    "name": "ucla",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via ESPN."
+    "name": "os bancos abrem dia 24 de dezembro",
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via Folha de S.Paulo."
    },
    "en": {
-    "name": "ucla",
-    "note": "Trending Google search (Brazil) — 200+ searches · via ESPN."
+    "name": "os bancos abrem dia 24 de dezembro",
+    "note": "Trending Google search (Brazil) — 100+ searches · via Folha de S.Paulo."
    },
    "es": {
-    "name": "ucla",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía ESPN."
+    "name": "os bancos abrem dia 24 de dezembro",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía Folha de S.Paulo."
    }
   },
   "id": "tr4",
   "hue": 51
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 2,
-  "sourceUrl": "https://g1.globo.com/ba/bahia/videos-jornal-da-manha/video/passageiros-enfrentam-aglomeracoes-por-causa-do-metro-parado-15357203.ghtml",
+  "sourceUrl": "https://betmines.com/tr/maclar/tahminler-gaziantep-f.k.-balikesirspor_19914049",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShKG08Cqb4WKacMYQ-9IQXpXekGb2BUh3r5Nvuuu6D0Howr9IbDAw-DZUsLYg",
-   "credit": "G1"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQE4T7RYpzKDccUOu63v9MLzrJhwPYEF6Upl6Rye_j2lXc7regFNX0aAPDV_k0",
+   "credit": "BetMines"
   },
   "t": {
    "pt": {
-    "name": "apresentador de televisão",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via G1."
+    "name": "gaziantep fk x balıkesirspor",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via BetMines."
    },
    "en": {
-    "name": "apresentador de televisão",
-    "note": "Trending Google search (Brazil) — 200+ searches · via G1."
+    "name": "gaziantep fk x balıkesirspor",
+    "note": "Trending Google search (Brazil) — 200+ searches · via BetMines."
    },
    "es": {
-    "name": "apresentador de televisão",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía G1."
+    "name": "gaziantep fk x balıkesirspor",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía BetMines."
    }
   },
   "id": "tr5",
   "hue": 88
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 3,
-  "sourceUrl": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672469/vasco-irrita-demora-goias-concluir-negociacoes-lucas-rodrigues",
+  "sourceUrl": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/mercado-da-bola-principais-novidades-hoje-quarta-feira-2312.ghtm",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbXitVBa22LxMUX8zHU90DyO0RCCsVq9GqZczpZ-2vsf_n9RVH8lN-Dctdelg",
-   "credit": "ESPN Brasil"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrF3vLh4x-NOYLT1f3YVHjBOscHza-OfONvzzX_NNjrPdOnV9zMT1sX6GDdpU",
+   "credit": "UOL"
   },
   "t": {
    "pt": {
-    "name": "lucas rodrigues goias",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via ESPN Brasil."
+    "name": "mercado",
+    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via UOL."
    },
    "en": {
-    "name": "lucas rodrigues goias",
-    "note": "Trending Google search (Brazil) — 200+ searches · via ESPN Brasil."
+    "name": "mercado",
+    "note": "Trending Google search (Brazil) — 1000+ searches · via UOL."
    },
    "es": {
-    "name": "lucas rodrigues goias",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía ESPN Brasil."
+    "name": "mercado",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía UOL."
    }
   },
   "id": "tr6",
   "hue": 125
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 4,
-  "sourceUrl": "https://theplayoffs.news/palpites/nba-phoenix-suns-x-indiana-pacers-palpite-23-12-2026/",
+  "sourceUrl": "https://g1.globo.com/am/amazonas/noticia/2026/12/23/mainha-nunca-vai-soltar-sua-mao-mae-de-empresario-morto-apos-ser-atropelado-por-utv-faz-homenagem-ao-filho.ghtml",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQy3ZTgbld-QimaVDf1XIqDbrUBVCtEIsDQtaP0qAFg1_U3X60fdrM8iIoJH5E",
-   "credit": "The Playoffs"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfNpOi5BYCfzNvtQgg1jDr9aWWeWYqQxEL1Km316BP2B0FKUiMuiV766wmt44",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "suns x pacers",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via The Playoffs."
+    "name": "alexandre portela soares filho",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via G1."
    },
    "en": {
-    "name": "suns x pacers",
-    "note": "Trending Google search (Brazil) — 200+ searches · via The Playoffs."
+    "name": "alexandre portela soares filho",
+    "note": "Trending Google search (Brazil) — 200+ searches · via G1."
    },
    "es": {
-    "name": "suns x pacers",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía The Playoffs."
+    "name": "alexandre portela soares filho",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía G1."
    }
   },
   "id": "tr7",
   "hue": 162
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 5,
-  "sourceUrl": "https://www.wfaa.com/article/news/local/tarrant-county/violent-crime-falls-in-fort-worth-as-police-shift-focus-to-human-trafficking/287-f63d9947-ae15-4378-b551-263a7cd25d82",
+  "sourceUrl": "https://oglobo.globo.com/retratos-da-vida/noticia/2026/12/23/adriano-imperador-passa-por-cirurgia-odontologica-no-rio.ghtml",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiN6HlnIejU9aYasvhBhnJfq-MqJSGi_oPsKKEyiMLIL53MyEnBnKmWdnn80w",
-   "credit": "WFAA"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpRIGUAlQCl3XWL9OoGpWLYWdqsei6XhUUy6vQpwAZeMQNLUpphjllt94Its8",
+   "credit": "O GLOBO"
   },
   "t": {
    "pt": {
-    "name": "fort",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via WFAA."
+    "name": "adriano",
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via O GLOBO."
    },
    "en": {
-    "name": "fort",
-    "note": "Trending Google search (Brazil) — 100+ searches · via WFAA."
+    "name": "adriano",
+    "note": "Trending Google search (Brazil) — 100+ searches · via O GLOBO."
    },
    "es": {
-    "name": "fort",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía WFAA."
+    "name": "adriano",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía O GLOBO."
    }
   },
   "id": "tr8",
   "hue": 199
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 6,
-  "sourceUrl": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml",
+  "sourceUrl": "https://www1.folha.uol.com.br/mercado/2026/12/veja-quais-sao-os-direitos-dos-trabalhadores-no-natal-e-no-ano-novo.shtml",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSIdAAqNtuJDDqCLqqYHqH34UogwFLjgoYATMWS622zieE7vwTcd664DwrQ00",
-   "credit": "ge"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDI7pTkEbJKTD_W9s1l_adAlX2oPjONCaKTiozFG5SnItekgQNZ5REKgdGy6o",
+   "credit": "Folha de S.Paulo"
   },
   "t": {
    "pt": {
-    "name": "cauan baptistella",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via ge."
+    "name": "hoje é feriado",
+    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via Folha de S.Paulo."
    },
    "en": {
-    "name": "cauan baptistella",
-    "note": "Trending Google search (Brazil) — 500+ searches · via ge."
+    "name": "hoje é feriado",
+    "note": "Trending Google search (Brazil) — 500+ searches · via Folha de S.Paulo."
    },
    "es": {
-    "name": "cauan baptistella",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía ge."
+    "name": "hoje é feriado",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía Folha de S.Paulo."
    }
   },
   "id": "tr9",
   "hue": 236
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 7,
-  "sourceUrl": "https://www.365scores.com/es/news/donde-ver-america-vs-venados-canales-tv/",
+  "sourceUrl": "https://gshow.globo.com/cultura-pop/famosos/noticia/carolina-dieckmann-aproveita-dia-de-sol-tira-biquini-do-armario-e-exibe-barriga-tanquinho.ghtml",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSj0f5KJQ-7OefgM5OYAiuWdbPAWpZ_uLR-HeGkXQR2Yv6PQmxjUNI07VMNJ3I",
-   "credit": "365Scores"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGWmMjqEuR67s2nS5_7fro29xUEN-Mo2qeMX39vEGCVbttdYIFeU7xYz2cbhk",
+   "credit": "Gshow"
   },
   "t": {
    "pt": {
-    "name": "venados fc",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via 365Scores."
+    "name": "o dia",
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via Gshow."
    },
    "en": {
-    "name": "venados fc",
-    "note": "Trending Google search (Brazil) — 100+ searches · via 365Scores."
+    "name": "o dia",
+    "note": "Trending Google search (Brazil) — 100+ searches · via Gshow."
    },
    "es": {
-    "name": "venados fc",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía 365Scores."
+    "name": "o dia",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía Gshow."
    }
   },
   "id": "tr10",
   "hue": 273
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 8,
-  "sourceUrl": "https://gshow.globo.com/novelas/quem-ama-cuida/resumo/20261221-a-20261227-13a268a5334e490d982c109ecbc75b7f.ghtml",
+  "sourceUrl": "https://www.espn.com.br/nba/artigo/_/id/17665693/astro-76ers-lesao-tornozelo-desfalque-natal-nba",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgJR92AfDgAvREIP-wrhrlSbSmwijSIlrCbYtMkYH_7iyxgOedizLBT26PuMk",
-   "credit": "Gshow"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhZXNXGxevwwxCtRSx9LbG-O6yx90HxkfuB6vcbsb73ZWP5_ggq0CqUMvFay0",
+   "credit": "ESPN Brasil"
   },
   "t": {
    "pt": {
-    "name": "quem matou arthur brandão na novela quem ama cuida",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Gshow."
+    "name": "76ers x houston rockets",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via ESPN Brasil."
    },
    "en": {
-    "name": "quem matou arthur brandão na novela quem ama cuida",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Gshow."
+    "name": "76ers x houston rockets",
+    "note": "Trending Google search (Brazil) — 200+ searches · via ESPN Brasil."
    },
    "es": {
-    "name": "quem matou arthur brandão na novela quem ama cuida",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Gshow."
+    "name": "76ers x houston rockets",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía ESPN Brasil."
    }
   },
   "id": "tr11",
   "hue": 310
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 1,
-  "sourceUrl": "https://graziamagazine.com/us/articles/tim-allen-santa-clause-transformation-1994/",
+  "sourceUrl": "https://www.tampabay.com/viewpoints/2026/12/24/florida-vintage-cars-title-hotrods-pickups/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-9huMKcKOKnXvL_q4C_a34k4RcAZKPmz0buf0IMbpE9KwciV286ptY91rtio",
-   "credit": "Grazia"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS422lyvwsFEmvebuWMrZztIuAQ1mK7lOgV7jkvUoTShMddcyffqP5pLsI1ZuU",
+   "credit": "Tampa Bay Times"
   },
   "t": {
    "pt": {
-    "name": "tim allen",
-    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via Grazia."
+    "name": "florida",
+    "note": "Busca em alta no Google (EUA) — 100+ buscas · via Tampa Bay Times."
    },
    "en": {
-    "name": "tim allen",
-    "note": "Trending Google search (US) — 1000+ searches · via Grazia."
+    "name": "florida",
+    "note": "Trending Google search (US) — 100+ searches · via Tampa Bay Times."
    },
    "es": {
-    "name": "tim allen",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía Grazia."
+    "name": "florida",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía Tampa Bay Times."
    }
   },
   "id": "tr12",
   "hue": 347
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 2,
-  "sourceUrl": "https://www.washingtonpost.com/nation/2026/12/23/sister-details-christa-pikes-recovery-after-botched-execution-attempt/",
+  "sourceUrl": "https://www.cnn.com/2026/12/24/business/mortgage-rates-adjustable-risk",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsUmyYlvm0J0M03JS-_K44Nckk-n-4r9lZJaYH2gkmcZFFNh5WkUHGTkgRNnw",
-   "credit": "The Washington Post"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9iYreiOC0ScAh0bF-HPlq2owcEV8xXFJ8-1G0laLscKVpM1N34xUgPwDg_cc",
+   "credit": "CNN"
   },
   "t": {
    "pt": {
-    "name": "christa pike",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via The Washington Post."
+    "name": "to",
+    "note": "Busca em alta no Google (EUA) — 100+ buscas · via CNN."
    },
    "en": {
-    "name": "christa pike",
-    "note": "Trending Google search (US) — 500+ searches · via The Washington Post."
+    "name": "to",
+    "note": "Trending Google search (US) — 100+ searches · via CNN."
    },
    "es": {
-    "name": "christa pike",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía The Washington Post."
+    "name": "to",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía CNN."
    }
   },
   "id": "tr13",
   "hue": 24
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 3,
-  "sourceUrl": "https://www.fantasypros.com/nba/news/627858/steven-adams-back-sidelined-sunday.php",
+  "sourceUrl": "https://www.fox9.com/live-blog/news/minnesota-weather-winter-storm-dec-23-2026",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdBmdSyo3RSaGD9lB9JTRRMg1ENRZRAnFJ1pn6R19dw15CBpRSj8M_8xVQLl0",
-   "credit": "FantasyPros"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzoizFU4a_M0wa588Zw4yXG4hfp_mE-SKvcZ1AvQ1Z6XMn16viYgO-REE-gv4",
+   "credit": "FOX 9 Minneapolis-St. Paul"
   },
   "t": {
    "pt": {
-    "name": "steven adams",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via FantasyPros."
+    "name": "road conditions mn",
+    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via FOX 9 Minneapolis-St. Paul."
    },
    "en": {
-    "name": "steven adams",
-    "note": "Trending Google search (US) — 200+ searches · via FantasyPros."
+    "name": "road conditions mn",
+    "note": "Trending Google search (US) — 1000+ searches · via FOX 9 Minneapolis-St. Paul."
    },
    "es": {
-    "name": "steven adams",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía FantasyPros."
+    "name": "road conditions mn",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía FOX 9 Minneapolis-St. Paul."
    }
   },
   "id": "tr14",
   "hue": 61
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 4,
-  "sourceUrl": "https://www.latimes.com/entertainment-arts/business/story/2026-12-23/with-harry-potter-tv-series-hbo-seeks-to-cast-streaming-spell",
+  "sourceUrl": "https://www.wlwt.com/article/cincinnati-severe-weather-threat-storms-tornado-wednesday/74781713",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3aZhYs2Fgteu0XsyVfwJ-Yf05GdwvaaNCsTKPkhjPVVBhEWzOkW2P0IKQG6U",
-   "credit": "Los Angeles Times"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJiCP0Ojl9X5YraTNGzC5n1CVrTDzl6XRZzr3jk0o2OFziigUxYlS3nqZfCN0",
+   "credit": "WLWT"
   },
   "t": {
    "pt": {
-    "name": "harry potter tv series",
-    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via Los Angeles Times."
+    "name": "pittsburgh weather",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via WLWT."
    },
    "en": {
-    "name": "harry potter tv series",
-    "note": "Trending Google search (US) — 2000+ searches · via Los Angeles Times."
+    "name": "pittsburgh weather",
+    "note": "Trending Google search (US) — 200+ searches · via WLWT."
    },
    "es": {
-    "name": "harry potter tv series",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía Los Angeles Times."
+    "name": "pittsburgh weather",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía WLWT."
    }
   },
   "id": "tr15",
   "hue": 98
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 5,
-  "sourceUrl": "https://www.hollywoodreporter.com/news/general-news/mrbeast-james-patterson-ai-dangerous-games-pangram-wrote-1236781639/",
+  "sourceUrl": "https://www.bizjournals.com/philadelphia/news/2026/12/23/peco-northeast-philadelphia-warehouse-acquired.html",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6xKGVwVp9NNK1QaMe_wSh2igL1wSc_TcoCpl8eDdQOSefum3-9I5FUEMkkEc",
-   "credit": "The Hollywood Reporter"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQEIQLljKs3EcrXx8W4stzEvPSIbqdnKsMM9rNfRnfY2QyAvQa0UTnmhDX8tw",
+   "credit": "The Business Journals"
   },
   "t": {
    "pt": {
-    "name": "james patterson",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via The Hollywood Reporter."
+    "name": "peco",
+    "note": "Busca em alta no Google (EUA) — 100+ buscas · via The Business Journals."
    },
    "en": {
-    "name": "james patterson",
-    "note": "Trending Google search (US) — 200+ searches · via The Hollywood Reporter."
+    "name": "peco",
+    "note": "Trending Google search (US) — 100+ searches · via The Business Journals."
    },
    "es": {
-    "name": "james patterson",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía The Hollywood Reporter."
+    "name": "peco",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía The Business Journals."
    }
   },
   "id": "tr16",
   "hue": 135
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 6,
-  "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/indiana-pacers-vs-phoenix-suns-prediction-odds-6019989/",
+  "sourceUrl": "https://people.com/jennifer-aniston-bella-hadid-cuffed-jeans-amazon-december-2026-12406051",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOICuZ34AT_t30YOXeIgnfz1Q6pnZdK95iFuk4QecTQOn-uKLOIGKIHHQ8TxU",
-   "credit": "Sportsgambler"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt1_KwkJh9QTF-i8vHWrC5FHZChamhm4eMLHivAbLipSlYT1LOtbCr_t1ySiE",
+   "credit": "People.com"
   },
   "t": {
    "pt": {
-    "name": "pacers vs suns",
-    "note": "Busca em alta no Google (EUA) — 5000+ buscas · via Sportsgambler."
+    "name": "jennifer aniston",
+    "note": "Busca em alta no Google (EUA) — 100+ buscas · via People.com."
    },
    "en": {
-    "name": "pacers vs suns",
-    "note": "Trending Google search (US) — 5000+ searches · via Sportsgambler."
+    "name": "jennifer aniston",
+    "note": "Trending Google search (US) — 100+ searches · via People.com."
    },
    "es": {
-    "name": "pacers vs suns",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 5000+ búsquedas · vía Sportsgambler."
+    "name": "jennifer aniston",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía People.com."
    }
   },
   "id": "tr17",
   "hue": 172
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 7,
-  "sourceUrl": "https://www.detroitbadboys.com/detroit-pistons-game-day/51800/pistons-vs-celtics-final-score-great-team-effort-cant-overcome-celtics-stars",
+  "sourceUrl": "https://collider.com/scarlett-johansson-jurassic-world-rebirth-leaving-netflix-december-2026/",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRispAHl4yUFDEjXI8uEbVNGAk-PjS4ryD0Tlvit_Fg3SJQDkT0HI_ym6RSK_0",
-   "credit": "Detroit Bad Boys"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTt0FaodqVf7cPy7FEjEZLOS8X9GLZ1k2FyKNil9ZosQeA8cBf3MCEmZfUYonE",
+   "credit": "Collider"
   },
   "t": {
    "pt": {
-    "name": "jayson tatum",
-    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via Detroit Bad Boys."
+    "name": "twilight",
+    "note": "Busca em alta no Google (EUA) — 100+ buscas · via Collider."
    },
    "en": {
-    "name": "jayson tatum",
-    "note": "Trending Google search (US) — 2000+ searches · via Detroit Bad Boys."
+    "name": "twilight",
+    "note": "Trending Google search (US) — 100+ searches · via Collider."
    },
    "es": {
-    "name": "jayson tatum",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía Detroit Bad Boys."
+    "name": "twilight",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía Collider."
    }
   },
   "id": "tr18",
   "hue": 209
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 1,
-  "sourceUrl": "https://www.lagaceta.com.ar/nota/1168114/sociedad/calor-extremo-tucuman-faltan-arboles-barrios-vulnerables-crecen-riesgos-para-salud.html",
+  "sourceUrl": "https://www.lacapital.com.ar/informacion-general/un-ganador-del-quini-6-festeja-navidad-tres-mil-millones-pesos-n10299314.html",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5iMUOpAHJyMK8j0proPXQ7KoZ2bV4fBwUvOI94Y3aYqzafhBmo-uybLUyG10",
-   "credit": "La Gaceta"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvLnZXAZ9Y39UMeOutyD1XuGLKomwPmb7Upkw3NA3C25EC1iHRHD11-gWdVHg",
+   "credit": "La Capital"
   },
   "t": {
    "pt": {
-    "name": "clima tucuman",
-    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via La Gaceta."
+    "name": "quini 6 tu jugada",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via La Capital."
    },
    "en": {
-    "name": "clima tucuman",
-    "note": "Trending Google search (Argentina) — 2000+ searches · via La Gaceta."
+    "name": "quini 6 tu jugada",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via La Capital."
    },
    "es": {
-    "name": "clima tucuman",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía La Gaceta."
+    "name": "quini 6 tu jugada",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía La Capital."
    }
   },
   "id": "tr19",
   "hue": 246
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 2,
-  "sourceUrl": "https://www.si.com/nba/jazz/onsi/jazz-injury-report-vs-knicks-updates-on-darryn-peterson-jalen-brunson",
+  "sourceUrl": "https://www.infobae.com/deportes/2026/12/24/dolor-en-el-automovilismo-murio-a-los-27-anos-ricardo-degoumois-expiloto-de-tc-pista-y-tc-mouras/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9tt5z-_aN_4_U-K-PaaHcyTWKVm9IzcTR0jfpsNo10U5Aaw9xfw9dKieZ53A",
-   "credit": "Sports Illustrated"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREJUQe_PZq5RpLotN4Oab2xsxQovCnQ5XEqa_xN5RF13jTyDrGNQdUwUkTkbg",
+   "credit": "Infobae"
   },
   "t": {
    "pt": {
-    "name": "knicks - jazz",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Sports Illustrated."
+    "name": "automovilismo",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via Infobae."
    },
    "en": {
-    "name": "knicks - jazz",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Sports Illustrated."
+    "name": "automovilismo",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via Infobae."
    },
    "es": {
-    "name": "knicks - jazz",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Sports Illustrated."
+    "name": "automovilismo",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía Infobae."
    }
   },
   "id": "tr20",
   "hue": 283
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 3,
-  "sourceUrl": "https://news.bet365.com/en-us/article/tyrese-maxey-player-props-vs-rockets-points-rebounds-assists-more/2026122313330823593",
+  "sourceUrl": "https://www.clarin.com/new-york-times-international-weekly/coronavirus-mers-china-saber-misteriosos-nuevos-casos_0_xm2BxtJGN7.html",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC45442T17dhvU30w8mB9g_jMP_gTbq46EdKfDtadEyYnQlBQwsWihzEUYoBg",
-   "credit": "bet365"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9HmZjy9Q8iD-BdCAQXq-wO_gl-Cu4CLqJqfeOSiLa0Y1jI_ZdY1p57pcHygI",
+   "credit": "Clarin.com"
   },
   "t": {
    "pt": {
-    "name": "76ers - rockets",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via bet365."
+    "name": "china coronavirus mers",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Clarin.com."
    },
    "en": {
-    "name": "76ers - rockets",
-    "note": "Trending Google search (Argentina) — 100+ searches · via bet365."
+    "name": "china coronavirus mers",
+    "note": "Trending Google search (Argentina) — 100+ searches · via Clarin.com."
    },
    "es": {
-    "name": "76ers - rockets",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía bet365."
+    "name": "china coronavirus mers",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Clarin.com."
    }
   },
   "id": "tr21",
   "hue": 320
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 4,
-  "sourceUrl": "https://www.indiewire.com/features/craft/cliff-booth-set-decorator-jan-pascale-interview-1235236811/",
+  "sourceUrl": "https://www.infobae.com/teleshow/2026/12/24/angel-de-brito-sorprendio-anunciando-su-despedida-de-lam-despues-de-diez-anos-hoy-termino/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRasX0qKKd4RZXI2aUHXME0hgwxzCgl0stduAwxpTLMoqQ7DJDFWrn0X9-e_SQ",
-   "credit": "IndieWire"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS05sZcbAqCevGZyP9qOxKVqteO8TqaU9TG1a257ypzagjLPAZq34JDacenfIg",
+   "credit": "Infobae"
   },
   "t": {
    "pt": {
-    "name": "brad pitt",
-    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via IndieWire."
+    "name": "angel de brito lam",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Infobae."
    },
    "en": {
-    "name": "brad pitt",
-    "note": "Trending Google search (Argentina) — 500+ searches · via IndieWire."
+    "name": "angel de brito lam",
+    "note": "Trending Google search (Argentina) — 100+ searches · via Infobae."
    },
    "es": {
-    "name": "brad pitt",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía IndieWire."
+    "name": "angel de brito lam",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Infobae."
    }
   },
   "id": "tr22",
   "hue": 357
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 5,
-  "sourceUrl": "https://news.bet365.com/en-us/article/blazers-vs-celtics-odds-start-time-and-how-to-watch/2026122120281290271",
+  "sourceUrl": "https://www.thesun.co.uk/sport/41495843/russell-hoult-dead-west-brom-tribute/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCdy696idCYVf88gJFyuqw56GpIdnKoZVp8XiartUQpA-_LPkRbvyoTxUpIqY",
-   "credit": "bet365"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk9wC30G-490SoIl1FGwQt2J_drh5YMWd48LwlqFdehKqyK5_6WX-fftaOw8w",
+   "credit": "The Sun"
   },
   "t": {
    "pt": {
-    "name": "celtics - trail blazers",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via bet365."
+    "name": "russell hoult",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via The Sun."
    },
    "en": {
-    "name": "celtics - trail blazers",
-    "note": "Trending Google search (Argentina) — 200+ searches · via bet365."
+    "name": "russell hoult",
+    "note": "Trending Google search (Argentina) — 200+ searches · via The Sun."
    },
    "es": {
-    "name": "celtics - trail blazers",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía bet365."
+    "name": "russell hoult",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía The Sun."
    }
   },
   "id": "tr23",
   "hue": 34
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
   "rank": 6,
-  "sourceUrl": "https://www.vavel.com/en-us/nba/2026/12/23/1285006-bulls-vs-heat-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
+  "sourceUrl": "https://cwibc.co.id/en/mavericks-face-kings-road-matchup",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi_GA_zLSmJ-Wdu0ZfzxGeauXvYz2AzqPMZH99xzRkazcemi5rTc6eojQ2LLo",
-   "credit": "VAVEL.com"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo5NlJbh3iBpMgle3vkAsy6VAuMnur8JgXiBoLnxz-dp4yNl5tu3PUR7VRpyU",
+   "credit": "cwibc.co.id"
   },
   "t": {
    "pt": {
-    "name": "heat - bulls",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via VAVEL.com."
+    "name": "kings - mavericks",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via cwibc.co.id."
    },
    "en": {
-    "name": "heat - bulls",
-    "note": "Trending Google search (Argentina) — 200+ searches · via VAVEL.com."
+    "name": "kings - mavericks",
+    "note": "Trending Google search (Argentina) — 200+ searches · via cwibc.co.id."
    },
    "es": {
-    "name": "heat - bulls",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía VAVEL.com."
+    "name": "kings - mavericks",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía cwibc.co.id."
    }
   },
   "id": "tr24",
   "hue": 71
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 7,
-  "sourceUrl": "https://www.vavel.com/en-us/nba/2026/12/23/1284997-pistons-vs-hawks-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
+  "region": "MX",
+  "rank": 1,
+  "sourceUrl": "https://oem.com.mx/lavozdelafrontera/local/sensacion-termica-llegara-a-los-0-grados-centigrados-en-mexicali-advierte-proteccion-civil-33695116",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxZxjKE_DRq915jO7dggJvokGHvQR9zrkxVNZziHKv9kVLScisERjfOs1MNTc",
-   "credit": "VAVEL.com"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR28N82pw8_1bCdBKXfQ5vMBmgxo6D8RmO3ycu-k5UU1MaXKNGWkYnOt4fCHo8",
+   "credit": "El Sol de México"
   },
   "t": {
    "pt": {
-    "name": "hawks - pistons",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via VAVEL.com."
+    "name": "clima mexicali",
+    "note": "Busca em alta no Google (México) — 500+ buscas · via El Sol de México."
    },
    "en": {
-    "name": "hawks - pistons",
-    "note": "Trending Google search (Argentina) — 100+ searches · via VAVEL.com."
+    "name": "clima mexicali",
+    "note": "Trending Google search (Mexico) — 500+ searches · via El Sol de México."
    },
    "es": {
-    "name": "hawks - pistons",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía VAVEL.com."
+    "name": "clima mexicali",
+    "note": "Búsqueda en tendencia en Google (México) — 500+ búsquedas · vía El Sol de México."
    }
   },
   "id": "tr25",
   "hue": 108
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 1,
-  "sourceUrl": "https://www.hola.com/belleza/20261222942408/sara-carbonero-cambio-look-flequillo-largo-anyo-mas-dificil/",
+  "rank": 2,
+  "sourceUrl": "https://www.ambito.com/mexico/informacion-general/tormenta-nochebuena-llega-4-estados-mexico-hoy-jueves-24-diciembre-2026-que-entidades-habra-lluvias-intensas-granizo-n6359212",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUYQ880QslVafgvReaRGh3lUSkihcnuTST4Rn-xKiZvM3tXsnocviDoHlnvos",
-   "credit": "HOLA"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa1Ly-jXOTbyifQL53djbh_JKdU9PzkZtYQGwznpmy5X9erxznFFneYwhYWkE",
+   "credit": "Ambito"
   },
   "t": {
    "pt": {
-    "name": "sara carbonero",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via HOLA."
+    "name": "24 de diciembre",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via Ambito."
    },
    "en": {
-    "name": "sara carbonero",
-    "note": "Trending Google search (Mexico) — 100+ searches · via HOLA."
+    "name": "24 de diciembre",
+    "note": "Trending Google search (Mexico) — 200+ searches · via Ambito."
    },
    "es": {
-    "name": "sara carbonero",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía HOLA."
+    "name": "24 de diciembre",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Ambito."
    }
   },
   "id": "tr26",
   "hue": 145
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 2,
-  "sourceUrl": "https://abcnews.com/Sports/wireStory/new-orleans-hosts-oklahoma-city-8-game-home-139141267",
+  "rank": 3,
+  "sourceUrl": "https://people.com/louis-tomlinson-sister-daisy-pregnant-expecting-first-baby-12410111",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnAXuNjFpZC1-r3b4tjIgOqXdrgCSTTew6u5rc3xoVkPvrQ-uxkBhne9UckDs",
-   "credit": "ABC News - Breaking News, Latest News and Videos"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdWdnB0w0A9oKPbyem6DZrW_0NYDMHJil_ScuwqO-SsRyDldPB-t68dzmGA6U",
+   "credit": "People.com"
   },
   "t": {
    "pt": {
-    "name": "pelicans - thunder",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via ABC News - Breaking News, Latest News and Videos."
+    "name": "louis tomlinson",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via People.com."
    },
    "en": {
-    "name": "pelicans - thunder",
-    "note": "Trending Google search (Mexico) — 200+ searches · via ABC News - Breaking News, Latest News and Videos."
+    "name": "louis tomlinson",
+    "note": "Trending Google search (Mexico) — 100+ searches · via People.com."
    },
    "es": {
-    "name": "pelicans - thunder",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía ABC News - Breaking News, Latest News and Videos."
+    "name": "louis tomlinson",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía People.com."
    }
   },
   "id": "tr27",
   "hue": 182
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 3,
-  "sourceUrl": "https://www.cnn.com/2026/12/23/science/voyager-1-resumes-science-data",
+  "rank": 4,
+  "sourceUrl": "https://www.univision.com/shows/primer-impacto/conoce-el-santo-que-se-conmemora-hoy-jueves-24-de-diciembre",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCGt1NhD6idSO519O2sBcWSim7bOMWra9rnc7utz9C4Db9p1gFEzAH8BfyXdU",
-   "credit": "CNN"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTkZyaOUO2u8iIdGpUX7Ph8KD0b-QsrgldrqKSM2-j-BdZPRvWUFj9KRgtsbs",
+   "credit": "Univision"
   },
   "t": {
    "pt": {
-    "name": "voyager 1",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via CNN."
+    "name": "que se celebra el 24 de diciembre",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via Univision."
    },
    "en": {
-    "name": "voyager 1",
-    "note": "Trending Google search (Mexico) — 100+ searches · via CNN."
+    "name": "que se celebra el 24 de diciembre",
+    "note": "Trending Google search (Mexico) — 200+ searches · via Univision."
    },
    "es": {
-    "name": "voyager 1",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía CNN."
+    "name": "que se celebra el 24 de diciembre",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Univision."
    }
   },
   "id": "tr28",
   "hue": 219
  },
  {
-  "collectedAt": "2026-12-24T01:36:43.197Z",
+  "collectedAt": "2026-12-24T10:43:33.613Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 4,
-  "sourceUrl": "https://www.reutersconnect.com/item/nba-minnesota-timberwolves-at-milwaukee-bucks/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NTY2NTc",
+  "rank": 5,
+  "sourceUrl": "https://cnnespanol.cnn.com/2026/12/24/mundo/video/luna-fria-superluna-grande-orix",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9yJb47JmEAxPKMTCskY6jTYeyvP9BKQmSa_TUz09CWR1Yrxc78BXJN7bLY9Y",
-   "credit": "Reuters Connect"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGfwVmBjTqjLiO7BMDHP9xM-v8PlAv0HZCLbO98eV5FcXNEnofsJTWJHLcr3M",
+   "credit": "CNN en Español"
   },
   "t": {
    "pt": {
-    "name": "bucks - timberwolves",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via Reuters Connect."
+    "name": "super luna llena",
+    "note": "Busca em alta no Google (México) — 5000+ buscas · via CNN en Español."
    },
    "en": {
-    "name": "bucks - timberwolves",
-    "note": "Trending Google search (Mexico) — 200+ searches · via Reuters Connect."
+    "name": "super luna llena",
+    "note": "Trending Google search (Mexico) — 5000+ searches · via CNN en Español."
    },
    "es": {
-    "name": "bucks - timberwolves",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Reuters Connect."
+    "name": "super luna llena",
+    "note": "Búsqueda en tendencia en Google (México) — 5000+ búsquedas · vía CNN en Español."
    }
   },
   "id": "tr29",
   "hue": 256
+ },
+ {
+  "collectedAt": "2026-12-24T10:43:33.613Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 6,
+  "sourceUrl": "https://www.espn.com/nba/recap/_/gameId/401910186",
+  "image": {
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU5cmlOTpBhhFdv4xy4HMx6EmPFzKfwVBbmuW4cHLEYkxW0NLuEttdplmcM1M",
+   "credit": "ESPN"
+  },
+  "t": {
+   "pt": {
+    "name": "estadísticas de jugadores de partidos de clippers contra golden state warriors",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via ESPN."
+   },
+   "en": {
+    "name": "estadísticas de jugadores de partidos de clippers contra golden state warriors",
+    "note": "Trending Google search (Mexico) — 100+ searches · via ESPN."
+   },
+   "es": {
+    "name": "estadísticas de jugadores de partidos de clippers contra golden state warriors",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía ESPN."
+   }
+  },
+  "id": "tr30",
+  "hue": 293
+ },
+ {
+  "collectedAt": "2026-12-24T10:43:33.613Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 7,
+  "sourceUrl": "https://www.yahoo.com/lifestyle/videos/vanessa-kirby-crown-motherhood-marvel-180000835.html",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9ObiTOAaGI_prlS3tLIzLH03R80txTeUxSL9V_k_sE3tCnx5q853dyY4caqE",
+   "credit": "Yahoo"
+  },
+  "t": {
+   "pt": {
+    "name": "vanessa kirby",
+    "note": "Busca em alta no Google (México) — 1000+ buscas · via Yahoo."
+   },
+   "en": {
+    "name": "vanessa kirby",
+    "note": "Trending Google search (Mexico) — 1000+ searches · via Yahoo."
+   },
+   "es": {
+    "name": "vanessa kirby",
+    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía Yahoo."
+   }
+  },
+  "id": "tr31",
+  "hue": 330
  }
 ]
