@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-25T10:52:24.256Z",
+ "collectedAt": "2026-12-25T18:52:46.610Z",
  "sources": {
   "tiktok-hashtag-BR": 3,
   "tiktok-music-BR": {
@@ -25,8 +25,8 @@
    ],
    "codes": [
     40000,
-    40100,
-    40100
+    40000,
+    40000
    ],
    "title": "TikTok One Creative Suite"
   },
@@ -41,7 +41,7 @@
    "codes": [
     40000,
     40100,
-    40100
+    40000
    ],
    "title": "TikTok One Creative Suite"
   },
@@ -83,8 +83,8 @@
    ],
    "codes": [
     40100,
-    40000,
-    40100
+    40100,
+    40000
    ],
    "title": "TikTok One Creative Suite"
   },
@@ -113,15 +113,15 @@
    "codes": [
     40000,
     40000,
-    40100
+    40000
    ],
    "title": "TikTok One Creative Suite"
   },
   "google-BR": 8,
-  "google-US": 6,
+  "google-US": 7,
   "google-AR": 8,
   "google-MX": 7
  },
  "curated": 0,
- "total": 32
+ "total": 33
 }
