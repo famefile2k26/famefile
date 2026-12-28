@@ -1,6 +1,6 @@
 [
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -24,7 +24,7 @@
   "hue": 300
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -48,7 +48,7 @@
   "hue": 337
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -72,703 +72,759 @@
   "hue": 14
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 1,
-  "sourceUrl": "https://www2.ifal.edu.br/noticias/ifal-abre-inscricoes-de-processo-seletivo-unificado-para-cursos-de-especializacao",
+  "sourceUrl": "https://www.diariodesuzano.com.br/regiao/2026/12/28/bom-prato-serve-almoco-especial-de-ano-novo-por-r-1-nas-71-unidades-fixas.html",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwKPk21eRZ7_6-drJ9ntZ3ccZVVU_Uh2qzZEs9UHeIr0oekPWOu6mBSXF8IhE",
-   "credit": "IFAL"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLpml89v_3G7e848ch7vrJVADQoICI6BEvpEOTjIQkFbeDNxVtrQcCFx-kwew",
+   "credit": "Diário de Suzano"
   },
   "t": {
    "pt": {
-    "name": "instituto",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via IFAL."
+    "name": "ano novo",
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via Diário de Suzano."
    },
    "en": {
-    "name": "instituto",
-    "note": "Trending Google search (Brazil) — 100+ searches · via IFAL."
+    "name": "ano novo",
+    "note": "Trending Google search (Brazil) — 100+ searches · via Diário de Suzano."
    },
    "es": {
-    "name": "instituto",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía IFAL."
+    "name": "ano novo",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía Diário de Suzano."
    }
   },
   "id": "tr4",
   "hue": 51
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 2,
-  "sourceUrl": "https://www.vavel.com/en-us/nba/2026/12/27/1285249-jazz-vs-kings-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
+  "sourceUrl": "https://gshow.globo.com/tv/noticia/sessao-da-tarde-na-tv-globo-veja-os-filmes-da-semana-de-28-de-dezembro-a-01-de-janeiro-de-2027.ghtml",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ9KhyyQEbbhDp4v_HQJRAI7iELRnLC2_4UektzxQGqweTXzzH-HTHl1hyJNc",
-   "credit": "VAVEL.com"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYitYumZDeyolXs95AVVLdSuj4nWPuS2NqBpgpp_P72srX4DxTQUSKB22aSeU",
+   "credit": "Gshow"
   },
   "t": {
    "pt": {
-    "name": "utah jazz",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via VAVEL.com."
+    "name": "sessao da tarde hoje",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Gshow."
    },
    "en": {
-    "name": "utah jazz",
-    "note": "Trending Google search (Brazil) — 100+ searches · via VAVEL.com."
+    "name": "sessao da tarde hoje",
+    "note": "Trending Google search (Brazil) — 200+ searches · via Gshow."
    },
    "es": {
-    "name": "utah jazz",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía VAVEL.com."
+    "name": "sessao da tarde hoje",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Gshow."
    }
   },
   "id": "tr5",
   "hue": 88
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 3,
-  "sourceUrl": "https://f5.folha.uol.com.br/televisao/2026/12/sandra-annenberg-fala-pela-primeira-vez-na-tv-sobre-descoberta-de-cancer-osseo-com-muita-saude.shtml",
+  "sourceUrl": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/28/esther-dweck-projeto-contra-supersalarios-e-revisao-de-decreto-de-1967-para-modernizar-gestao-publica-virao-no-primeiro-semestre.ghtml",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtI5R-yl-FwIUKZdTqEeoJg-xu_Sa-XahzwF1w1vpT03Lcwb55ob7eT-kdOu8",
-   "credit": "UOL"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4qsr_gvos1_odI8OenPycm58Etn1qkKckdvF8hGwH-iNHaN05Cwzwzf7TtD0",
+   "credit": "O GLOBO"
   },
   "t": {
    "pt": {
-    "name": "sandra annenberg",
-    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via UOL."
+    "name": "esther dweck",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via O GLOBO."
    },
    "en": {
-    "name": "sandra annenberg",
-    "note": "Trending Google search (Brazil) — 2000+ searches · via UOL."
+    "name": "esther dweck",
+    "note": "Trending Google search (Brazil) — 200+ searches · via O GLOBO."
    },
    "es": {
-    "name": "sandra annenberg",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía UOL."
+    "name": "esther dweck",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía O GLOBO."
    }
   },
   "id": "tr6",
   "hue": 125
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 4,
-  "sourceUrl": "https://ofluminense.com.br/clippers-grizzlies-nba-27-dezembro-2026-onde-assistir/",
+  "sourceUrl": "https://www.cnnbrasil.com.br/esportes/futebol/guto-ferreira-compara-remo-ao-vila-nova-e-dispara-fomos-respeitados/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRX3Q3Q-cDNZaYwxKG_LebCpu5OEvYA1DdNndfd81HGsgc-lLQJ5WoCAAjm8j0",
-   "credit": "O Fluminense"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaOXuBkuFc0CjzRBDnVNbN6WIj0Z3-5LvWj-ZPILNuRc7HHNjYcYwOFabVvcw",
+   "credit": "CNN Brasil"
   },
   "t": {
    "pt": {
-    "name": "lakers x grizzlies",
-    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via O Fluminense."
+    "name": "guto ferreira",
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via CNN Brasil."
    },
    "en": {
-    "name": "lakers x grizzlies",
-    "note": "Trending Google search (Brazil) — 1000+ searches · via O Fluminense."
+    "name": "guto ferreira",
+    "note": "Trending Google search (Brazil) — 100+ searches · via CNN Brasil."
    },
    "es": {
-    "name": "lakers x grizzlies",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía O Fluminense."
+    "name": "guto ferreira",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía CNN Brasil."
    }
   },
   "id": "tr7",
   "hue": 162
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 5,
-  "sourceUrl": "https://ge.globo.com/pe/futebol/noticia/2026/12/27/resumo-da-central-sao-paulo-avanca-por-atacante-barca-vascaina-e-santos-recebe-nao-por-zagueiro.ghtml",
+  "sourceUrl": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA3PXlBr1uc9J5bRjGk5E4FQxhKMAZ3UKlvzcNuGaUk_RAOXPzUsP402KsnpI",
-   "credit": "ge"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjJYGm8rOcnbi8w0_szGTaCB0lwy64ywaM2v4c7fCyAeAdwTXrzjQQ8SAIIyw",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "atacante",
-    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via ge."
+    "name": "tempo rio de janeiro",
+    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via G1."
    },
    "en": {
-    "name": "atacante",
-    "note": "Trending Google search (Brazil) — 2000+ searches · via ge."
+    "name": "tempo rio de janeiro",
+    "note": "Trending Google search (Brazil) — 1000+ searches · via G1."
    },
    "es": {
-    "name": "atacante",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía ge."
+    "name": "tempo rio de janeiro",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía G1."
    }
   },
   "id": "tr8",
   "hue": 199
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 6,
-  "sourceUrl": "https://www.vavel.com/en-us/nba/2026/12/27/1285244-hornets-vs-heat-live-score-updates-stats-and-nba-play-by-play.html",
+  "sourceUrl": "https://www.cnn.com/2026/12/28/world/video/trump-images-cuba-strike-targets-stp",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiz9MuJXtDnU1d_pP35MuESg7sg-uLnSz50sBpROJP6KijZYZrpovLtQRCl3E",
-   "credit": "VAVEL.com"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtIXaAdMfsN9Mo1irIeXUw8XTtes8HwA-H8CKSKgxWtMlvbfHGPZov6EcHPI4",
+   "credit": "CNN"
   },
   "t": {
    "pt": {
-    "name": "miami heat",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via VAVEL.com."
+    "name": "trump invade cuba",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via CNN."
    },
    "en": {
-    "name": "miami heat",
-    "note": "Trending Google search (Brazil) — 500+ searches · via VAVEL.com."
+    "name": "trump invade cuba",
+    "note": "Trending Google search (Brazil) — 200+ searches · via CNN."
    },
    "es": {
-    "name": "miami heat",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía VAVEL.com."
+    "name": "trump invade cuba",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía CNN."
    }
   },
   "id": "tr9",
   "hue": 236
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 7,
-  "sourceUrl": "https://saude.abril.com.br/medicina/o-meu-descanso-e-esse-diz-drauzio-varella-sobre-trabalhar-aos-83/",
+  "sourceUrl": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/na-mensagem-de-natal-papa-leao-xiv-fala-dos-desafios-da-ia-e-da-importancia-da-valorizacao-do-ser-humano.ghtml",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlxpvUzP-n45EvSQxAXsm1i7yLS4p-shNsbW7j3ve8hWAZ2VmAciv-ub7dhV8",
-   "credit": "Assine Abril"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ9g5Czl-MPL6nPYwl05WZnShUUd-WqSacbMPc4jwpXUbrKuJRjMwVB-TCFFc",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "drauzio varella",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Assine Abril."
+    "name": "g1 mundo",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via G1."
    },
    "en": {
-    "name": "drauzio varella",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Assine Abril."
+    "name": "g1 mundo",
+    "note": "Trending Google search (Brazil) — 200+ searches · via G1."
    },
    "es": {
-    "name": "drauzio varella",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Assine Abril."
+    "name": "g1 mundo",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía G1."
    }
   },
   "id": "tr10",
   "hue": 273
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 1,
-  "sourceUrl": "https://sports.yahoo.com/nfl/articles/travis-hunter-thumb-wont-play-235253292.html",
+  "sourceUrl": "https://athlonsports.com/mlb/philadelphia-phillies/jt-realmuto-phillies-logan-ohoppe-brandon-marsh-trade-angels-2022",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEJpApu2VV9gRsfrGILuFW8b-qkF7kguo9saIvldyFLz4XQc8Xsge23Z1chls",
-   "credit": "Yahoo Sports"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFSkDTP1HcG1IkZO_xXg8-KrmnZ6HTb_PIqjZo5Disr02rZTHWSbmrQLtgfiE",
+   "credit": "Athlon Sports"
   },
   "t": {
    "pt": {
-    "name": "trevor lawrence",
-    "note": "Busca em alta no Google (EUA) — 10000+ buscas · via Yahoo Sports."
+    "name": "philadelphia phillies",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Athlon Sports."
    },
    "en": {
-    "name": "trevor lawrence",
-    "note": "Trending Google search (US) — 10000+ searches · via Yahoo Sports."
+    "name": "philadelphia phillies",
+    "note": "Trending Google search (US) — 200+ searches · via Athlon Sports."
    },
    "es": {
-    "name": "trevor lawrence",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 10000+ búsquedas · vía Yahoo Sports."
+    "name": "philadelphia phillies",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Athlon Sports."
    }
   },
   "id": "tr11",
   "hue": 310
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 2,
-  "sourceUrl": "https://www.newsbreak.com/dallas-sports-journal-325793972/5093984170015-cowboys-rookie-caleb-downs-nears-big-milestone-before-jaguars-game",
+  "sourceUrl": "https://www.mmafighting.com/ufc/528367/michael-morales-admits-he-doesnt-have-long-left-at-170-pounds-i-dont-know-how-i-make-welterweight",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDOnHaPuxFuEQonnOtLq_LJyd3bBVyd0xZVZvXe9YXJ1T4RNUlzamYjwjQs8g",
-   "credit": "NewsBreak: Local News &amp; Alerts"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSZ8oU8QYH_FByQQk2J3Y4pIVD_nnBTlON_eBy6LyjRIfCJ-r3K7812Xd1vTA",
+   "credit": "MMA Fighting"
   },
   "t": {
    "pt": {
-    "name": "caleb downs",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via NewsBreak: Local News &amp; Alerts."
+    "name": "michael morales",
+    "note": "Busca em alta no Google (EUA) — 100+ buscas · via MMA Fighting."
    },
    "en": {
-    "name": "caleb downs",
-    "note": "Trending Google search (US) — 500+ searches · via NewsBreak: Local News &amp; Alerts."
+    "name": "michael morales",
+    "note": "Trending Google search (US) — 100+ searches · via MMA Fighting."
    },
    "es": {
-    "name": "caleb downs",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía NewsBreak: Local News &amp; Alerts."
+    "name": "michael morales",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía MMA Fighting."
    }
   },
   "id": "tr12",
   "hue": 347
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 3,
-  "sourceUrl": "https://people.com/trevor-lawrence-on-life-with-second-baby-says-its-different-experience-than-first-12416884",
+  "sourceUrl": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-26/y-aura-t-il-de-la-neige-pour-le-reveillon-et-le-jour-du-nouvel-an-95519",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQd-md8pZHggWBq-JYEH2FqcSBLt18rif2DwtCVZ1ZG0F4dqmPOJd8VzsPI7YM",
-   "credit": "People.com"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9Ire3UX1qw7nynK4p1DoIzARqem6IuXq2r1lVJKaSzFqXG1Mp-NLw9g-n12I",
+   "credit": "La Chaîne Météo"
   },
   "t": {
    "pt": {
-    "name": "trevor lawrence wife",
-    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via People.com."
+    "name": "météo",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via La Chaîne Météo."
    },
    "en": {
-    "name": "trevor lawrence wife",
-    "note": "Trending Google search (US) — 1000+ searches · via People.com."
+    "name": "météo",
+    "note": "Trending Google search (US) — 500+ searches · via La Chaîne Météo."
    },
    "es": {
-    "name": "trevor lawrence wife",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía People.com."
+    "name": "météo",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía La Chaîne Météo."
    }
   },
   "id": "tr13",
   "hue": 24
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 4,
-  "sourceUrl": "https://www.espn.com/nfl/recap/_/gameId/401873132",
+  "sourceUrl": "https://247sports.com/college/virginia-tech/article/army-virginia-tech-military-odds-flip-2026-294886846/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUbW6ZR63mJ-7TTAYDKUs7NBExFmWs-NQl1bazJc-tWlaT116WlUF48GXeWqw",
-   "credit": "ESPN"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFRg3KGQCewHbUc_3TEMl9TxhCPjAYgAztyHKcphjQDBrmBZNTQwdzstdp15k",
+   "credit": "247Sports"
   },
   "t": {
    "pt": {
-    "name": "ameer abdullah",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via ESPN."
+    "name": "virginia tech football",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via 247Sports."
    },
    "en": {
-    "name": "ameer abdullah",
-    "note": "Trending Google search (US) — 500+ searches · via ESPN."
+    "name": "virginia tech football",
+    "note": "Trending Google search (US) — 500+ searches · via 247Sports."
    },
    "es": {
-    "name": "ameer abdullah",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía ESPN."
+    "name": "virginia tech football",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía 247Sports."
    }
   },
   "id": "tr14",
   "hue": 61
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
   "rank": 5,
-  "sourceUrl": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+  "sourceUrl": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4upwL0cAQwvAnWJ7uXF81fniug5UXLhccgpvU5JTpKF3aH5bjofsIgQ41ZPo",
-   "credit": "ESPN"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBS5v6ua9F2V687zB--3nrRhbXKdSKfWrVr8oQeKSryewu9RwxsDwkUeUQedw",
+   "credit": "What&apos;s on Netflix"
   },
   "t": {
    "pt": {
-    "name": "brian schottenheimer",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via ESPN."
+    "name": "quentin tarantino netflix release update",
+    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via What&apos;s on Netflix."
    },
    "en": {
-    "name": "brian schottenheimer",
-    "note": "Trending Google search (US) — 200+ searches · via ESPN."
+    "name": "quentin tarantino netflix release update",
+    "note": "Trending Google search (US) — 1000+ searches · via What&apos;s on Netflix."
    },
    "es": {
-    "name": "brian schottenheimer",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía ESPN."
+    "name": "quentin tarantino netflix release update",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía What&apos;s on Netflix."
    }
   },
   "id": "tr15",
   "hue": 98
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 6,
-  "sourceUrl": "https://www.sportsgambler.com/betting-tips/basketball/memphis-grizzlies-vs-la-lakers-prediction-odds-6020031/",
+  "region": "AR",
+  "rank": 1,
+  "sourceUrl": "https://www.tycsports.com/liga-profesional-de-futbol/julian-palacios-accidente-general-pico--id776494.html",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDze8PQF3jOmf2ruQWPvjwtJzlpUxUM5j20wY-Uv_dj1yRle_lH4lQxk7x9ZE",
-   "credit": "Sportsgambler"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsz1OfKk4k6igIbLxnQ8J--FPoLYSTdTRdp2vo907VFKtx5mbGGc9J4gecth0",
+   "credit": "TyC Sports"
   },
   "t": {
    "pt": {
-    "name": "grizzlies vs lakers",
-    "note": "Busca em alta no Google (EUA) — 10000+ buscas · via Sportsgambler."
+    "name": "julian palacios",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via TyC Sports."
    },
    "en": {
-    "name": "grizzlies vs lakers",
-    "note": "Trending Google search (US) — 10000+ searches · via Sportsgambler."
+    "name": "julian palacios",
+    "note": "Trending Google search (Argentina) — 100+ searches · via TyC Sports."
    },
    "es": {
-    "name": "grizzlies vs lakers",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 10000+ búsquedas · vía Sportsgambler."
+    "name": "julian palacios",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía TyC Sports."
    }
   },
   "id": "tr16",
   "hue": 135
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 7,
-  "sourceUrl": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers",
+  "region": "AR",
+  "rank": 2,
+  "sourceUrl": "https://www.infobae.com/teleshow/2026/12/28/golpes-y-pedido-de-expulsion-en-atrapados-la-violenta-pelea-de-florencia-y-camila-lattanzio-con-camilota/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLrK2NmKZ8S0KOZqVkIL_uAJuizv4xauzuKuQ1qkONq2cYKWEc1MyFYtktJdY",
-   "credit": "ESPN"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN40PcBK5Gbh1JoddC1JBzWS_FAqMbpSw5q9Y04gk5XGGKynUrgOx3lgof_1Q",
+   "credit": "Infobae"
   },
   "t": {
    "pt": {
-    "name": "76ers vs clippers",
-    "note": "Busca em alta no Google (EUA) — 10000+ buscas · via ESPN."
+    "name": "minuto uno",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Infobae."
    },
    "en": {
-    "name": "76ers vs clippers",
-    "note": "Trending Google search (US) — 10000+ searches · via ESPN."
+    "name": "minuto uno",
+    "note": "Trending Google search (Argentina) — 100+ searches · via Infobae."
    },
    "es": {
-    "name": "76ers vs clippers",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 10000+ búsquedas · vía ESPN."
+    "name": "minuto uno",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Infobae."
    }
   },
   "id": "tr17",
   "hue": 172
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 8,
-  "sourceUrl": "https://www.cbsnews.com/news/human-towers-catalonia-spain-60-minutes/",
+  "region": "AR",
+  "rank": 3,
+  "sourceUrl": "https://www.infobae.com/sociedad/policiales/2026/12/28/discusion-y-botellazo-en-el-rostro-asi-fue-el-salvaje-ataque-de-una-mujer-a-otra-en-un-bar-de-villa-gesell/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRANI8BuTK5THtemFLpFvgfR5onOET-LLpmw86VN3zVRjGimIs_pwCcFSbaj7s",
-   "credit": "CBS News"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTghxPAjnhkPo2sC3ffuNwR6M2iA16xtbBkVEvfMRBDK3Tg7McQsVjr15XVhe8",
+   "credit": "Infobae"
   },
   "t": {
    "pt": {
-    "name": "human towers 60 minutes",
-    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via CBS News."
+    "name": "el liberal",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Infobae."
    },
    "en": {
-    "name": "human towers 60 minutes",
-    "note": "Trending Google search (US) — 2000+ searches · via CBS News."
+    "name": "el liberal",
+    "note": "Trending Google search (Argentina) — 100+ searches · via Infobae."
    },
    "es": {
-    "name": "human towers 60 minutes",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía CBS News."
+    "name": "el liberal",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Infobae."
    }
   },
   "id": "tr18",
   "hue": 209
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 1,
-  "sourceUrl": "https://pagesix.com/2026/12/23/celebrity-news/clint-eastwoods-cause-of-death-revealed/",
+  "rank": 4,
+  "sourceUrl": "https://www.infobae.com/teleshow/2026/12/28/uma-thurman-a-pura-belleza-al-natural-en-punta-del-este-look-relajado-parador-y-buena-compania/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7R4q3Zv5rx0xxsAESQg_91U3QqIfc2iMrgol5iOIUf05makNGss7HgpKPuSk",
-   "credit": "Page Six"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJIiQ6b1AnrzovRGqpkcUQ9m-cYGzVO3VfBiW3eb8FQazoVLVptC72e2Bo0yg",
+   "credit": "Infobae"
   },
   "t": {
    "pt": {
-    "name": "morgan freeman",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Page Six."
+    "name": "uma thurman",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Infobae."
    },
    "en": {
-    "name": "morgan freeman",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Page Six."
+    "name": "uma thurman",
+    "note": "Trending Google search (Argentina) — 100+ searches · via Infobae."
    },
    "es": {
-    "name": "morgan freeman",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Page Six."
+    "name": "uma thurman",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Infobae."
    }
   },
   "id": "tr19",
   "hue": 246
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 2,
-  "sourceUrl": "https://twolvesblog.com/can-the-wolves-keep-steph-curry-from-another-44-points/",
+  "rank": 5,
+  "sourceUrl": "https://www.lacapital.com.ar/ovacion/central-los-jugadores-que-se-pusieron-el-tachito-la-cabeza-cara-una-posible-venta-n10299725.html",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-_6sWMmax4sfCCv_1WlNPbimZdKO2gm2nMsIMu0fau3l-_TeD1FEOIIsWDWY",
-   "credit": "twolvesblog.com"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7bB8hCyv_RnHYH9suub0LEn8nqUNmWPGhLtDEszErR8D7hRLIPx4isjXiVk8",
+   "credit": "La Capital"
   },
   "t": {
    "pt": {
-    "name": "warriors - timberwolves",
-    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via twolvesblog.com."
+    "name": "la capital",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via La Capital."
    },
    "en": {
-    "name": "warriors - timberwolves",
-    "note": "Trending Google search (Argentina) — 500+ searches · via twolvesblog.com."
+    "name": "la capital",
+    "note": "Trending Google search (Argentina) — 100+ searches · via La Capital."
    },
    "es": {
-    "name": "warriors - timberwolves",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía twolvesblog.com."
+    "name": "la capital",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía La Capital."
    }
   },
   "id": "tr20",
   "hue": 283
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 3,
-  "sourceUrl": "https://www.infobae.com/politica/2026/12/27/el-gobierno-autorizo-el-ingreso-de-buques-de-la-armada-paraguaya-a-territorio-argentino-por-las-inundaciones/",
+  "rank": 6,
+  "sourceUrl": "https://www.eldia.com/la-ciudad/el-ips-acreditara-los-haberes-entre-el-29-y-30-de-diciembre-la-ciudad_1798434057",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJNRtJjQU25mIPM1ApXr4qEag2ivkuQIJ34iEcBjRmAVLW759afVPEcC92pZs",
-   "credit": "Infobae"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7FaAPFykXTKCw2L4oHh9W7erdaN5f2lC09-2byy_VGcXGu16PlHWeIUGE5Zo",
+   "credit": "Diario El Día de La Plata"
   },
   "t": {
    "pt": {
-    "name": "armada paraguaya",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Infobae."
+    "name": "instituto de previsión social",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via Diario El Día de La Plata."
    },
    "en": {
-    "name": "armada paraguaya",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Infobae."
+    "name": "instituto de previsión social",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via Diario El Día de La Plata."
    },
    "es": {
-    "name": "armada paraguaya",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Infobae."
+    "name": "instituto de previsión social",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía Diario El Día de La Plata."
    }
   },
   "id": "tr21",
   "hue": 320
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 4,
-  "sourceUrl": "https://www.infobae.com/el-salvador/2026/12/27/avioneta-turistica-se-sale-de-la-pista-al-aterrizar-en-aerodromo-del-oeste-de-el-salvador/",
+  "rank": 7,
+  "sourceUrl": "https://www.lanacion.com.ar/politica/pese-a-los-trascendidos-el-reino-unido-elude-confirmar-que-medidas-prepara-contra-la-argentina-por-nid27122026/",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeX2PFJ9oxSgZJuQQnejBnmR-XM9kpVknwedHS95whpKqkiH86xpUfihItlXI",
-   "credit": "Infobae"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-1oDDGRKWP0Mi8aGdovb_GyJrbsS9rgheRj_hVko5A8zdtoBILVqfmcyqdC8",
+   "credit": "La Nación"
   },
   "t": {
    "pt": {
-    "name": "aterrizaje",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Infobae."
+    "name": "la nacion",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via La Nación."
    },
    "en": {
-    "name": "aterrizaje",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Infobae."
+    "name": "la nacion",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via La Nación."
    },
    "es": {
-    "name": "aterrizaje",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Infobae."
+    "name": "la nacion",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía La Nación."
    }
   },
   "id": "tr22",
   "hue": 357
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 1,
-  "sourceUrl": "https://zetatijuana.com/2026/12/se-preven-lluvias-a-partir-del-28-de-diciembre-en-baja-california/",
+  "region": "AR",
+  "rank": 8,
+  "sourceUrl": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP0wG3lbRtxTpmZwAwVCqbyty9OPMXfq4jkxApahiMfgM7X_lXsWTNflSj1s8",
-   "credit": "Semanario ZETA"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYyDR9Uc7tvDGAamJpCeStmMktuWL5a3XRMXn5jgJc8Iy3jLpwJbBzQw8gmlU",
+   "credit": "The New York Times"
   },
   "t": {
    "pt": {
-    "name": "tijuana",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via Semanario ZETA."
+    "name": "cnn",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via The New York Times."
    },
    "en": {
-    "name": "tijuana",
-    "note": "Trending Google search (Mexico) — 200+ searches · via Semanario ZETA."
+    "name": "cnn",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via The New York Times."
    },
    "es": {
-    "name": "tijuana",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Semanario ZETA."
+    "name": "cnn",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía The New York Times."
    }
   },
   "id": "tr23",
   "hue": 34
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 2,
-  "sourceUrl": "https://dallassportsjournal.com/malik-hooker-inactive-cowboys-jaguars/",
+  "rank": 1,
+  "sourceUrl": "https://www.eluniversal.com.mx/portada-impresa/portada-impresa-del-28-de-diciembre-de-2026/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUwNVtujxuzBCNcOuT9-XsAx5T04hhLRQqw538Bk8rD2j5T3Gq02Spmaz_pRE",
-   "credit": "Dallas Hoops Journal"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMHH4ZBjbSayBH5AAiDUAOujBolTUkO_G-t5B6Xo6RqZoXYPQivIjyJacprVA",
+   "credit": "El Universal"
   },
   "t": {
    "pt": {
-    "name": "trevor lawrence",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Dallas Hoops Journal."
+    "name": "el universal",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via El Universal."
    },
    "en": {
-    "name": "trevor lawrence",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Dallas Hoops Journal."
+    "name": "el universal",
+    "note": "Trending Google search (Mexico) — 100+ searches · via El Universal."
    },
    "es": {
-    "name": "trevor lawrence",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Dallas Hoops Journal."
+    "name": "el universal",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía El Universal."
    }
   },
   "id": "tr24",
   "hue": 71
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 3,
-  "sourceUrl": "https://www.vavel.com/en-us/nba/2026/12/27/1285260-grizzlies-vs-lakers-live-score-updates-stats-and-nba-play-by-play.html",
+  "rank": 2,
+  "sourceUrl": "https://www.unotv.com/clima/tres-frentes-frios-afectaran-a-mexico-antes-de-ano-nuevo-se-preven-lluvias-vientos-y-bajas-temperaturas/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2MXFBS1E7DMew-g0WyV9KNKcENxVr6y51to8Wnf7yn0-JCilHD0EWApOPZ88",
-   "credit": "VAVEL.com"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSehLbRrsqiaxLdNO-8bCtdQrIJMHpxTzvOXGQyKdxRhpuXAyBUxoj71Y8A7-g",
+   "credit": "UnoTV"
   },
   "t": {
    "pt": {
-    "name": "lakers - grizzlies",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via VAVEL.com."
+    "name": "frío",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via UnoTV."
    },
    "en": {
-    "name": "lakers - grizzlies",
-    "note": "Trending Google search (Mexico) — 200+ searches · via VAVEL.com."
+    "name": "frío",
+    "note": "Trending Google search (Mexico) — 200+ searches · via UnoTV."
    },
    "es": {
-    "name": "lakers - grizzlies",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía VAVEL.com."
+    "name": "frío",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía UnoTV."
    }
   },
   "id": "tr25",
   "hue": 108
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 4,
-  "sourceUrl": "https://www.excelsior.com.mx/deportes/clasificacion-libra-por-libra-canelo-alvarez-fuera-top-10",
+  "rank": 3,
+  "sourceUrl": "https://www.usatoday.com/story/entertainment/celebrities/2026/12/27/kate-beckinsale-holiday-grief-instagram/93390738007/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL1pJP0ZzbjrSJxqvurwiB3IW0ZebY79DH5lozDn48krRGafYK-XOtOjphJw0",
-   "credit": "Excélsior"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGt4IQ8PULhYIJG6WHUY2PGWDB93o-npaSx98KxHQXk4_TErSZrPsrB-5Lduk",
+   "credit": "USA Today"
   },
   "t": {
    "pt": {
-    "name": "canelo álvarez",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via Excélsior."
+    "name": "ig",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via USA Today."
    },
    "en": {
-    "name": "canelo álvarez",
-    "note": "Trending Google search (Mexico) — 200+ searches · via Excélsior."
+    "name": "ig",
+    "note": "Trending Google search (Mexico) — 100+ searches · via USA Today."
    },
    "es": {
-    "name": "canelo álvarez",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Excélsior."
+    "name": "ig",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía USA Today."
    }
   },
   "id": "tr26",
   "hue": 145
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 5,
-  "sourceUrl": "https://www.univision.com/shows/noticiero-univision/lejos-de-casa-250-migrantes-celebran-la-navidad-en-un-albergue-de-tapachula-chiapas-video",
+  "rank": 4,
+  "sourceUrl": "https://www.bbc.com/news/live/c3y0xv8jlpgwt",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIK2GilvPz1aqsWLDMuMfHQflLc4MOabJAxjUHVkmFpY5fz_BRtfntroZAN_w",
-   "credit": "Univision"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxwzy0Eol4GK0L9dcxvWQWnaVHQrJYGv2XCBr8Wd-354qAQiCZIb8t1sIzfH8",
+   "credit": "BBC"
   },
   "t": {
    "pt": {
-    "name": "deportación",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Univision."
+    "name": "donald trump cuba",
+    "note": "Busca em alta no Google (México) — 2000+ buscas · via BBC."
    },
    "en": {
-    "name": "deportación",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Univision."
+    "name": "donald trump cuba",
+    "note": "Trending Google search (Mexico) — 2000+ searches · via BBC."
    },
    "es": {
-    "name": "deportación",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Univision."
+    "name": "donald trump cuba",
+    "note": "Búsqueda en tendencia en Google (México) — 2000+ búsquedas · vía BBC."
    }
   },
   "id": "tr27",
   "hue": 182
  },
  {
-  "collectedAt": "2026-12-28T01:24:02.527Z",
+  "collectedAt": "2026-12-28T11:57:52.716Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 6,
-  "sourceUrl": "https://www.vavel.com/en-us/nba/2026/12/27/1285259-timberwolves-vs-warriors-live-score-updates-stats-and-nba-play-by-play.html",
+  "rank": 5,
+  "sourceUrl": "https://m.dongqiudi.com/en/live/4590430",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGWH9o1D91oOy2J4X2NBAPiyTN_6l-VdEiz_U-s0q56rKR4tc2J6DbLsGAsGA",
-   "credit": "VAVEL.com"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxmwbwlS8sXIiBYHcntnXkbcK-BDhhl9RQ27YB8Mm-XAEyJD3LrJoXK8BFdLs",
+   "credit": "懂球帝"
   },
   "t": {
    "pt": {
-    "name": "warriors - timberwolves",
-    "note": "Busca em alta no Google (México) — 1000+ buscas · via VAVEL.com."
+    "name": "sydney fc",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via 懂球帝."
    },
    "en": {
-    "name": "warriors - timberwolves",
-    "note": "Trending Google search (Mexico) — 1000+ searches · via VAVEL.com."
+    "name": "sydney fc",
+    "note": "Trending Google search (Mexico) — 200+ searches · via 懂球帝."
    },
    "es": {
-    "name": "warriors - timberwolves",
-    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía VAVEL.com."
+    "name": "sydney fc",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía 懂球帝."
    }
   },
   "id": "tr28",
   "hue": 219
+ },
+ {
+  "collectedAt": "2026-12-28T11:57:52.716Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 6,
+  "sourceUrl": "https://cnnespanol.cnn.com/2026/12/28/mundo/live-news/estados-unidos-lanza-un-ataque-contra-cuba-live-trax",
+  "image": {
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUFxR7_DjZ0F0O_5dmILj69eGdBO3tD932n-jCY1PN1YFOG7moXoO68RunXF8",
+   "credit": "CNN en Español"
+  },
+  "t": {
+   "pt": {
+    "name": "ataque a cuba",
+    "note": "Busca em alta no Google (México) — 5000+ buscas · via CNN en Español."
+   },
+   "en": {
+    "name": "ataque a cuba",
+    "note": "Trending Google search (Mexico) — 5000+ searches · via CNN en Español."
+   },
+   "es": {
+    "name": "ataque a cuba",
+    "note": "Búsqueda en tendencia en Google (México) — 5000+ búsquedas · vía CNN en Español."
+   }
+  },
+  "id": "tr29",
+  "hue": 256
+ },
+ {
+  "collectedAt": "2026-12-28T11:57:52.716Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 7,
+  "sourceUrl": "https://www.merca20.com/mientras-ferrero-rocher-suma-25-dias-sin-publicar-en-redes-tras-polemica-con-farmacias-guadalajara-bodega-aurrera-remata-sus-chocolates/",
+  "image": {
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj6iXmolie6_1qUwFKHbz7x7rXHn72IhgJFDlCBD9-DTVpD1BfTX_dFdtJbgE",
+   "credit": "Revista Merca2.0"
+  },
+  "t": {
+   "pt": {
+    "name": "ferrero",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via Revista Merca2.0."
+   },
+   "en": {
+    "name": "ferrero",
+    "note": "Trending Google search (Mexico) — 200+ searches · via Revista Merca2.0."
+   },
+   "es": {
+    "name": "ferrero",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Revista Merca2.0."
+   }
+  },
+  "id": "tr30",
+  "hue": 293
  }
 ]
