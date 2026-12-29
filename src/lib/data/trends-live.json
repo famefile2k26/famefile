@@ -1,6 +1,6 @@
 [
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -24,7 +24,7 @@
   "hue": 300
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -48,7 +48,7 @@
   "hue": 337
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -72,731 +72,843 @@
   "hue": 14
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 1,
-  "sourceUrl": "https://veja.abril.com.br/cultura/netflix-apple-tv-prime-video-e-mais-plataformas-cancelam-diversas-series-saiba-quais/",
+  "sourceUrl": "https://en.antaranews.com/news/451568/indonesia-secures-70-radio-frequencies-for-bts-jakarta-concert",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnuyi2IM5zQWFVRFGv3e1QEFH1dQKAEIT_NS7TwX_RpEkhPdXvpUiGHezShZI",
-   "credit": "VEJA"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8jZScicsCXl9-YiIIQONlF8zyEyXYQ3hgq6S9a8-PP9np5fwZkDdr-8qR9DU",
+   "credit": "ANTARA News"
   },
   "t": {
    "pt": {
-    "name": "apple tv",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via VEJA."
+    "name": "jakarta",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via ANTARA News."
    },
    "en": {
-    "name": "apple tv",
-    "note": "Trending Google search (Brazil) — 200+ searches · via VEJA."
+    "name": "jakarta",
+    "note": "Trending Google search (Brazil) — 200+ searches · via ANTARA News."
    },
    "es": {
-    "name": "apple tv",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía VEJA."
+    "name": "jakarta",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía ANTARA News."
    }
   },
   "id": "tr4",
   "hue": 51
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 2,
-  "sourceUrl": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/27/psg-prepara-oferta-de-r-483-milhoes-por-joia-turca-da-juventus.ghtml",
+  "sourceUrl": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/29/para-ibge-efeito-de-mudanca-na-jornada-de-trabalho-deve-aparecer-nos-proximos-2-a-3-meses.htm",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5yFhIWvXRSZRY1BnCQDvg3JQRzO_jzv1KrdLJz1HT7tu1m19jLp-WYKlD0h0",
-   "credit": "ge"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSnlJlfDJ-xKwxBJglyOGar07zCOj8z8SqkzrMgsRpv1z4dDQZK1NdWEBAp4E",
+   "credit": "UOL Economia"
   },
   "t": {
    "pt": {
-    "name": "garnacho",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via ge."
+    "name": "vg notícias - vgn",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via UOL Economia."
    },
    "en": {
-    "name": "garnacho",
-    "note": "Trending Google search (Brazil) — 500+ searches · via ge."
+    "name": "vg notícias - vgn",
+    "note": "Trending Google search (Brazil) — 200+ searches · via UOL Economia."
    },
    "es": {
-    "name": "garnacho",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía ge."
+    "name": "vg notícias - vgn",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía UOL Economia."
    }
   },
   "id": "tr5",
   "hue": 88
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 3,
-  "sourceUrl": "https://basketnews.com/news-262051-rudy-gobert-reacts-to-his-viral-long-range-shot-in-win-vs-nuggets.html",
+  "sourceUrl": "https://www.bjpenn.com/mma-news/jon-jones/jon-jones-provides-update-on-the-temptation-of-a-ufc-return/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmb79TjdYnVjboI_0NA-zm9rLhWs9HgFvdHMRQUD-eB34CvPMfvxo1_MyUJsg",
-   "credit": "BasketNews.com"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_iWxa-S5-VrTfcFz8PqibuG1ZQiL2_FOrlLHwdf_jVQDaLMbYaIdPamqQP8",
+   "credit": "BJPenn.com"
   },
   "t": {
    "pt": {
-    "name": "denver nuggets",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via BasketNews.com."
+    "name": "jon jones",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via BJPenn.com."
    },
    "en": {
-    "name": "denver nuggets",
-    "note": "Trending Google search (Brazil) — 500+ searches · via BasketNews.com."
+    "name": "jon jones",
+    "note": "Trending Google search (Brazil) — 200+ searches · via BJPenn.com."
    },
    "es": {
-    "name": "denver nuggets",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía BasketNews.com."
+    "name": "jon jones",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía BJPenn.com."
    }
   },
   "id": "tr6",
   "hue": 125
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 4,
-  "sourceUrl": "https://knup.com/sports/nba/player-news/performance/brandin-podziemski-performance-12-27-2026-737874/",
+  "sourceUrl": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk",
-   "credit": "knup.com"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShY-XlpPEAgjH5KX2OSvbwA1aw3wqfE-MMhUpXlricHENMcgws-kTzjp-lfA8",
+   "credit": "ESPN Brasil"
   },
   "t": {
    "pt": {
-    "name": "brandin podziemski",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via knup.com."
+    "name": "luighi",
+    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via ESPN Brasil."
    },
    "en": {
-    "name": "brandin podziemski",
-    "note": "Trending Google search (Brazil) — 100+ searches · via knup.com."
+    "name": "luighi",
+    "note": "Trending Google search (Brazil) — 1000+ searches · via ESPN Brasil."
    },
    "es": {
-    "name": "brandin podziemski",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía knup.com."
+    "name": "luighi",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía ESPN Brasil."
    }
   },
   "id": "tr7",
   "hue": 162
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 5,
-  "sourceUrl": "https://sports.yahoo.com/nba/articles/donovan-mitchell-james-harden-then-012105829.html",
+  "sourceUrl": "https://www.tudocelular.com/software/noticias/n270484/ghost-of-yotei-versao-nao-oficial-pc-dlss.html",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAWbQoRDuhs32vxsRemzfO6UqGrALfxWDEjrS2_xloGyNXV6Ac0G4vZl_e3SU",
-   "credit": "Yahoo Sports"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdpv2ouzmVD9e5Jl3zhdpwadjaPf-qTN3S0aupMg_V_w4ZQyalwvoVQGQrecM",
+   "credit": "TudoCelular.com"
   },
   "t": {
    "pt": {
-    "name": "james harden",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via Yahoo Sports."
+    "name": "ghost of yotei pc",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via TudoCelular.com."
    },
    "en": {
-    "name": "james harden",
-    "note": "Trending Google search (Brazil) — 100+ searches · via Yahoo Sports."
+    "name": "ghost of yotei pc",
+    "note": "Trending Google search (Brazil) — 200+ searches · via TudoCelular.com."
    },
    "es": {
-    "name": "james harden",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía Yahoo Sports."
+    "name": "ghost of yotei pc",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía TudoCelular.com."
    }
   },
   "id": "tr8",
   "hue": 199
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 6,
-  "sourceUrl": "https://valleyofthesuns.com/dejounte-murray-early-struggles-suns-have-silver-lining",
+  "sourceUrl": "https://www.correio24horas.com.br/brasil/pai-leva-caixao-da-filha-de-18-anos-em-caminhao-guincho-da-familia-durante-despedida-foi-a-viagem-mais-triste-que-o-pai-ja-fez-1226",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqEtKlGokG4VajFMSJWO_7d4H8Ca3rbKT372eSO7eQ124Xy61hAe-3L6YfTFY",
-   "credit": "Valley of the Suns"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZ_4itvaEKutbG4ad2kY-JCWx3zlxc6acTGjGaWHG6RP3JODYdOQ1j1CzzyTI",
+   "credit": "Jornal Correio"
   },
   "t": {
    "pt": {
-    "name": "dejounte murray",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via Valley of the Suns."
+    "name": "caixão",
+    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via Jornal Correio."
    },
    "en": {
-    "name": "dejounte murray",
-    "note": "Trending Google search (Brazil) — 500+ searches · via Valley of the Suns."
+    "name": "caixão",
+    "note": "Trending Google search (Brazil) — 1000+ searches · via Jornal Correio."
    },
    "es": {
-    "name": "dejounte murray",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía Valley of the Suns."
+    "name": "caixão",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía Jornal Correio."
    }
   },
   "id": "tr9",
   "hue": 236
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 1,
-  "sourceUrl": "https://www.usatoday.com/story/entertainment/style/2026/12/28/lox-pratt-style-hbo-harry-potter-draco-malfoy/93395996007/",
+  "region": "BR",
+  "rank": 7,
+  "sourceUrl": "https://clebertoledo.com.br/politica/parceria-entre-tocantins-e-uniao-garante-mais-176-moradias-do-minha-casa-minha-vida-na-regiao-da-arso-92-em-palmas/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrtavQjJ2k4DEtpv3-Z6r6jzDmVeZVjBlKDG9i8RVMgM7isEXY6QpUkC_D5iI",
-   "credit": "USA Today"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkqABGWboHSFdYNFvUc9lCVngGYHBlIoaXLU2hRviuoAaBl7FW23nzPPWi8Ro",
+   "credit": "Cleber Toledo"
   },
   "t": {
    "pt": {
-    "name": "tom felton",
-    "note": "Busca em alta no Google (EUA) — 100+ buscas · via USA Today."
+    "name": "minha casa, minha vida",
+    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via Cleber Toledo."
    },
    "en": {
-    "name": "tom felton",
-    "note": "Trending Google search (US) — 100+ searches · via USA Today."
+    "name": "minha casa, minha vida",
+    "note": "Trending Google search (Brazil) — 500+ searches · via Cleber Toledo."
    },
    "es": {
-    "name": "tom felton",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía USA Today."
+    "name": "minha casa, minha vida",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía Cleber Toledo."
    }
   },
   "id": "tr10",
   "hue": 273
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 2,
-  "sourceUrl": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+  "rank": 1,
+  "sourceUrl": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiomSNjRrP9_N2lZ-_Ic0U1zKX1v0xlwiE7eQWZsoCzQw7GYOy3Mr4FE2Wj6M",
-   "credit": "The Guardian"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQNfU_PI8CV2LvTyKw3XiBXtInRrW6nJYzllZy_hXBsLAeVbtdahZ9BX74bNg",
+   "credit": "ESPN"
   },
   "t": {
    "pt": {
-    "name": "2026 movies",
-    "note": "Busca em alta no Google (EUA) — 100+ buscas · via The Guardian."
+    "name": "ken anderson",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via ESPN."
    },
    "en": {
-    "name": "2026 movies",
-    "note": "Trending Google search (US) — 100+ searches · via The Guardian."
+    "name": "ken anderson",
+    "note": "Trending Google search (US) — 500+ searches · via ESPN."
    },
    "es": {
-    "name": "2026 movies",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía The Guardian."
+    "name": "ken anderson",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía ESPN."
    }
   },
   "id": "tr11",
   "hue": 310
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 3,
-  "sourceUrl": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
+  "rank": 2,
+  "sourceUrl": "https://www.bbc.com/sport/football/live/c9e88dkd1kdgt",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9U8SWbAvbYdUELyJQ2KVLpfBcOcyPsXplgOh2SNaicVVrsqKHFUDFUZiofak",
-   "credit": "The New York Times"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0GSRnscUmWnN2QKRNpV0XsOsQXFGzxyxNGAwZezffQ_DDvBToB9Wpw8yanNg",
+   "credit": "BBC"
   },
   "t": {
    "pt": {
-    "name": "la weather",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via The New York Times."
+    "name": "wrexham vs blackburn rovers",
+    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via BBC."
    },
    "en": {
-    "name": "la weather",
-    "note": "Trending Google search (US) — 500+ searches · via The New York Times."
+    "name": "wrexham vs blackburn rovers",
+    "note": "Trending Google search (US) — 1000+ searches · via BBC."
    },
    "es": {
-    "name": "la weather",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía The New York Times."
+    "name": "wrexham vs blackburn rovers",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía BBC."
    }
   },
   "id": "tr12",
   "hue": 347
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 4,
-  "sourceUrl": "https://nypost.com/2026/12/28/opinion/heed-charlie-kirks-warning-gop-even-a-big-tent-needs-four-walls/",
+  "rank": 3,
+  "sourceUrl": "https://www.foxnews.com/outkick-sports/49ers-star-wife-critical-officiating-team-loss-chiefs",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZyDRegkBo0PvWmdPeusWrLSGkqmjJOCbhln9NtvlkA7aoTi8MqL9PaUjSy8c",
-   "credit": "New York Post"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJXX0uoZHMmusi3zau7LSb34Q2k-WTdFNwzeHYhrqsUYt-_Ax-CkeNVSZZx0Y",
+   "credit": "Fox News"
   },
   "t": {
    "pt": {
-    "name": "charlie kirk",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via New York Post."
+    "name": "george kittle on kyle shanahan",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Fox News."
    },
    "en": {
-    "name": "charlie kirk",
-    "note": "Trending Google search (US) — 200+ searches · via New York Post."
+    "name": "george kittle on kyle shanahan",
+    "note": "Trending Google search (US) — 200+ searches · via Fox News."
    },
    "es": {
-    "name": "charlie kirk",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía New York Post."
+    "name": "george kittle on kyle shanahan",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Fox News."
    }
   },
   "id": "tr13",
   "hue": 24
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 5,
-  "sourceUrl": "https://screenmag.com/leonardo-dicaprio-christian-bale-to-lead-michael-manns-heat-2-filming-in-chicago-in-january/",
+  "rank": 4,
+  "sourceUrl": "https://virginiasports.com/news/2026/12/28/no-7-virginia-opens-acc-play-at-clemson",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo24uiNkc7NHsJTpH-WNuEWhAsfcmIpvb7lLHcNmEsoxoQfAEJo1b3_6xSXNM",
-   "credit": "Screen Magazine"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlTDYT_1HWioIKfV4m92AlkCr-n0SfNy7MPQcRDFfhxWyLRxH_CC16H3kEtwA",
+   "credit": "University of Virginia Athletics"
   },
   "t": {
    "pt": {
-    "name": "christian bale",
-    "note": "Busca em alta no Google (EUA) — 100+ buscas · via Screen Magazine."
+    "name": "virginia vs clemson",
+    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via University of Virginia Athletics."
    },
    "en": {
-    "name": "christian bale",
-    "note": "Trending Google search (US) — 100+ searches · via Screen Magazine."
+    "name": "virginia vs clemson",
+    "note": "Trending Google search (US) — 2000+ searches · via University of Virginia Athletics."
    },
    "es": {
-    "name": "christian bale",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía Screen Magazine."
+    "name": "virginia vs clemson",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía University of Virginia Athletics."
    }
   },
   "id": "tr14",
   "hue": 61
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 6,
-  "sourceUrl": "https://www.wbaltv.com/article/central-maryland-dec-28-noreaster-power-outages-bge/74805427",
+  "rank": 5,
+  "sourceUrl": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGAlFREdAgQVwa3c-LbfADqXqUTSG_sYdAFqrKrtSV2OrnP7x84HSPVaWvIiY",
-   "credit": "WBAL-TV"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKyGY0lG8xW0u-3xoJ18D-STNJk7qv6WEDVk29HgQ3FXp0Zpv5TT3oPk_oi_o",
+   "credit": "Utility Dive"
   },
   "t": {
    "pt": {
-    "name": "power",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via WBAL-TV."
+    "name": "trump administration electricity grid orders",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Utility Dive."
    },
    "en": {
-    "name": "power",
-    "note": "Trending Google search (US) — 200+ searches · via WBAL-TV."
+    "name": "trump administration electricity grid orders",
+    "note": "Trending Google search (US) — 200+ searches · via Utility Dive."
    },
    "es": {
-    "name": "power",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía WBAL-TV."
+    "name": "trump administration electricity grid orders",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Utility Dive."
    }
   },
   "id": "tr15",
   "hue": 98
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 7,
-  "sourceUrl": "https://www.espn.com/espn/story/_/id/50906184/chess-world-blitz-championship-begins-indian-women-league-iwl-football-continues-indian-sports-live-december-29",
+  "rank": 6,
+  "sourceUrl": "https://bleacherreport.com/articles/25549686-new-kyrie-irving-blockbuster-nba-trade-idea",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZrvrTr0UB9CDq18Pgl-IgbW5BQ6zZwBPOGbE5fTcSM5I1E2Vt9aXpvXG0QOE",
-   "credit": "ESPN"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTN-USz8F3hqu7jyjI49vWOcm472pylXIdtbUDu_-ZE6flH4mTmZgpN6Q5vdvs",
+   "credit": "Bleacher Report"
   },
   "t": {
    "pt": {
-    "name": "magnus carlsen",
-    "note": "Busca em alta no Google (EUA) — 100+ buscas · via ESPN."
+    "name": "nba trade ideas kyrie irving",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Bleacher Report."
    },
    "en": {
-    "name": "magnus carlsen",
-    "note": "Trending Google search (US) — 100+ searches · via ESPN."
+    "name": "nba trade ideas kyrie irving",
+    "note": "Trending Google search (US) — 200+ searches · via Bleacher Report."
    },
    "es": {
-    "name": "magnus carlsen",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía ESPN."
+    "name": "nba trade ideas kyrie irving",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Bleacher Report."
    }
   },
   "id": "tr16",
   "hue": 135
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 1,
-  "sourceUrl": "https://www.infobae.com/mexico/2026/12/29/unicornio-negro-brujo-mayor-de-catemaco-y-su-esposa-son-asesinados-a-balazos-en-veracruz/",
+  "region": "US",
+  "rank": 7,
+  "sourceUrl": "https://www.yahoo.com/news/us/articles/raul-castro-instructs-family-kill-060000578.html",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3r6N1TnFOduRxDp8b-ygW-gRHsfJAr2PXaUkYyjtF0fBlS2ifV4Xv0sM7bU4",
-   "credit": "Infobae"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGZT5o_H0tQs_6BQgzwipV3l83ortiySljk9V9c8X_RT2IEjeyibcG2ZUXpac",
+   "credit": "Yahoo"
   },
   "t": {
    "pt": {
-    "name": "unicornio negro",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Infobae."
+    "name": "raúl castro",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Yahoo."
    },
    "en": {
-    "name": "unicornio negro",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Infobae."
+    "name": "raúl castro",
+    "note": "Trending Google search (US) — 200+ searches · via Yahoo."
    },
    "es": {
-    "name": "unicornio negro",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Infobae."
+    "name": "raúl castro",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Yahoo."
    }
   },
   "id": "tr17",
   "hue": 172
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "AR",
-  "rank": 2,
-  "sourceUrl": "https://www.lanacion.com.ar/sociedad/puede-volver-a-pasar-el-dia-que-el-agua-de-tino-de-color-rosado-en-mar-del-plata-por-una-invasion-de-nid27122026/",
+  "region": "US",
+  "rank": 8,
+  "sourceUrl": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOZ7mVHN_uOKO9rQ1yzFZ3Jb9HZ4dB9iH0tOLcyaxCq4bMB-yEM_fagoTY1-8",
-   "credit": "La Nación"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxBE-6Ozj0CVkwDLQkFjTDioXYt5jxjF-XCcTudGxvprnAfJXNbf8aOko_E4M",
+   "credit": "ESPN"
   },
   "t": {
    "pt": {
-    "name": "camarones",
-    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via La Nación."
+    "name": "bowl game schedule",
+    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via ESPN."
    },
    "en": {
-    "name": "camarones",
-    "note": "Trending Google search (Argentina) — 500+ searches · via La Nación."
+    "name": "bowl game schedule",
+    "note": "Trending Google search (US) — 1000+ searches · via ESPN."
    },
    "es": {
-    "name": "camarones",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía La Nación."
+    "name": "bowl game schedule",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía ESPN."
    }
   },
   "id": "tr18",
   "hue": 209
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 3,
-  "sourceUrl": "https://www.infobae.com/teleshow/2026/12/29/guillermo-coppola-fue-internado-de-urgencia-por-una-insuficiencia-cardiaca/",
+  "rank": 1,
+  "sourceUrl": "https://www.lacapital.com.ar/ovacion/los-jugadores-central-que-tienen-el-tachito-una-posible-venta-n10299725.html",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj7X_xj0eyibHI0A6TkR3zHgIqy-91jOiLNuNkTex11wlsvWx9j_8MR0lL4xE",
-   "credit": "Infobae"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7bB8hCyv_RnHYH9suub0LEn8nqUNmWPGhLtDEszErR8D7hRLIPx4isjXiVk8",
+   "credit": "La Capital"
   },
   "t": {
    "pt": {
-    "name": "guillermo coppola internado",
-    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via Infobae."
+    "name": "jorge almirón",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via La Capital."
    },
    "en": {
-    "name": "guillermo coppola internado",
-    "note": "Trending Google search (Argentina) — 1000+ searches · via Infobae."
+    "name": "jorge almirón",
+    "note": "Trending Google search (Argentina) — 100+ searches · via La Capital."
    },
    "es": {
-    "name": "guillermo coppola internado",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía Infobae."
+    "name": "jorge almirón",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía La Capital."
    }
   },
   "id": "tr19",
   "hue": 246
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 4,
-  "sourceUrl": "https://basketnews.com/news-262051-rudy-gobert-reacts-to-his-viral-long-range-shot-in-win-vs-nuggets.html",
+  "rank": 2,
+  "sourceUrl": "https://www.infobae.com/sociedad/2026/12/29/el-impacto-de-el-nino-ya-hay-mas-de-20000-personas-evacuadas-por-las-inundaciones/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmb79TjdYnVjboI_0NA-zm9rLhWs9HgFvdHMRQUD-eB34CvPMfvxo1_MyUJsg",
-   "credit": "BasketNews.com"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHrLg6-jIDvUupTQXKdDSyiD69SUzm_DksuRSI_CpU3Qt0v-tufHoU7kI0Sds",
+   "credit": "Infobae"
   },
   "t": {
    "pt": {
-    "name": "nuggets - timberwolves",
-    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via BasketNews.com."
+    "name": "clorinda",
+    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via Infobae."
    },
    "en": {
-    "name": "nuggets - timberwolves",
-    "note": "Trending Google search (Argentina) — 1000+ searches · via BasketNews.com."
+    "name": "clorinda",
+    "note": "Trending Google search (Argentina) — 500+ searches · via Infobae."
    },
    "es": {
-    "name": "nuggets - timberwolves",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía BasketNews.com."
+    "name": "clorinda",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía Infobae."
    }
   },
   "id": "tr20",
   "hue": 283
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 5,
-  "sourceUrl": "https://www.mdzol.com/sociedad/2026/12/28/pagaron-sus-terrenos-en-maipu-durante-16-anos-y-siguen-sin-poder-construir-que-dice-la-cooperativa-2005106.html",
+  "rank": 3,
+  "sourceUrl": "https://www.infobae.com/peru/2026/12/24/bono-fen-de-s200-link-ya-se-puede-consultar-con-dni-para-saber-si-cobraras/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy0MR0Sd_XHpO7GnSlAFAsHeFAVybbPEpw7-teye0jU9uHEkz4eW9STSjT5yk",
-   "credit": "MDZ Online"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuYqcXpmNJFxqnbsnStINOBi4k6u1u4VmTs1ji79bmC5PoZyi8188VRwBmpK0",
+   "credit": "Infobae"
   },
   "t": {
    "pt": {
-    "name": "cooperativa",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via MDZ Online."
+    "name": "bono de 200 soles por el fenómeno del niño consultar con dni",
+    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via Infobae."
    },
    "en": {
-    "name": "cooperativa",
-    "note": "Trending Google search (Argentina) — 100+ searches · via MDZ Online."
+    "name": "bono de 200 soles por el fenómeno del niño consultar con dni",
+    "note": "Trending Google search (Argentina) — 2000+ searches · via Infobae."
    },
    "es": {
-    "name": "cooperativa",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía MDZ Online."
+    "name": "bono de 200 soles por el fenómeno del niño consultar con dni",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía Infobae."
    }
   },
   "id": "tr21",
   "hue": 320
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 6,
-  "sourceUrl": "https://www.ciudad.com.ar/videos/espectaculos/2026/12/28/miriam-lanzoni-se-harto-de-sus-vecinos-y-movio-un-contenedor-con-su-camioneta/",
+  "rank": 4,
+  "sourceUrl": "https://www.infobae.com/america/america-latina/2026/12/29/aseguran-que-raul-castro-ordeno-a-su-familia-que-lo-mate-si-estados-unidos-invade-cuba-para-evitar-su-captura/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8cwRwgDj31n-u_yUe3e_BnoplS8Rq0PEZeDrchDtPZScG2Sd6TRo1-5z1EFk",
-   "credit": "Ciudad Magazine"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY754ixTmPQlvSjRB1c7l4GIevLzc8MMZ4fzTRbzrMfplX-jGKRubaE-8TzfI",
+   "credit": "Infobae"
   },
   "t": {
    "pt": {
-    "name": "miriam lanzoni",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Ciudad Magazine."
+    "name": "raul castro",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Infobae."
    },
    "en": {
-    "name": "miriam lanzoni",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Ciudad Magazine."
+    "name": "raul castro",
+    "note": "Trending Google search (Argentina) — 100+ searches · via Infobae."
    },
    "es": {
-    "name": "miriam lanzoni",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Ciudad Magazine."
+    "name": "raul castro",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Infobae."
    }
   },
   "id": "tr22",
   "hue": 357
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 1,
-  "sourceUrl": "https://www.nba.com/game/min-vs-den-0022600461/box-score",
+  "region": "AR",
+  "rank": 5,
+  "sourceUrl": "https://thedefiant.io/news/security/ripio-ceo-says-device-intrusion-prompted-service-halt",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHVhQiG1CS6rEczMuQU1r_NPW79nROtZVAwR_T7R9q9fqzvlHU8hiT0yHEbt8",
-   "credit": "NBA.com"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnrV4aLmKXG-W64Px768jeZXhOoCMSTtJ5GmmmUg7lN57HOITbFdUg_MIA7Bc",
+   "credit": "The Defiant"
   },
   "t": {
    "pt": {
-    "name": "estadísticas de jugadores de partidos de denver nuggets contra timberwolves",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via NBA.com."
+    "name": "ripio",
+    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via The Defiant."
    },
    "en": {
-    "name": "estadísticas de jugadores de partidos de denver nuggets contra timberwolves",
-    "note": "Trending Google search (Mexico) — 100+ searches · via NBA.com."
+    "name": "ripio",
+    "note": "Trending Google search (Argentina) — 500+ searches · via The Defiant."
    },
    "es": {
-    "name": "estadísticas de jugadores de partidos de denver nuggets contra timberwolves",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía NBA.com."
+    "name": "ripio",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía The Defiant."
    }
   },
   "id": "tr23",
   "hue": 34
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 2,
-  "sourceUrl": "https://www.football.london/tottenham-hotspur-fc/news/de-zerbi-mentions-one-tottenham-35111472",
+  "region": "AR",
+  "rank": 6,
+  "sourceUrl": "https://www.pagina12.com.ar/2026/12/29/chau-efectivo-desde-este-viernes-los-peajes-solo-se-podran-pagar-con-en-forma-electronica/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHpC1oauCtkXfPOTVD_7EY_VclpenODdhtBZxEb7Rh6xw5qXoRxscF9bjXAT0",
-   "credit": "Football London"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSX5IOsilrBrbjitm00MPgkCrdfyCIejlb3KO153Q_tzqyrw_wafjnPk70-JP0",
+   "credit": "Página|12"
   },
   "t": {
    "pt": {
-    "name": "tottenham vs brighton",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via Football London."
+    "name": "peaje",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Página|12."
    },
    "en": {
-    "name": "tottenham vs brighton",
-    "note": "Trending Google search (Mexico) — 200+ searches · via Football London."
+    "name": "peaje",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Página|12."
    },
    "es": {
-    "name": "tottenham vs brighton",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Football London."
+    "name": "peaje",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Página|12."
    }
   },
   "id": "tr24",
   "hue": 71
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 3,
-  "sourceUrl": "https://www.evertonfc.com/news/2026/december/28/on-demand--moyes--man-city-pre-match-press-conference/",
+  "region": "AR",
+  "rank": 7,
+  "sourceUrl": "https://www.foxbusiness.com/lifestyle/ford-f-series-marks-50-consecutive-years-as-americas-best-selling-truck",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5mqJX09cEaJ0ywJfuSf99oGs17el_AeXmyoNji1D46SqjDzOV7wRopQXDy-U",
-   "credit": "Everton FC"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYLPFzj7TCxE6JTGQaXZC9r62nSIHxrMcomhp8uOlm3zoMk7vnQMNomS-ImaA",
+   "credit": "Fox Business"
   },
   "t": {
    "pt": {
-    "name": "everton vs manchester city",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via Everton FC."
+    "name": "ford",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Fox Business."
    },
    "en": {
-    "name": "everton vs manchester city",
-    "note": "Trending Google search (Mexico) — 200+ searches · via Everton FC."
+    "name": "ford",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Fox Business."
    },
    "es": {
-    "name": "everton vs manchester city",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Everton FC."
+    "name": "ford",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Fox Business."
    }
   },
   "id": "tr25",
   "hue": 108
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 4,
-  "sourceUrl": "https://zetatijuana.com/2026/12/preven-siete-dias-de-lluvias-en-bc-alertan-por-vientos-y-oleaje-elevado/",
+  "rank": 1,
+  "sourceUrl": "https://www.mediotiempo.com/actualidad/consejos/martes-de-frescura-walmart-hoy-29-diciembre-2026-ofertas-y-promociones",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV1XCQgurkJrPXxgrHMD0y9l4F6-dSU5-P5WlT5xMa1jiKZJNHqiAPVwI-yzs",
-   "credit": "Semanario ZETA"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKzP8iK68nx3dP9p6vs9Uxmc_a6PTrsNRqE8EnDNFJLRvF7ZTl0RHcfRza_34",
+   "credit": "Mediotiempo"
   },
   "t": {
    "pt": {
-    "name": "clima ensenada",
-    "note": "Busca em alta no Google (México) — 1000+ buscas · via Semanario ZETA."
+    "name": "martes de frescura en walmart",
+    "note": "Busca em alta no Google (México) — 1000+ buscas · via Mediotiempo."
    },
    "en": {
-    "name": "clima ensenada",
-    "note": "Trending Google search (Mexico) — 1000+ searches · via Semanario ZETA."
+    "name": "martes de frescura en walmart",
+    "note": "Trending Google search (Mexico) — 1000+ searches · via Mediotiempo."
    },
    "es": {
-    "name": "clima ensenada",
-    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía Semanario ZETA."
+    "name": "martes de frescura en walmart",
+    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía Mediotiempo."
    }
   },
   "id": "tr26",
   "hue": 145
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 5,
-  "sourceUrl": "https://www.jornada.com.mx/noticia/2026/12/28/cultura/silvio-rodriguez-damian-alcazar-y-casa-de-las-americas-repudian-ataque-militar-de-eu-a-cuba",
+  "rank": 2,
+  "sourceUrl": "https://www.cleveland.com/entertainment/2026/12/from-fish-sandwiches-to-bacon-burgers-our-2026-fast-food-taste-tests.html",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLqMLaLA5q264rlcs5q1JnzYVIIClPRN2LpJQQusyPbG64ZVjXoc7NBu4oD3I",
-   "credit": "La Jornada"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY2wNQ7TIBCX5WE3UmjuDd39XeaZeQRgArG30Y0u-pBW_q2LD0wcjALfMEoZ4",
+   "credit": "Cleveland.com"
   },
   "t": {
    "pt": {
-    "name": "casa de las américas",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via La Jornada."
+    "name": "fast test",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Cleveland.com."
    },
    "en": {
-    "name": "casa de las américas",
-    "note": "Trending Google search (Mexico) — 200+ searches · via La Jornada."
+    "name": "fast test",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Cleveland.com."
    },
    "es": {
-    "name": "casa de las américas",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía La Jornada."
+    "name": "fast test",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Cleveland.com."
    }
   },
   "id": "tr27",
   "hue": 182
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 6,
-  "sourceUrl": "https://valleyofthesuns.com/dejounte-murray-early-struggles-suns-have-silver-lining",
+  "rank": 3,
+  "sourceUrl": "https://www.tvazteca.com/aztecadeportes/fut-azteca/liga-mx-femenil/oficial-toluca-ficha-a-ex-del-club-america-para-el-clausura-2027/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqEtKlGokG4VajFMSJWO_7d4H8Ca3rbKT372eSO7eQ124Xy61hAe-3L6YfTFY",
-   "credit": "Valley of the Suns"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk-wgJ1XHf8zM9pJSlbgkuiATCXHZlE5QloheTwDFLP-yoB8iPdqfrt4C9fyQ",
+   "credit": "TV Azteca"
   },
   "t": {
    "pt": {
-    "name": "dejounte murray",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Valley of the Suns."
+    "name": "deportivo toluca fútbol club",
+    "note": "Busca em alta no Google (México) — 1000+ buscas · via TV Azteca."
    },
    "en": {
-    "name": "dejounte murray",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Valley of the Suns."
+    "name": "deportivo toluca fútbol club",
+    "note": "Trending Google search (Mexico) — 1000+ searches · via TV Azteca."
    },
    "es": {
-    "name": "dejounte murray",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Valley of the Suns."
+    "name": "deportivo toluca fútbol club",
+    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía TV Azteca."
    }
   },
   "id": "tr28",
   "hue": 219
  },
  {
-  "collectedAt": "2026-12-29T07:27:49.436Z",
+  "collectedAt": "2026-12-29T17:26:00.557Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 7,
-  "sourceUrl": "https://ktla.com/news/local-news/l-a-s-new-years-eve-celebration-is-a-go-rain-or-shine-metro-offering-free-rides/",
+  "rank": 4,
+  "sourceUrl": "https://en.antaranews.com/news/451568/indonesia-secures-70-radio-frequencies-for-bts-jakarta-concert",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU7aXu6urznQFS8ssjq1qJPf5EowdIK3e9cnqW-LNvZ-wvk9fj4tjQqZ8Sv8M",
-   "credit": "KTLA"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8jZScicsCXl9-YiIIQONlF8zyEyXYQ3hgq6S9a8-PP9np5fwZkDdr-8qR9DU",
+   "credit": "ANTARA News"
   },
   "t": {
    "pt": {
-    "name": "metro",
-    "note": "Busca em alta no Google (México) — 1000+ buscas · via KTLA."
+    "name": "jakarta",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via ANTARA News."
    },
    "en": {
-    "name": "metro",
-    "note": "Trending Google search (Mexico) — 1000+ searches · via KTLA."
+    "name": "jakarta",
+    "note": "Trending Google search (Mexico) — 200+ searches · via ANTARA News."
    },
    "es": {
-    "name": "metro",
-    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía KTLA."
+    "name": "jakarta",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía ANTARA News."
    }
   },
   "id": "tr29",
   "hue": 256
+ },
+ {
+  "collectedAt": "2026-12-29T17:26:00.557Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 5,
+  "sourceUrl": "https://www.univision.com/famosos/pablo-lyle-sale-carcel",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiqzR_3DuJ8kni1JTRTQM9GmIyGeczdatXImWMN0q38-i3o4CBdRovFP6ls9A",
+   "credit": "Univision"
+  },
+  "t": {
+   "pt": {
+    "name": "pablo lyle",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via Univision."
+   },
+   "en": {
+    "name": "pablo lyle",
+    "note": "Trending Google search (Mexico) — 200+ searches · via Univision."
+   },
+   "es": {
+    "name": "pablo lyle",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Univision."
+   }
+  },
+  "id": "tr30",
+  "hue": 293
+ },
+ {
+  "collectedAt": "2026-12-29T17:26:00.557Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 6,
+  "sourceUrl": "https://www.squawka.com/en/betting-offers/everton-vs-manchester-city-betting-offers-free-bets-tonight-29-12-2026/",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyyuApgNlraM_Rae7dyy7DEiMz61pdJOzWstNI2c8m-xaTvJfGwZiUew8_P2c",
+   "credit": "Squawka"
+  },
+  "t": {
+   "pt": {
+    "name": "hull vs leeds",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Squawka."
+   },
+   "en": {
+    "name": "hull vs leeds",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Squawka."
+   },
+   "es": {
+    "name": "hull vs leeds",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Squawka."
+   }
+  },
+  "id": "tr31",
+  "hue": 330
+ },
+ {
+  "collectedAt": "2026-12-29T17:26:00.557Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 7,
+  "sourceUrl": "https://www.eluniversal.com.mx/espectaculos/bad-bunny-bts-y-chayanne-impulsan-a-mexico-como-potencia-en-la-musica-en-vivo/",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzALbIxcoKt4u8zVSfXiY-k0x-RSLpXbcBM7ULv_qrdTuhCfluuetlbhz0qhY",
+   "credit": "El Universal"
+  },
+  "t": {
+   "pt": {
+    "name": "gnp",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via El Universal."
+   },
+   "en": {
+    "name": "gnp",
+    "note": "Trending Google search (Mexico) — 200+ searches · via El Universal."
+   },
+   "es": {
+    "name": "gnp",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía El Universal."
+   }
+  },
+  "id": "tr32",
+  "hue": 7
+ },
+ {
+  "collectedAt": "2026-12-29T17:26:00.557Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 8,
+  "sourceUrl": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/29/servicio-universal-de-salud-el-imss-atiende-hoy-quien-le-paga-manana/",
+  "image": {
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZp32LvrOaSVMZmYvXeaem4tBhLgY57SRADSFRjekqB1GoRt4d771qUmqoJE0",
+   "credit": "El Financiero"
+  },
+  "t": {
+   "pt": {
+    "name": "salud",
+    "note": "Busca em alta no Google (México) — 500+ buscas · via El Financiero."
+   },
+   "en": {
+    "name": "salud",
+    "note": "Trending Google search (Mexico) — 500+ searches · via El Financiero."
+   },
+   "es": {
+    "name": "salud",
+    "note": "Búsqueda en tendencia en Google (México) — 500+ búsquedas · vía El Financiero."
+   }
+  },
+  "id": "tr33",
+  "hue": 44
  }
 ]
