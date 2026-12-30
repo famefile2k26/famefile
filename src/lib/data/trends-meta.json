@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-29T17:26:00.557Z",
+ "collectedAt": "2026-12-29T23:48:05.457Z",
  "sources": {
   "tiktok-hashtag-BR": 3,
   "tiktok-music-BR": {
@@ -53,9 +53,9 @@
     "200 https://ads.tiktok.com/creative_radar_api/v1/user/info"
    ],
    "codes": [
-    40100,
-    40100,
-    40100
+    40000,
+    40000,
+    40000
    ],
    "title": "TikTok One Creative Suite"
   },
@@ -68,8 +68,8 @@
     "200 https://ads.tiktok.com/creative_radar_api/v1/user/info"
    ],
    "codes": [
-    40000,
-    40000,
+    40100,
+    40100,
     40000
    ],
    "title": "TikTok One Creative Suite"
@@ -84,7 +84,7 @@
    "codes": [
     40000,
     40000,
-    40100
+    40000
    ],
    "title": "TikTok One Creative Suite"
   },
