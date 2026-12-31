@@ -1,6 +1,6 @@
 [
  {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
+  "collectedAt": "2026-12-31T17:23:53.096Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -24,7 +24,7 @@
   "hue": 300
  },
  {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
+  "collectedAt": "2026-12-31T17:23:53.096Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -48,7 +48,7 @@
   "hue": 337
  },
  {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
+  "collectedAt": "2026-12-31T17:23:53.096Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -72,711 +72,67 @@
   "hue": 14
  },
  {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
+  "collectedAt": "2026-12-31T17:23:53.096Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 1,
-  "sourceUrl": "https://karlobag.eu/en/sports/bogdan-bogdanovic-scores-11-as-houston-loses-to-golden-state-after-a-dramatic-nb-8lru6/",
+  "sourceUrl": "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-deputado-paulo-pimenta-como-futuro-ministro-da-previdencia-social.ghtml",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT902p3MKB16KrFqfLtz_dxYdFEIAQQSntJi5GLW6DKuXTTG3Q3i1uWEpNcDfc",
-   "credit": "KarloBag.eu"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-GTB-QeDL6hvG86CdyUoH8u2zltEUVFQfs0n0_a04nLM31Vf1YTByM0IS6D4",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "brandin podziemski",
-    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via KarloBag.eu."
+    "name": "ministério da previdência social",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via G1."
    },
    "en": {
-    "name": "brandin podziemski",
-    "note": "Trending Google search (Brazil) — 1000+ searches · via KarloBag.eu."
+    "name": "ministério da previdência social",
+    "note": "Trending Google search (Brazil) — 200+ searches · via G1."
    },
    "es": {
-    "name": "brandin podziemski",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía KarloBag.eu."
+    "name": "ministério da previdência social",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía G1."
    }
   },
   "id": "tr4",
   "hue": 51
  },
  {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
+  "collectedAt": "2026-12-31T17:23:53.096Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 2,
-  "sourceUrl": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
+  "sourceUrl": "https://revistamarieclaire.globo.com/celebridades/noticia/2026/12/grazi-massafera-ostenta-visual-bronzeado-e-relaxa-em-piscina.ghtml",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU",
-   "credit": "ESPN"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEgMEvInmG5ycEDNwkkDTQr6FI0HKrPKIu4tG8r8ALvnL1nz6s7QUvvK68NGQ",
+   "credit": "Globo"
   },
   "t": {
    "pt": {
-    "name": "yaxel lendeborg",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via ESPN."
+    "name": "grazi massafera",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Globo."
    },
    "en": {
-    "name": "yaxel lendeborg",
-    "note": "Trending Google search (Brazil) — 200+ searches · via ESPN."
+    "name": "grazi massafera",
+    "note": "Trending Google search (Brazil) — 200+ searches · via Globo."
    },
    "es": {
-    "name": "yaxel lendeborg",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía ESPN."
+    "name": "grazi massafera",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Globo."
    }
   },
   "id": "tr5",
   "hue": 88
  },
  {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
+  "collectedAt": "2026-12-31T17:23:53.096Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 3,
-  "sourceUrl": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-pelotas-rs-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
-  "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO5sSt0zP4grUu3RuQFKqoeXKU_7_ADOe1ylFTRo_7ZNlS_XHtPhMRz_QNjCQ",
-   "credit": "G1"
-  },
-  "t": {
-   "pt": {
-    "name": "previsão do tempo pelotas",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via G1."
-   },
-   "en": {
-    "name": "previsão do tempo pelotas",
-    "note": "Trending Google search (Brazil) — 100+ searches · via G1."
-   },
-   "es": {
-    "name": "previsão do tempo pelotas",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía G1."
-   }
-  },
-  "id": "tr6",
-  "hue": 125
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "BR",
-  "rank": 4,
-  "sourceUrl": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/gsw-starts-podz-leons-lendeborg-santos-bassey",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc4nN4xg5xUOoZWVAZG71YQmT7UBIKHwBdNjGswK7bjSShwwnacaAowX8_bJA",
-   "credit": "NBC Sports"
-  },
-  "t": {
-   "pt": {
-    "name": "malevy leons",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via NBC Sports."
-   },
-   "en": {
-    "name": "malevy leons",
-    "note": "Trending Google search (Brazil) — 500+ searches · via NBC Sports."
-   },
-   "es": {
-    "name": "malevy leons",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía NBC Sports."
-   }
-  },
-  "id": "tr7",
-  "hue": 162
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "BR",
-  "rank": 5,
-  "sourceUrl": "https://www.nba.com/game/hou-vs-gsw-0022600476/box-score",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYHt43_4Yf4iNGOyCgksi6GSKVbOfJCaYMDK_0bmVQdK_twPLO1UO1Aj-60Ig",
-   "credit": "NBA.com"
-  },
-  "t": {
-   "pt": {
-    "name": "golden state warriors",
-    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via NBA.com."
-   },
-   "en": {
-    "name": "golden state warriors",
-    "note": "Trending Google search (Brazil) — 2000+ searches · via NBA.com."
-   },
-   "es": {
-    "name": "golden state warriors",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía NBA.com."
-   }
-  },
-  "id": "tr8",
-  "hue": 199
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "US",
-  "rank": 1,
-  "sourceUrl": "https://www.countynewscenter.com/el-nino-fueled-storm-brings-heavy-rain-to-county/",
-  "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQa7O20VveYjGeFs9EjGKcDFsbif_e31PWm6aXHJO7RV9_iDTxN8QEX8oo-7B4",
-   "credit": "San Diego County News Center"
-  },
-  "t": {
-   "pt": {
-    "name": "san diego",
-    "note": "Busca em alta no Google (EUA) — 100+ buscas · via San Diego County News Center."
-   },
-   "en": {
-    "name": "san diego",
-    "note": "Trending Google search (US) — 100+ searches · via San Diego County News Center."
-   },
-   "es": {
-    "name": "san diego",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía San Diego County News Center."
-   }
-  },
-  "id": "tr9",
-  "hue": 236
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "US",
-  "rank": 2,
-  "sourceUrl": "https://sports.yahoo.com/tennis/articles/alexander-zverev-earning-1-5-230000736.html",
-  "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzr3bnSCnRztBr28KyNqBN_hxQwKWG-c0WcAaGY1KhRYZwWoFpnhL461hWZj0",
-   "credit": "Yahoo Sports"
-  },
-  "t": {
-   "pt": {
-    "name": "australian open",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Yahoo Sports."
-   },
-   "en": {
-    "name": "australian open",
-    "note": "Trending Google search (US) — 200+ searches · via Yahoo Sports."
-   },
-   "es": {
-    "name": "australian open",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Yahoo Sports."
-   }
-  },
-  "id": "tr10",
-  "hue": 273
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "US",
-  "rank": 3,
-  "sourceUrl": "https://www.imdb.com/news/ni66171285/",
-  "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUi3_A0eS7CxzG9HknsMA_922ylm6HtBxQSieVc-NdhpMrgVuIDytHqC_iZiQ",
-   "credit": "IMDb"
-  },
-  "t": {
-   "pt": {
-    "name": "the office",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via IMDb."
-   },
-   "en": {
-    "name": "the office",
-    "note": "Trending Google search (US) — 200+ searches · via IMDb."
-   },
-   "es": {
-    "name": "the office",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía IMDb."
-   }
-  },
-  "id": "tr11",
-  "hue": 310
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "US",
-  "rank": 4,
-  "sourceUrl": "https://www.superherohype.com/movies/721309-adam-driver-kylo-ren-star-wars-costume-problem",
-  "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfR9YtaHSqTEsftptow6e5uEAca28sYtciWYOr-UjTzhpBfVI4-BKYJr51xWo",
-   "credit": "SuperHeroHype"
-  },
-  "t": {
-   "pt": {
-    "name": "adam driver",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via SuperHeroHype."
-   },
-   "en": {
-    "name": "adam driver",
-    "note": "Trending Google search (US) — 500+ searches · via SuperHeroHype."
-   },
-   "es": {
-    "name": "adam driver",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía SuperHeroHype."
-   }
-  },
-  "id": "tr12",
-  "hue": 347
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "US",
-  "rank": 5,
-  "sourceUrl": "https://www.kansascity.com/sports/spt-columns-blogs/for-petes-sake/article318768995.html",
-  "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoyahxXby84jxtJEeKiRw08u0_xAN8UfQ0fvFK4u6UtRUh09ELpMuooYU2roo",
-   "credit": "Kansas City Star"
-  },
-  "t": {
-   "pt": {
-    "name": "paul rudd",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Kansas City Star."
-   },
-   "en": {
-    "name": "paul rudd",
-    "note": "Trending Google search (US) — 500+ searches · via Kansas City Star."
-   },
-   "es": {
-    "name": "paul rudd",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Kansas City Star."
-   }
-  },
-  "id": "tr13",
-  "hue": 24
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "US",
-  "rank": 6,
-  "sourceUrl": "https://www.staradvertiser.com/2026/12/30/sports/sports-breaking/nevada-ekes-past-wahine-in-mwc-opener/",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlk6QlASkmzIAgZxn2_0rx5awHPixAbJrCurBFjhmaOB6JMpK4dcBj-F3bRB4",
-   "credit": "Honolulu Star-Advertiser"
-  },
-  "t": {
-   "pt": {
-    "name": "hawaii women&apos;s basketball",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Honolulu Star-Advertiser."
-   },
-   "en": {
-    "name": "hawaii women&apos;s basketball",
-    "note": "Trending Google search (US) — 200+ searches · via Honolulu Star-Advertiser."
-   },
-   "es": {
-    "name": "hawaii women&apos;s basketball",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Honolulu Star-Advertiser."
-   }
-  },
-  "id": "tr14",
-  "hue": 61
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "US",
-  "rank": 7,
-  "sourceUrl": "https://wsvn.com/entertainment/deco-drive/soflo-native-country-singer-ry-rivers-to-headline-fort-lauderdale-downtown-countdown-on-new-years-eve/",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDfLUy0DZ1wVjgpxjYwgAew5NeH5WUqc_I00JWqsOqW49Oq2VX07gBI820a3E",
-   "credit": "WSVN"
-  },
-  "t": {
-   "pt": {
-    "name": "countdown nye",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via WSVN."
-   },
-   "en": {
-    "name": "countdown nye",
-    "note": "Trending Google search (US) — 200+ searches · via WSVN."
-   },
-   "es": {
-    "name": "countdown nye",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía WSVN."
-   }
-  },
-  "id": "tr15",
-  "hue": 98
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "AR",
-  "rank": 1,
-  "sourceUrl": "https://www.infocielo.com/judiciales-y-policiales/ruleta-rusa-amenazas-y-abuso-sexual-el-calvario-de-un-hombre-secuestrado-durante-32-dias-en-mar-del-plata",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRO_hoBiUv86UeScGvw0uclQhkjlh3034qR59TzgM6ab3C4Ekni5uZe1tRdHsE",
-   "credit": "Infocielo"
-  },
-  "t": {
-   "pt": {
-    "name": "ruleta",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Infocielo."
-   },
-   "en": {
-    "name": "ruleta",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Infocielo."
-   },
-   "es": {
-    "name": "ruleta",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Infocielo."
-   }
-  },
-  "id": "tr16",
-  "hue": 135
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "AR",
-  "rank": 2,
-  "sourceUrl": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
-  "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr3QixPOu-VrcmM4rRZeKK7dtAKGGKBlRol9YePXw7IrJeI2kUTPU6IvXBkdk",
-   "credit": "ABC News &amp; Headlines – Australian Broadcasting Corporation"
-  },
-  "t": {
-   "pt": {
-    "name": "new year&apos;s eve",
-    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via ABC News &amp; Headlines – Australian Broadcasting Corporation."
-   },
-   "en": {
-    "name": "new year&apos;s eve",
-    "note": "Trending Google search (Argentina) — 1000+ searches · via ABC News &amp; Headlines – Australian Broadcasting Corporation."
-   },
-   "es": {
-    "name": "new year&apos;s eve",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía ABC News &amp; Headlines – Australian Broadcasting Corporation."
-   }
-  },
-  "id": "tr17",
-  "hue": 172
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "AR",
-  "rank": 3,
-  "sourceUrl": "https://www.lavoz.com.ar/servicios/quini-6-apostador-villa-nueva-gano-3000-millones-buscan-marcos-juarez-reclamo-premio_0_voUEUKb879.html",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0q0poydKvodfDY94N-lNV-Bu5m6Gu0fuBAMs0AhycVFhZZSf4UmS0ulwE9IY",
-   "credit": "La Voz del Interior"
-  },
-  "t": {
-   "pt": {
-    "name": "quini 6 sorteo 3439",
-    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via La Voz del Interior."
-   },
-   "en": {
-    "name": "quini 6 sorteo 3439",
-    "note": "Trending Google search (Argentina) — 2000+ searches · via La Voz del Interior."
-   },
-   "es": {
-    "name": "quini 6 sorteo 3439",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía La Voz del Interior."
-   }
-  },
-  "id": "tr18",
-  "hue": 209
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "AR",
-  "rank": 4,
-  "sourceUrl": "https://www.polygon.com/marvel-cinematic-universe-complicated-canon-map-database-lore-bible/",
-  "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_nHbqx7E54dJDpQ7Fn74yVLXeijo2jqqwhEyKy_fuLKeK3P9O8D-uL1G1x5E",
-   "credit": "Polygon.com"
-  },
-  "t": {
-   "pt": {
-    "name": "kevin feige",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Polygon.com."
-   },
-   "en": {
-    "name": "kevin feige",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Polygon.com."
-   },
-   "es": {
-    "name": "kevin feige",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Polygon.com."
-   }
-  },
-  "id": "tr19",
-  "hue": 246
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "AR",
-  "rank": 5,
-  "sourceUrl": "https://caras.perfil.com/noticias/moda/rossella-della-giovampaola-hermanos-franco-valentin-yankelevich-tres-estilos-noche-verano-punta-este.phtml",
-  "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtH9asi9j3eUc2GyfPEjOHD413n6oI3SqFxTvTPi201mbt2IP9XIWweGe6-t8",
-   "credit": "Caras"
-  },
-  "t": {
-   "pt": {
-    "name": "valentín yankelevich",
-    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Caras."
-   },
-   "en": {
-    "name": "valentín yankelevich",
-    "note": "Trending Google search (Argentina) — 100+ searches · via Caras."
-   },
-   "es": {
-    "name": "valentín yankelevich",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Caras."
-   }
-  },
-  "id": "tr20",
-  "hue": 283
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "AR",
-  "rank": 6,
-  "sourceUrl": "https://karlobag.eu/en/sports/bogdan-bogdanovic-scores-11-as-houston-loses-to-golden-state-after-a-dramatic-nb-8lru6/",
-  "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT902p3MKB16KrFqfLtz_dxYdFEIAQQSntJi5GLW6DKuXTTG3Q3i1uWEpNcDfc",
-   "credit": "KarloBag.eu"
-  },
-  "t": {
-   "pt": {
-    "name": "warriors - rockets",
-    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via KarloBag.eu."
-   },
-   "en": {
-    "name": "warriors - rockets",
-    "note": "Trending Google search (Argentina) — 2000+ searches · via KarloBag.eu."
-   },
-   "es": {
-    "name": "warriors - rockets",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía KarloBag.eu."
-   }
-  },
-  "id": "tr21",
-  "hue": 320
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "AR",
-  "rank": 7,
-  "sourceUrl": "https://www.ciudad.com.ar/look/2026/12/29/maru-botana-josefina-lynch-y-facundo-pieres-los-looks-en-la-primera-fiesta-de-la-temporada-en-jose-ignacio/",
-  "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0P4faK93f6S1HfrDmEz1YVzlH-YyF5melPvPBICHGq00Wfjtc8W4YVD6nPXs",
-   "credit": "Ciudad Magazine"
-  },
-  "t": {
-   "pt": {
-    "name": "maru botana",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Ciudad Magazine."
-   },
-   "en": {
-    "name": "maru botana",
-    "note": "Trending Google search (Argentina) — 200+ searches · via Ciudad Magazine."
-   },
-   "es": {
-    "name": "maru botana",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Ciudad Magazine."
-   }
-  },
-  "id": "tr22",
-  "hue": 357
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 1,
-  "sourceUrl": "https://oem.com.mx/elsoldemexico/tendencias/el-traje-metalico-de-spider-man-en-avengers-doomsday-divide-a-los-fans-de-tobey-maguire-33696378",
-  "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbOUA8Z0_ct2LTxXt6X9Qb0xmyGYVvC98UFw-oGycyUZTC7qZW7VbkrvNwa0I",
-   "credit": "El Sol de México"
-  },
-  "t": {
-   "pt": {
-    "name": "vengadores doomsday",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via El Sol de México."
-   },
-   "en": {
-    "name": "vengadores doomsday",
-    "note": "Trending Google search (Mexico) — 200+ searches · via El Sol de México."
-   },
-   "es": {
-    "name": "vengadores doomsday",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía El Sol de México."
-   }
-  },
-  "id": "tr23",
-  "hue": 34
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 2,
-  "sourceUrl": "https://www.sportsmole.co.uk/football/central-coast-mariners/preview/central-coast-vs-melbourne-city-prediction-team-news-lineups_612047.html",
-  "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlJEppZVwge3ll-6Ri4CWARJJSRZya48yzPEF9LVp-wonbdIgg_EtGC3RIIsE",
-   "credit": "Sports Mole"
-  },
-  "t": {
-   "pt": {
-    "name": "melbourne city",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Sports Mole."
-   },
-   "en": {
-    "name": "melbourne city",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Sports Mole."
-   },
-   "es": {
-    "name": "melbourne city",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Sports Mole."
-   }
-  },
-  "id": "tr24",
-  "hue": 71
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 3,
-  "sourceUrl": "https://sports.yahoo.com/tennis/articles/alexander-zverev-earning-1-5-230000736.html",
-  "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzr3bnSCnRztBr28KyNqBN_hxQwKWG-c0WcAaGY1KhRYZwWoFpnhL461hWZj0",
-   "credit": "Yahoo Sports"
-  },
-  "t": {
-   "pt": {
-    "name": "australian open",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via Yahoo Sports."
-   },
-   "en": {
-    "name": "australian open",
-    "note": "Trending Google search (Mexico) — 100+ searches · via Yahoo Sports."
-   },
-   "es": {
-    "name": "australian open",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Yahoo Sports."
-   }
-  },
-  "id": "tr25",
-  "hue": 108
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 4,
-  "sourceUrl": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
-  "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr3QixPOu-VrcmM4rRZeKK7dtAKGGKBlRol9YePXw7IrJeI2kUTPU6IvXBkdk",
-   "credit": "ABC News &amp; Headlines – Australian Broadcasting Corporation"
-  },
-  "t": {
-   "pt": {
-    "name": "new year&apos;s eve",
-    "note": "Busca em alta no Google (México) — 2000+ buscas · via ABC News &amp; Headlines – Australian Broadcasting Corporation."
-   },
-   "en": {
-    "name": "new year&apos;s eve",
-    "note": "Trending Google search (Mexico) — 2000+ searches · via ABC News &amp; Headlines – Australian Broadcasting Corporation."
-   },
-   "es": {
-    "name": "new year&apos;s eve",
-    "note": "Búsqueda en tendencia en Google (México) — 2000+ búsquedas · vía ABC News &amp; Headlines – Australian Broadcasting Corporation."
-   }
-  },
-  "id": "tr26",
-  "hue": 145
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 5,
-  "sourceUrl": "https://www.debate.com.mx/deportes/liga-mx-ali-avila-el-delantero-sinaloense-que-marco-siete-goles-y-apunta-a-fichar-con-chivas-20261229-0197.html",
-  "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVC_Ia0tHGsC_BrHmpE3E4SFSDR8aS4RrDEXYyzUFwoMkPUeFiCb2XisaEBkk",
-   "credit": "Debate"
-  },
-  "t": {
-   "pt": {
-    "name": "ali avila",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via Debate."
-   },
-   "en": {
-    "name": "ali avila",
-    "note": "Trending Google search (Mexico) — 200+ searches · via Debate."
-   },
-   "es": {
-    "name": "ali avila",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Debate."
-   }
-  },
-  "id": "tr27",
-  "hue": 182
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 6,
-  "sourceUrl": "https://lineadirectaportal.com/deportes/destapan-la-novena-ideal-de-la-semana-en-la-lmp-2026-12-29__1756470",
-  "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoNCFIfIPzld7y1xxBSEOHEZ7wk-Ii3nKH2F1NSMgM3a3A5LVwhEWxttrDhrc",
-   "credit": "Línea Directa Portal"
-  },
-  "t": {
-   "pt": {
-    "name": "liga mexicana del pacífico",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via Línea Directa Portal."
-   },
-   "en": {
-    "name": "liga mexicana del pacífico",
-    "note": "Trending Google search (Mexico) — 200+ searches · via Línea Directa Portal."
-   },
-   "es": {
-    "name": "liga mexicana del pacífico",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Línea Directa Portal."
-   }
-  },
-  "id": "tr28",
-  "hue": 219
- },
- {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
-  "kind": "topic",
-  "platform": "youtube",
-  "region": "MX",
-  "rank": 7,
   "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665/",
   "image": {
    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9NZEDPsqpVHTQ8cymFKdvlyp22bC3GNhfI5QpCXzN5HFWTU89SjZ8aysjztw",
@@ -785,43 +141,687 @@
   "t": {
    "pt": {
     "name": "peter walker",
-    "note": "Busca em alta no Google (México) — 2000+ buscas · via The Hollywood Reporter."
+    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via The Hollywood Reporter."
    },
    "en": {
     "name": "peter walker",
-    "note": "Trending Google search (Mexico) — 2000+ searches · via The Hollywood Reporter."
+    "note": "Trending Google search (Brazil) — 100+ searches · via The Hollywood Reporter."
    },
    "es": {
     "name": "peter walker",
-    "note": "Búsqueda en tendencia en Google (México) — 2000+ búsquedas · vía The Hollywood Reporter."
+    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía The Hollywood Reporter."
+   }
+  },
+  "id": "tr6",
+  "hue": 125
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "BR",
+  "rank": 4,
+  "sourceUrl": "https://revistaquem.globo.com/noticias/noticia/2026/12/peter-walker-ator-que-estampou-propagandade-marca-famosa-de-cigarro-morre-aos-99-anos.ghtml",
+  "image": {
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2UcJcQqRExFouHnF_UNJAIkg-ggPNWtPII-m5AoJJ7mDjA0MelLWn5IOI7XM",
+   "credit": "Globo"
+  },
+  "t": {
+   "pt": {
+    "name": "ator",
+    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via Globo."
+   },
+   "en": {
+    "name": "ator",
+    "note": "Trending Google search (Brazil) — 1000+ searches · via Globo."
+   },
+   "es": {
+    "name": "ator",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía Globo."
+   }
+  },
+  "id": "tr7",
+  "hue": 162
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "BR",
+  "rank": 5,
+  "sourceUrl": "https://www.metropoles.com/esportes/nba-encerra-2026-com-nove-jogos-e-candidatos-ao-mvp-em-quadra",
+  "image": {
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfWjVVCkaGLiksmOJ1oxa2N6mis0TD8zSof9t4UAZYAvvfRaCMMvzfKF7yFSM",
+   "credit": "Metrópoles"
+  },
+  "t": {
+   "pt": {
+    "name": "hornets x spurs",
+    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via Metrópoles."
+   },
+   "en": {
+    "name": "hornets x spurs",
+    "note": "Trending Google search (Brazil) — 500+ searches · via Metrópoles."
+   },
+   "es": {
+    "name": "hornets x spurs",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía Metrópoles."
+   }
+  },
+  "id": "tr8",
+  "hue": 199
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "BR",
+  "rank": 6,
+  "sourceUrl": "https://ktla.com/weather/southern-california-storm-updates/",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZPkku9hKcgK4RKWnXG6CeO8639ZG84TEruJrIuLxITtFow5JvnAN3mFcL_sM",
+   "credit": "KTLA"
+  },
+  "t": {
+   "pt": {
+    "name": "califórnia",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via KTLA."
+   },
+   "en": {
+    "name": "califórnia",
+    "note": "Trending Google search (Brazil) — 200+ searches · via KTLA."
+   },
+   "es": {
+    "name": "califórnia",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía KTLA."
+   }
+  },
+  "id": "tr9",
+  "hue": 236
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "BR",
+  "rank": 7,
+  "sourceUrl": "https://sports.yahoo.com/general/articles/steiner-says-hamilton-got-leclerc-121000190.html",
+  "image": {
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ6DWJ-1ADZmcpDjHZLrNJ764bp1twjV-pI7aZVgaq52aI50B-4X2Cd2o52L4",
+   "credit": "Yahoo Sports"
+  },
+  "t": {
+   "pt": {
+    "name": "charles leclerc",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Yahoo Sports."
+   },
+   "en": {
+    "name": "charles leclerc",
+    "note": "Trending Google search (Brazil) — 200+ searches · via Yahoo Sports."
+   },
+   "es": {
+    "name": "charles leclerc",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Yahoo Sports."
+   }
+  },
+  "id": "tr10",
+  "hue": 273
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "BR",
+  "rank": 8,
+  "sourceUrl": "https://www1.folha.uol.com.br/mundo/2026/12/trump-avalia-retomar-ataques-de-grande-escala-contra-ira.shtml",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjBiRSr4Cw_98qp8vXAfU-qHMDXrvYxWPbRKgwx31UrDOKw9IMrAjlJdKRt_I",
+   "credit": "Folha de S.Paulo"
+  },
+  "t": {
+   "pt": {
+    "name": "irã",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Folha de S.Paulo."
+   },
+   "en": {
+    "name": "irã",
+    "note": "Trending Google search (Brazil) — 200+ searches · via Folha de S.Paulo."
+   },
+   "es": {
+    "name": "irã",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Folha de S.Paulo."
+   }
+  },
+  "id": "tr11",
+  "hue": 310
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "US",
+  "rank": 1,
+  "sourceUrl": "https://www.espn.com/nfl/story/_/id/50929617/source-discipline-falcons-pearce-unrelated-pending-case",
+  "image": {
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVDsi56lhNJuGFMz06Pts16Ud1FGV3bPxH6VkxKYowDlMLn5tqlOZqDRu8g40",
+   "credit": "ESPN"
+  },
+  "t": {
+   "pt": {
+    "name": "james pearce jr",
+    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via ESPN."
+   },
+   "en": {
+    "name": "james pearce jr",
+    "note": "Trending Google search (US) — 2000+ searches · via ESPN."
+   },
+   "es": {
+    "name": "james pearce jr",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía ESPN."
+   }
+  },
+  "id": "tr12",
+  "hue": 347
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "US",
+  "rank": 2,
+  "sourceUrl": "https://www.usatoday.com/story/sports/ncaaf/sec/2026/12/30/auburn-football-score-louisville-cfp-bracket-gator-bowl/93429714007/",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlMS_Y58Bfpd4FUtriRkJgxSNUq8C2kDCCYtuS2KwZgrfspfkNjQ7ygKuJ6d0",
+   "credit": "USA Today"
+  },
+  "t": {
+   "pt": {
+    "name": "gator game",
+    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via USA Today."
+   },
+   "en": {
+    "name": "gator game",
+    "note": "Trending Google search (US) — 1000+ searches · via USA Today."
+   },
+   "es": {
+    "name": "gator game",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía USA Today."
+   }
+  },
+  "id": "tr13",
+  "hue": 24
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "US",
+  "rank": 3,
+  "sourceUrl": "https://www.usatoday.com/story/sports/ncaaf/2026/12/31/what-college-football-bowl-games-are-today-dec-31/93430977007/",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ1nMR6GbpohhVZszZpIKarnwg95lGm_q0IsF2nfgTBqgHXOziQ0F1rfbo49w",
+   "credit": "USA Today"
+  },
+  "t": {
+   "pt": {
+    "name": "duke clark",
+    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via USA Today."
+   },
+   "en": {
+    "name": "duke clark",
+    "note": "Trending Google search (US) — 2000+ searches · via USA Today."
+   },
+   "es": {
+    "name": "duke clark",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía USA Today."
+   }
+  },
+  "id": "tr14",
+  "hue": 61
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "US",
+  "rank": 4,
+  "sourceUrl": "https://www.poundingtherock.com/spurs-game-previews/113013/game-preview-san-antonio-spurs-vs-charlotte-hornets",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjwcs1bzF--sMIbgAZ5hLVfFhYlfiPdPy7H7TZj7yvdQw-toWlhFyqyJFgX48",
+   "credit": "Pounding The Rock"
+  },
+  "t": {
+   "pt": {
+    "name": "spurs vs hornets",
+    "note": "Busca em alta no Google (EUA) — 20000+ buscas · via Pounding The Rock."
+   },
+   "en": {
+    "name": "spurs vs hornets",
+    "note": "Trending Google search (US) — 20000+ searches · via Pounding The Rock."
+   },
+   "es": {
+    "name": "spurs vs hornets",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 20000+ búsquedas · vía Pounding The Rock."
+   }
+  },
+  "id": "tr15",
+  "hue": 98
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "US",
+  "rank": 5,
+  "sourceUrl": "https://www.maizenbrew.com/michigan-football-recruiting/132480/michigan-football-recruiting-levi-kerr-frederrick-ford-recarder-kitchen-jayden-bell-jake-dickert",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSebHSTSjkAQS7JPZFA3uvEoLTOdHTqDeKL20loh1W_QHl-FkUlkKeX0kbnceU",
+   "credit": "Maize n Brew"
+  },
+  "t": {
+   "pt": {
+    "name": "4-star quarterback michigan recruiting",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Maize n Brew."
+   },
+   "en": {
+    "name": "4-star quarterback michigan recruiting",
+    "note": "Trending Google search (US) — 500+ searches · via Maize n Brew."
+   },
+   "es": {
+    "name": "4-star quarterback michigan recruiting",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Maize n Brew."
+   }
+  },
+  "id": "tr16",
+  "hue": 135
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "US",
+  "rank": 6,
+  "sourceUrl": "https://people.com/kaia-gerber-dating-quinn-hughes-wives-of-nhl-stars-teammates-seemingly-confirm-12386916",
+  "image": {
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ28wuVhnShvKOlqvebyyts_Xbu4VFdceKA8mI0w9jmJNwsOmOSgXJgnmJkIxU",
+   "credit": "People.com"
+  },
+  "t": {
+   "pt": {
+    "name": "kaia gerber quinn hughes relationship",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via People.com."
+   },
+   "en": {
+    "name": "kaia gerber quinn hughes relationship",
+    "note": "Trending Google search (US) — 500+ searches · via People.com."
+   },
+   "es": {
+    "name": "kaia gerber quinn hughes relationship",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía People.com."
+   }
+  },
+  "id": "tr17",
+  "hue": 172
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "US",
+  "rank": 7,
+  "sourceUrl": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-OVyNRKeWQHAZB1tw9HKmZyEQ72znRckh8BraU2qytGIzQX2Q7YAME2o8TN8",
+   "credit": "Sports Mole"
+  },
+  "t": {
+   "pt": {
+    "name": "al-ittihad vs al-taawoun",
+    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via Sports Mole."
+   },
+   "en": {
+    "name": "al-ittihad vs al-taawoun",
+    "note": "Trending Google search (US) — 1000+ searches · via Sports Mole."
+   },
+   "es": {
+    "name": "al-ittihad vs al-taawoun",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía Sports Mole."
+   }
+  },
+  "id": "tr18",
+  "hue": 209
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "AR",
+  "rank": 1,
+  "sourceUrl": "https://steady.page/en/sports1/posts/216f0080-bd64-4399-95a7-e011e46c6b69?fiba",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShfBRoRK13AHySegEHnSI4e4edDxGghr_xzfLQUwxHjlyb7xxCK-Uz68BPZDI",
+   "credit": "Steady"
+  },
+  "t": {
+   "pt": {
+    "name": "hornets - spurs",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Steady."
+   },
+   "en": {
+    "name": "hornets - spurs",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Steady."
+   },
+   "es": {
+    "name": "hornets - spurs",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Steady."
+   }
+  },
+  "id": "tr19",
+  "hue": 246
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "AR",
+  "rank": 2,
+  "sourceUrl": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-OVyNRKeWQHAZB1tw9HKmZyEQ72znRckh8BraU2qytGIzQX2Q7YAME2o8TN8",
+   "credit": "Sports Mole"
+  },
+  "t": {
+   "pt": {
+    "name": "al ittihad - al taawon",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Sports Mole."
+   },
+   "en": {
+    "name": "al ittihad - al taawon",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Sports Mole."
+   },
+   "es": {
+    "name": "al ittihad - al taawon",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Sports Mole."
+   }
+  },
+  "id": "tr20",
+  "hue": 283
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "AR",
+  "rank": 3,
+  "sourceUrl": "https://www.timesofisrael.com/liveblog_entry/eisenkot-invites-argentinas-milei-to-visit-israel/",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwHt5k1IzVSCJs4mbhlr2iVd6wRnX3bOV3DTZma0qp6-cGOuO-7_sH7MCaY-M",
+   "credit": "The Times of Israel"
+  },
+  "t": {
+   "pt": {
+    "name": "milei",
+    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via The Times of Israel."
+   },
+   "en": {
+    "name": "milei",
+    "note": "Trending Google search (Argentina) — 500+ searches · via The Times of Israel."
+   },
+   "es": {
+    "name": "milei",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía The Times of Israel."
+   }
+  },
+  "id": "tr21",
+  "hue": 320
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "AR",
+  "rank": 4,
+  "sourceUrl": "https://www.pagina12.com.ar/2026/12/29/adorni-sin-vacaciones-en-aruba-con-los-bienes-inhibidos-y-la-justicia-otra-vez-tras-sus-pasos/",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuKFDBrxoSM2uCxprYIk_s-zx4BDRAwcxRX-HdKPsM0pzuRmuyen3NmpVE4ek",
+   "credit": "Página|12"
+  },
+  "t": {
+   "pt": {
+    "name": "manuel adorni",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via Página|12."
+   },
+   "en": {
+    "name": "manuel adorni",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via Página|12."
+   },
+   "es": {
+    "name": "manuel adorni",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía Página|12."
+   }
+  },
+  "id": "tr22",
+  "hue": 357
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "AR",
+  "rank": 5,
+  "sourceUrl": "https://m.dongqiudi.com/en/odds/54533719",
+  "image": {
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_cb2AGfZE2s6i6kzizuzaujowo-CPDvSyhLB1DUlWrDn475RueJnLp4ww6sA",
+   "credit": "懂球帝"
+  },
+  "t": {
+   "pt": {
+    "name": "al-kholood club - al-hazm",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via 懂球帝."
+   },
+   "en": {
+    "name": "al-kholood club - al-hazm",
+    "note": "Trending Google search (Argentina) — 100+ searches · via 懂球帝."
+   },
+   "es": {
+    "name": "al-kholood club - al-hazm",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía 懂球帝."
+   }
+  },
+  "id": "tr23",
+  "hue": 34
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 1,
+  "sourceUrl": "https://steady.page/en/sports1/posts/216f0080-bd64-4399-95a7-e011e46c6b69?hola",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShfBRoRK13AHySegEHnSI4e4edDxGghr_xzfLQUwxHjlyb7xxCK-Uz68BPZDI",
+   "credit": "Steady"
+  },
+  "t": {
+   "pt": {
+    "name": "hornets - spurs",
+    "note": "Busca em alta no Google (México) — 500+ buscas · via Steady."
+   },
+   "en": {
+    "name": "hornets - spurs",
+    "note": "Trending Google search (Mexico) — 500+ searches · via Steady."
+   },
+   "es": {
+    "name": "hornets - spurs",
+    "note": "Búsqueda en tendencia en Google (México) — 500+ búsquedas · vía Steady."
+   }
+  },
+  "id": "tr24",
+  "hue": 71
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 2,
+  "sourceUrl": "https://www.vavel.com/en-us/ncaa/college-football/2026/12/31/1285669-florida-vs-nebraska-live-gators-and-cornhuskers-score-updates-in-reliaquest-bowl.html",
+  "image": {
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkS8FC6LsbKngoTMJo8iqtKFmKqkT8-NVQyBQ5qQsWtpkFYxMPLUxJ7G0vJjQ",
+   "credit": "VAVEL.com"
+  },
+  "t": {
+   "pt": {
+    "name": "florida vs nebraska",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via VAVEL.com."
+   },
+   "en": {
+    "name": "florida vs nebraska",
+    "note": "Trending Google search (Mexico) — 200+ searches · via VAVEL.com."
+   },
+   "es": {
+    "name": "florida vs nebraska",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía VAVEL.com."
+   }
+  },
+  "id": "tr25",
+  "hue": 108
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 3,
+  "sourceUrl": "https://emisorasunidas.com/farandula/2026/12/29/christian-nodal-y-angela-aguilar-seran-padres-la-verdad-sobre-los-rumores/",
+  "image": {
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1nFAk4mKvzQd7SRHczDu3YhaAgCWvLSCCx03lmqs5yI-YqhFWnGIvsyDST7I",
+   "credit": "Emisoras Unidas"
+  },
+  "t": {
+   "pt": {
+    "name": "ángela aguilar",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Emisoras Unidas."
+   },
+   "en": {
+    "name": "ángela aguilar",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Emisoras Unidas."
+   },
+   "es": {
+    "name": "ángela aguilar",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Emisoras Unidas."
+   }
+  },
+  "id": "tr26",
+  "hue": 145
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 4,
+  "sourceUrl": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-OVyNRKeWQHAZB1tw9HKmZyEQ72znRckh8BraU2qytGIzQX2Q7YAME2o8TN8",
+   "credit": "Sports Mole"
+  },
+  "t": {
+   "pt": {
+    "name": "al ittihad",
+    "note": "Busca em alta no Google (México) — 1000+ buscas · via Sports Mole."
+   },
+   "en": {
+    "name": "al ittihad",
+    "note": "Trending Google search (Mexico) — 1000+ searches · via Sports Mole."
+   },
+   "es": {
+    "name": "al ittihad",
+    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía Sports Mole."
+   }
+  },
+  "id": "tr27",
+  "hue": 182
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 5,
+  "sourceUrl": "https://www.elfinanciero.com.mx/espectaculos/2026/12/29/muere-jose-antonio-iturriaga-actor-de-muchachitas-el-premio-mayor-y-mujer-casos-de-la-vida-real/",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQG0ceE9eMYBCeNwtioz69-AoKN0n7bh8Qnk0mcczcvyOo_5CeyHU_ys24RAqY",
+   "credit": "El Financiero"
+  },
+  "t": {
+   "pt": {
+    "name": "josé antonio iturriaga actor",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via El Financiero."
+   },
+   "en": {
+    "name": "josé antonio iturriaga actor",
+    "note": "Trending Google search (Mexico) — 200+ searches · via El Financiero."
+   },
+   "es": {
+    "name": "josé antonio iturriaga actor",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía El Financiero."
+   }
+  },
+  "id": "tr28",
+  "hue": 219
+ },
+ {
+  "collectedAt": "2026-12-31T17:23:53.096Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 6,
+  "sourceUrl": "https://es.euronews.com/video/2026/12/28/derribo-controlado-sale-mal-en-estambul-edificio-se-desploma-sobre-la-autopista-e-5-sin-he",
+  "image": {
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsv9YHve0IoL7KDlUCEfQ0-4a8NE3Aw9gLffsTuI2UzkZWC_kij-7bTCKI0Ao",
+   "credit": "Euronews.com"
+  },
+  "t": {
+   "pt": {
+    "name": "demolición",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Euronews.com."
+   },
+   "en": {
+    "name": "demolición",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Euronews.com."
+   },
+   "es": {
+    "name": "demolición",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Euronews.com."
    }
   },
   "id": "tr29",
   "hue": 256
  },
  {
-  "collectedAt": "2026-12-31T06:56:30.272Z",
+  "collectedAt": "2026-12-31T17:23:53.096Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 8,
-  "sourceUrl": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-28/milan-tolentino-homers-twice-for-hermosillo",
+  "rank": 7,
+  "sourceUrl": "https://www.saveur.com/travel/best-hotels-2026/",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhvWkB180iEMVm6wDwy4uli7QkygxrqlwIQe1MTI8rfYhjMoI6fR51CCAXfnw",
-   "credit": "NBC Sports"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2rw2__fUM0BSk3slEig_pweMdPSzkKOcGFpWqqvmelNtABwrJj8FNBeZNaq4",
+   "credit": "Saveur"
   },
   "t": {
    "pt": {
-    "name": "lmp",
-    "note": "Busca em alta no Google (México) — 1000+ buscas · via NBC Sports."
+    "name": "hotel",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via Saveur."
    },
    "en": {
-    "name": "lmp",
-    "note": "Trending Google search (Mexico) — 1000+ searches · via NBC Sports."
+    "name": "hotel",
+    "note": "Trending Google search (Mexico) — 200+ searches · via Saveur."
    },
    "es": {
-    "name": "lmp",
-    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía NBC Sports."
+    "name": "hotel",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Saveur."
    }
   },
   "id": "tr30",
