@@ -1,6 +1,6 @@
 [
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -24,7 +24,7 @@
   "hue": 300
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -48,7 +48,7 @@
   "hue": 337
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "tiktok",
   "region": "GLOBAL",
@@ -72,675 +72,815 @@
   "hue": 14
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 1,
-  "sourceUrl": "https://sports.yahoo.com/collectibles/articles/tom-brady-makes-bold-statement-030419747.html",
+  "sourceUrl": "https://tribuna.com/en/blogs/bewildering-decision-liverpool-fans-question-andoni-iraolas/",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvU2Xa0nXIwWlzQhRILzYBf2TfGEwup-pJoUN-klxdkx2yB1vY_u5ijYR62h0",
-   "credit": "Yahoo Sports"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgLKvut241laO_uXDYBZM5JHeP1Rj2qDlx3bozIIc4f8h_uWa4Iw7ykqMtwKU",
+   "credit": "Tribuna.com"
   },
   "t": {
    "pt": {
-    "name": "tom brady",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Yahoo Sports."
+    "name": "trey nyoni",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Tribuna.com."
    },
    "en": {
-    "name": "tom brady",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Yahoo Sports."
+    "name": "trey nyoni",
+    "note": "Trending Google search (Brazil) — 200+ searches · via Tribuna.com."
    },
    "es": {
-    "name": "tom brady",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Yahoo Sports."
+    "name": "trey nyoni",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Tribuna.com."
    }
   },
   "id": "tr4",
   "hue": 51
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 2,
-  "sourceUrl": "https://www1.folha.uol.com.br/ilustrada/2027/01/manifestante-joga-tinta-vermelha-sobre-a-noite-estrelada-de-van-gogh-no-moma-veja.shtml",
+  "sourceUrl": "https://www.infomoney.com.br/minhas-financas/quinto-dia-util-janeiro-2027/",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQujhIB8w567RR3WYZuIju2bAi9uVqQ-DXW4bZbPQ922JKujZBO6QgBU2Ya_ns",
-   "credit": "Folha de S.Paulo"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtuQNNQ-UKoX_fxIyxg6inqc9SOqCp3I_37zdKbmLtSBzwPKvK9if42eSCV9o",
+   "credit": "InfoMoney"
   },
   "t": {
    "pt": {
-    "name": "a noite estrelada",
-    "note": "Busca em alta no Google (Brasil) — 2000+ buscas · via Folha de S.Paulo."
+    "name": "quinto dia útil de janeiro 2027",
+    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via InfoMoney."
    },
    "en": {
-    "name": "a noite estrelada",
-    "note": "Trending Google search (Brazil) — 2000+ searches · via Folha de S.Paulo."
+    "name": "quinto dia útil de janeiro 2027",
+    "note": "Trending Google search (Brazil) — 500+ searches · via InfoMoney."
    },
    "es": {
-    "name": "a noite estrelada",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 2000+ búsquedas · vía Folha de S.Paulo."
+    "name": "quinto dia útil de janeiro 2027",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía InfoMoney."
    }
   },
   "id": "tr5",
   "hue": 88
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 3,
-  "sourceUrl": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/joel-embiid-turns-in-double-double-vs-kings",
+  "sourceUrl": "https://g1.globo.com/mundo/noticia/2027/01/02/video-reporter-atingida-bombardeio-iraque.ghtml",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Ktedc2ZRjm13nP5yCJsLNYm8paDt-Ci5qzbVKKhs53SDsm-HL8SXy8KjSQg",
-   "credit": "NBC Sports"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzgc_dyXYj3IcXdFwfz6BrwStZzKj4W1vg7vX7Vm9HWh49L4g6TS7HEMuf5vs",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "joel embiid",
-    "note": "Busca em alta no Google (Brasil) — 100+ buscas · via NBC Sports."
+    "name": "iraque",
+    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via G1."
    },
    "en": {
-    "name": "joel embiid",
-    "note": "Trending Google search (Brazil) — 100+ searches · via NBC Sports."
+    "name": "iraque",
+    "note": "Trending Google search (Brazil) — 1000+ searches · via G1."
    },
    "es": {
-    "name": "joel embiid",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 100+ búsquedas · vía NBC Sports."
+    "name": "iraque",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía G1."
    }
   },
   "id": "tr6",
   "hue": 125
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 4,
-  "sourceUrl": "https://dallassportsjournal.com/mavericks-rockets-final-injury-report-cooper-flagg-marcus-smart/",
+  "sourceUrl": "https://www.goal.com/br/not%C3%ADcias/roma-x-frosinone-ao-vivo-hoje-onde-assistir-ao-jogo-na-tv-e-por-streaming/bltd1e5f255f0158d97",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCDFmTAxzyq6Hvsu6RR0CnRONfspwFr7CZOlKUUHZZJ7bTrEQT8mm4eRJ7Dho",
-   "credit": "Dallas Hoops Journal"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSttiBfI-KftclbHTTUpPKuS2x8Mr9pOpW00xei86jYZxMJ12iJ7m3wW8NU2GA",
+   "credit": "Goal.com"
   },
   "t": {
    "pt": {
-    "name": "santi aldama",
-    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via Dallas Hoops Journal."
+    "name": "roma x frosinone",
+    "note": "Busca em alta no Google (Brasil) — 1000+ buscas · via Goal.com."
    },
    "en": {
-    "name": "santi aldama",
-    "note": "Trending Google search (Brazil) — 1000+ searches · via Dallas Hoops Journal."
+    "name": "roma x frosinone",
+    "note": "Trending Google search (Brazil) — 1000+ searches · via Goal.com."
    },
    "es": {
-    "name": "santi aldama",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía Dallas Hoops Journal."
+    "name": "roma x frosinone",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 1000+ búsquedas · vía Goal.com."
    }
   },
   "id": "tr7",
   "hue": 162
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 5,
-  "sourceUrl": "https://dallassportsjournal.com/marcus-sasser-dusty-may-real-opportunity-mavericks-rockets/",
+  "sourceUrl": "https://g1.globo.com/es/espirito-santo/noticia/2027/01/01/mae-tenta-proteger-filho-de-15-anos-de-ataque-a-tiros-e-os-dois-sao-mortos-em-vila-velha.ghtml",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTpl8E_5nrm04P-MnYkIaK1f_GYbkqnfN3SxH0qkfl0m0aj9-SxT45acQosSI",
-   "credit": "Dallas Hoops Journal"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRw7tlCgOgoH0HojOJBjWpKsB1F6BmUBbjZuBJm-XKhVQZuOvN4HUmv6dbwg-Y",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "marcus sasser",
-    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via Dallas Hoops Journal."
+    "name": "mãe",
+    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via G1."
    },
    "en": {
-    "name": "marcus sasser",
-    "note": "Trending Google search (Brazil) — 500+ searches · via Dallas Hoops Journal."
+    "name": "mãe",
+    "note": "Trending Google search (Brazil) — 500+ searches · via G1."
    },
    "es": {
-    "name": "marcus sasser",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía Dallas Hoops Journal."
+    "name": "mãe",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía G1."
    }
   },
   "id": "tr8",
   "hue": 199
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "BR",
   "rank": 6,
-  "sourceUrl": "https://news.instant-gaming.com/de/artikel/23810-thick-as-thieves-das-eingestellte-spiel-von-warren-spector-wird-als-open-source-projekt-veroffentlicht",
+  "sourceUrl": "https://g1.globo.com/politica/noticia/2027/01/02/china-e-russia-enviam-representantes-de-nivel-mais-alto-que-os-eua-para-a-posse-de-lula.ghtml",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqh6BrKzbOzpCdd4KGXqYwGMqvcdUqnMztL_cx5gND3YJ_SZtope0azsOsrXs",
-   "credit": "Instant Gaming News"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKhdEdxhdoIHyHb3hIZNxPD0H6rcqY5UgHd6xrnglOx8ZNcuxPigUDPypGJvg",
+   "credit": "G1"
   },
   "t": {
    "pt": {
-    "name": "eurogamer",
-    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via Instant Gaming News."
+    "name": "embaixador dos estados unidos no brasil",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via G1."
    },
    "en": {
-    "name": "eurogamer",
-    "note": "Trending Google search (Brazil) — 200+ searches · via Instant Gaming News."
+    "name": "embaixador dos estados unidos no brasil",
+    "note": "Trending Google search (Brazil) — 200+ searches · via G1."
    },
    "es": {
-    "name": "eurogamer",
-    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía Instant Gaming News."
+    "name": "embaixador dos estados unidos no brasil",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía G1."
    }
   },
   "id": "tr9",
   "hue": 236
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 1,
-  "sourceUrl": "https://people.com/katherine-schwarzenegger-shares-family-christmas-photos-with-parents-maria-shriver-arnold-12433033",
+  "region": "BR",
+  "rank": 7,
+  "sourceUrl": "https://onefootball.com/en/news/gaya-fifth-player-with-the-most-official-appearances-in-valencia-cf-history-44061101",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpxrVzSScCNYzV9shZ7lOeVEw6mxmcXF4TjBqvAPaI74iUT_JqxNSU7JCtKeQ",
-   "credit": "People.com"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBs0cIa1ZHACvWZQhN_0XzINlHVLOPK8wxfVO384DI0_loz9638gihrT8RXVw",
+   "credit": "OneFootball"
   },
   "t": {
    "pt": {
-    "name": "joseph baena",
-    "note": "Busca em alta no Google (EUA) — 100+ buscas · via People.com."
+    "name": "valencia fc",
+    "note": "Busca em alta no Google (Brasil) — 200+ buscas · via OneFootball."
    },
    "en": {
-    "name": "joseph baena",
-    "note": "Trending Google search (US) — 100+ searches · via People.com."
+    "name": "valencia fc",
+    "note": "Trending Google search (Brazil) — 200+ searches · via OneFootball."
    },
    "es": {
-    "name": "joseph baena",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 100+ búsquedas · vía People.com."
+    "name": "valencia fc",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 200+ búsquedas · vía OneFootball."
    }
   },
   "id": "tr10",
   "hue": 273
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 2,
-  "sourceUrl": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-rises-725-139283810",
+  "region": "BR",
+  "rank": 8,
+  "sourceUrl": "https://www.espn.com/soccer/story/_/id/50944002/ipswich-town-appoint-rafael-benitez-new-manager",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaOA4YoUD9suF5wOK53p9B3jcmXzuOaphuifdwgeSqnG4vlum1gim_CsG25XU",
-   "credit": "ABC News - Breaking News, Latest News and Videos"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5wbpPcxYr0-yDyOBPI6-HEXgxF0AqcBYmvCNy_Ybi2UoJWGpGy3NyzOu7dDs",
+   "credit": "ESPN"
   },
   "t": {
    "pt": {
-    "name": "mortgage loan rates today",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via ABC News - Breaking News, Latest News and Videos."
+    "name": "julio enciso",
+    "note": "Busca em alta no Google (Brasil) — 500+ buscas · via ESPN."
    },
    "en": {
-    "name": "mortgage loan rates today",
-    "note": "Trending Google search (US) — 200+ searches · via ABC News - Breaking News, Latest News and Videos."
+    "name": "julio enciso",
+    "note": "Trending Google search (Brazil) — 500+ searches · via ESPN."
    },
    "es": {
-    "name": "mortgage loan rates today",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía ABC News - Breaking News, Latest News and Videos."
+    "name": "julio enciso",
+    "note": "Búsqueda en tendencia en Google (Brasil) — 500+ búsquedas · vía ESPN."
    }
   },
   "id": "tr11",
   "hue": 310
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 3,
-  "sourceUrl": "https://www.thereviewgeek.com/pvalley-s3e7releasedate/",
+  "rank": 1,
+  "sourceUrl": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUZ79sdBh7O7NzGUvp2TK9q9sNRIqwzp4stcujQLgyMklIb2PEmNG07OWaFXc",
-   "credit": "The Review Geek"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6HJxroiR1Rn_yjfCWv8pQMiJdJNUDDvmTk5foKX-ou2uQZNmQ-0BmUhdrLl8",
+   "credit": "BBC"
   },
   "t": {
    "pt": {
-    "name": "how many episodes in season 3 of p valley",
-    "note": "Busca em alta no Google (EUA) — 10000+ buscas · via The Review Geek."
+    "name": "trey nyoni",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via BBC."
    },
    "en": {
-    "name": "how many episodes in season 3 of p valley",
-    "note": "Trending Google search (US) — 10000+ searches · via The Review Geek."
+    "name": "trey nyoni",
+    "note": "Trending Google search (US) — 500+ searches · via BBC."
    },
    "es": {
-    "name": "how many episodes in season 3 of p valley",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 10000+ búsquedas · vía The Review Geek."
+    "name": "trey nyoni",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía BBC."
    }
   },
   "id": "tr12",
   "hue": 347
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 4,
-  "sourceUrl": "https://www.phonearena.com/news/iphone-20-pro-secret-revealed-how-apples-new-curved-display-hides-its-bezels_id185876",
+  "rank": 2,
+  "sourceUrl": "https://www.liverpool.com/liverpool-fc-news/features/trey-nyoni-iraola-dropped-coventry-35128928",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2EyquTIoGmMhcdh0D1yfPcG0RdhvxyQd2KJ98As6VEzKj_2LT7bYjUuVSuLk",
-   "credit": "PhoneArena"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3kDUQlAkWbhmdhQbgLXE2Av_zFxj8OlR43KgYIbWdT8JGrwn2BPTK4M_axZ8",
+   "credit": "Liverpool.com"
   },
   "t": {
    "pt": {
-    "name": "iphone 20",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via PhoneArena."
+    "name": "nyoni",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via Liverpool.com."
    },
    "en": {
-    "name": "iphone 20",
-    "note": "Trending Google search (US) — 200+ searches · via PhoneArena."
+    "name": "nyoni",
+    "note": "Trending Google search (US) — 500+ searches · via Liverpool.com."
    },
    "es": {
-    "name": "iphone 20",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía PhoneArena."
+    "name": "nyoni",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía Liverpool.com."
    }
   },
   "id": "tr13",
   "hue": 24
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 5,
-  "sourceUrl": "https://comicbook.com/tv-shows/news/in-ahsoka-season-2-hayden-christensen-added-elements-of-another-anakin-skywalker-performers-work/",
+  "rank": 3,
+  "sourceUrl": "https://www.chiesaditotti.com/roma-matchday-coverage/44851/probable-formation-roma-vs-frosinone",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8VDe2G0DMofJj5FgLs8iBE-4R5mil6I80gPLrbJG7-BNixj0S0M7rHI7EM64",
-   "credit": "ComicBook.com"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkXkh9QrUAEnuy2h_DqMCJExtdQdkIS5lsKcgBN1Q0n-GpQwEOrsk9qp-_v10",
+   "credit": "Chiesa Di Totti"
   },
   "t": {
    "pt": {
-    "name": "hayden christensen",
-    "note": "Busca em alta no Google (EUA) — 500+ buscas · via ComicBook.com."
+    "name": "roma vs frosinone",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Chiesa Di Totti."
    },
    "en": {
-    "name": "hayden christensen",
-    "note": "Trending Google search (US) — 500+ searches · via ComicBook.com."
+    "name": "roma vs frosinone",
+    "note": "Trending Google search (US) — 200+ searches · via Chiesa Di Totti."
    },
    "es": {
-    "name": "hayden christensen",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía ComicBook.com."
+    "name": "roma vs frosinone",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Chiesa Di Totti."
    }
   },
   "id": "tr14",
   "hue": 61
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 6,
-  "sourceUrl": "https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce",
+  "rank": 4,
+  "sourceUrl": "https://www.usatoday.com/story/sports/ncaaf/2027/01/02/rose-bowl-postponement-espn-tv-schedule-changes-college-football-basketball/93450819007/",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpL0P_lDysWzM_-0lL1avtFAUOooLSOzp_WwNHK055KP15j29BPcC4M6GhWmM",
-   "credit": "StarWars.com"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZDpOiGyKQAikmmMj65sdjUH5A7iA6T4lyMcyDyGkj4KYcrU3uZxlqNnVeDuM",
+   "credit": "USA Today"
   },
   "t": {
    "pt": {
-    "name": "rosario dawson",
-    "note": "Busca em alta no Google (EUA) — 2000+ buscas · via StarWars.com."
+    "name": "memphis football",
+    "note": "Busca em alta no Google (EUA) — 500+ buscas · via USA Today."
    },
    "en": {
-    "name": "rosario dawson",
-    "note": "Trending Google search (US) — 2000+ searches · via StarWars.com."
+    "name": "memphis football",
+    "note": "Trending Google search (US) — 500+ searches · via USA Today."
    },
    "es": {
-    "name": "rosario dawson",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 2000+ búsquedas · vía StarWars.com."
+    "name": "memphis football",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 500+ búsquedas · vía USA Today."
    }
   },
   "id": "tr15",
   "hue": 98
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "US",
-  "rank": 7,
-  "sourceUrl": "https://ew.com/hilary-duff-joined-by-superbad-star-mclovin-for-new-years-performance-12438275",
+  "rank": 5,
+  "sourceUrl": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShObxtD6xJUY7WNX9O1gKR-LWf4V52F79xJo3ofX3Aka-I-vIKjE_veNCexB4",
-   "credit": "Entertainment Weekly"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpOapivORek6p0iDdYtIZ75D_d_lDtADchfnfbrJ_KR1gzGIOnWpxM_gMFg0k",
+   "credit": "ESPN"
   },
   "t": {
    "pt": {
-    "name": "superbad",
-    "note": "Busca em alta no Google (EUA) — 200+ buscas · via Entertainment Weekly."
+    "name": "chiefs qb status week 17",
+    "note": "Busca em alta no Google (EUA) — 200+ buscas · via ESPN."
    },
    "en": {
-    "name": "superbad",
-    "note": "Trending Google search (US) — 200+ searches · via Entertainment Weekly."
+    "name": "chiefs qb status week 17",
+    "note": "Trending Google search (US) — 200+ searches · via ESPN."
    },
    "es": {
-    "name": "superbad",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía Entertainment Weekly."
+    "name": "chiefs qb status week 17",
+    "note": "Búsqueda en tendencia en Google (EE. UU.) — 200+ búsquedas · vía ESPN."
    }
   },
   "id": "tr16",
   "hue": 135
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "US",
-  "rank": 8,
-  "sourceUrl": "https://www.animenewsnetwork.com/preview-guide/2027/winter/i-am-the-only-one-who-is-not-attacked-in-the-world-filled-with-zombies-18/.244935",
+  "region": "AR",
+  "rank": 1,
+  "sourceUrl": "https://steady.page/en/live-events/posts/43fbb1eb-34c6-4217-9116-c2e5cf9b769d",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwbmqt9fzM4OkicMI54UT1o6YLTiKG477OIoHhyQC156QLs6amgGbPpFg5X0w",
-   "credit": "Anime News Network"
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXGjSsfWLIbtnxbh4yt2kuHIItoHPWKwV0K-VXZn3va8z-tevEysTffj8YW1k",
+   "credit": "Steady"
   },
   "t": {
    "pt": {
-    "name": "in a world full of zombies i&apos;m the only one who doesn&apos;t get attacked",
-    "note": "Busca em alta no Google (EUA) — 1000+ buscas · via Anime News Network."
+    "name": "liverpool vs",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Steady."
    },
    "en": {
-    "name": "in a world full of zombies i&apos;m the only one who doesn&apos;t get attacked",
-    "note": "Trending Google search (US) — 1000+ searches · via Anime News Network."
+    "name": "liverpool vs",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Steady."
    },
    "es": {
-    "name": "in a world full of zombies i&apos;m the only one who doesn&apos;t get attacked",
-    "note": "Búsqueda en tendencia en Google (EE. UU.) — 1000+ búsquedas · vía Anime News Network."
+    "name": "liverpool vs",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Steady."
    }
   },
   "id": "tr17",
   "hue": 172
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 1,
-  "sourceUrl": "https://www.lanacion.com.ar/estados-unidos/eric-hershberg-estados-unidos-tiene-la-capacidad-de-incinerar-la-isla-entera-pero-no-la-van-a-ocupar-nid29122026/",
+  "rank": 2,
+  "sourceUrl": "https://www.gazzetta.it/Calcio/Serie-A/Roma/02-01-2027/roma-frosinone-live-risultato-e-gol-in-diretta-serie-a.shtml",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdINBoCuLMl4u9vR44zMxCbj5rNFzGwl8MXCUJ3FYW_-c1le9m9MnTs4Ktqu0",
-   "credit": "La Nación"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-0l7bhv7fpQngxM-8cw14h84nYpgqrOV2ILl2iu5SK3mReQwZaiDQ8dI5REQ",
+   "credit": "La Gazzetta dello Sport"
   },
   "t": {
    "pt": {
-    "name": "eeuu ataque iran",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via La Nación."
+    "name": "roma - frosinone",
+    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via La Gazzetta dello Sport."
    },
    "en": {
-    "name": "eeuu ataque iran",
-    "note": "Trending Google search (Argentina) — 200+ searches · via La Nación."
+    "name": "roma - frosinone",
+    "note": "Trending Google search (Argentina) — 500+ searches · via La Gazzetta dello Sport."
    },
    "es": {
-    "name": "eeuu ataque iran",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía La Nación."
+    "name": "roma - frosinone",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía La Gazzetta dello Sport."
    }
   },
   "id": "tr18",
   "hue": 209
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 2,
-  "sourceUrl": "https://www.rionegro.com.ar/sociedad/el-lado-triste-de-la-navidad-la-pirotecnia-hizo-escapar-a-perros-que-ahora-son-buscados-en-neuquen-y-roca-4848737/",
+  "rank": 3,
+  "sourceUrl": "https://www.goal.com/en/news/endrick-injury-opens-the-door-to-real-madrid-player-s-loan-being-cut-short/bltd5f71c8ffac00e46",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRhnlGTCeNhFGum9ErfytiheTjAbwHk9HmVqMsGOFvJB_fF0BX8Ru1j4oQl24",
-   "credit": "Diario Río Negro"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWV0gMKcalNhLC0YGAP5TBxI-ZpMqIIYDsN9qKLKon6PkX0XED_wXyl7xC9Fs",
+   "credit": "Goal.com"
   },
   "t": {
    "pt": {
-    "name": "rincón de los sauces",
-    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via Diario Río Negro."
+    "name": "franco mastantuono",
+    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via Goal.com."
    },
    "en": {
-    "name": "rincón de los sauces",
-    "note": "Trending Google search (Argentina) — 2000+ searches · via Diario Río Negro."
+    "name": "franco mastantuono",
+    "note": "Trending Google search (Argentina) — 200+ searches · via Goal.com."
    },
    "es": {
-    "name": "rincón de los sauces",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía Diario Río Negro."
+    "name": "franco mastantuono",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía Goal.com."
    }
   },
   "id": "tr19",
   "hue": 246
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 3,
-  "sourceUrl": "https://dallassportsjournal.com/mavericks-rockets-final-injury-report-cooper-flagg-marcus-smart/",
+  "rank": 4,
+  "sourceUrl": "https://www.libero.it/magazine/news/calcio-in-tv-oggi-programmazione-diretta-sabato-2-gennaio-2027-cosa-vedere-238383",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCDFmTAxzyq6Hvsu6RR0CnRONfspwFr7CZOlKUUHZZJ7bTrEQT8mm4eRJ7Dho",
-   "credit": "Dallas Hoops Journal"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQESGXSl-9-Shh52GKdY4gWEgUuMfX5Lf8gJ5e7KDivN0n7WnrGKCQ_mnzQlJE",
+   "credit": "Libero"
   },
   "t": {
    "pt": {
-    "name": "rockets - mavericks",
-    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via Dallas Hoops Journal."
+    "name": "liga italiana",
+    "note": "Busca em alta no Google (Argentina) — 100+ buscas · via Libero."
    },
    "en": {
-    "name": "rockets - mavericks",
-    "note": "Trending Google search (Argentina) — 1000+ searches · via Dallas Hoops Journal."
+    "name": "liga italiana",
+    "note": "Trending Google search (Argentina) — 100+ searches · via Libero."
    },
    "es": {
-    "name": "rockets - mavericks",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía Dallas Hoops Journal."
+    "name": "liga italiana",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 100+ búsquedas · vía Libero."
    }
   },
   "id": "tr20",
   "hue": 283
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 4,
-  "sourceUrl": "https://www.nbcmiami.com/news/local/video-jetblue-plane-crash-land-fort-lauderdale-airport/3906440/",
+  "rank": 5,
+  "sourceUrl": "https://steady.page/en/epl-livetv/posts/8cb41e85-88d5-4925-8dfc-815b1b8e1444",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTyn7FEoJOzlcJSr8OsasNL54GQ7QAHYuDjvRVp8t9wWlOOSho2P4cRUEAeL8",
-   "credit": "NBC 6 South Florida"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb_WslTxjl27LsE0J0aEsX5rTQVOSbBM586Iv07en4i-2DLFe7a2Ul09qTXEw",
+   "credit": "Steady"
   },
   "t": {
    "pt": {
-    "name": "aeropuerto internacional de fort lauderdale-hollywood",
-    "note": "Busca em alta no Google (Argentina) — 200+ buscas · via NBC 6 South Florida."
+    "name": "sunderland afc - hull city",
+    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via Steady."
    },
    "en": {
-    "name": "aeropuerto internacional de fort lauderdale-hollywood",
-    "note": "Trending Google search (Argentina) — 200+ searches · via NBC 6 South Florida."
+    "name": "sunderland afc - hull city",
+    "note": "Trending Google search (Argentina) — 500+ searches · via Steady."
    },
    "es": {
-    "name": "aeropuerto internacional de fort lauderdale-hollywood",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 200+ búsquedas · vía NBC 6 South Florida."
+    "name": "sunderland afc - hull city",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía Steady."
    }
   },
   "id": "tr21",
   "hue": 320
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "AR",
-  "rank": 5,
-  "sourceUrl": "https://www.pagina12.com.ar/2026/12/29/veiamos-destellos-azules-cuando-cerrabamos-los-ojos-el-testimonio-de-cristina-koch-la-astronauta-que-participo-de-artemis-ii/",
+  "rank": 6,
+  "sourceUrl": "https://www.marca.com/en/soccer/laliga-ea-sports/levante-valencia/2027/01/02/01_0101_20270102_855_191-live.html",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuqMHoABl7TYZWT-WmFXjUJmQrwMisWPpMhpS6izuP_EOnFiH-SEwjsvGgoKk",
-   "credit": "Página|12"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-7e4ONuwuLeScbPSkzdc-iXh8UQJKEuJxMQaEX3FlNpisH2eg77JE0_rrQBI",
+   "credit": "MARCA"
   },
   "t": {
    "pt": {
-    "name": "artemis 2",
-    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via Página|12."
+    "name": "levante - valencia c. f.",
+    "note": "Busca em alta no Google (Argentina) — 500+ buscas · via MARCA."
    },
    "en": {
-    "name": "artemis 2",
-    "note": "Trending Google search (Argentina) — 500+ searches · via Página|12."
+    "name": "levante - valencia c. f.",
+    "note": "Trending Google search (Argentina) — 500+ searches · via MARCA."
    },
    "es": {
-    "name": "artemis 2",
-    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía Página|12."
+    "name": "levante - valencia c. f.",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 500+ búsquedas · vía MARCA."
    }
   },
   "id": "tr22",
   "hue": 357
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 1,
-  "sourceUrl": "https://people.com/jessica-alba-ex-cash-warren-to-receive-share-of-her-acting-pension-for-life-exclusive-12438269",
+  "region": "AR",
+  "rank": 7,
+  "sourceUrl": "https://www.bbc.com/sport/football/live/cwz003m594g5t",
   "image": {
-   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyyAtDJ4YkEx8A96-oRGAmbvP-sGS2DEcv_ijM1ef5CCmVjAeYDsi8GMcI8lQ",
-   "credit": "People.com"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxoAzO3tzrJ-JmSMgvmBqL6thbuFLBgzQYviT_KDv3mf3k-qARWViDPw1Ba3E",
+   "credit": "BBC"
   },
   "t": {
    "pt": {
-    "name": "jessica alba",
-    "note": "Busca em alta no Google (México) — 100+ buscas · via People.com."
+    "name": "nottingham forest - fulham",
+    "note": "Busca em alta no Google (Argentina) — 1000+ buscas · via BBC."
    },
    "en": {
-    "name": "jessica alba",
-    "note": "Trending Google search (Mexico) — 100+ searches · via People.com."
+    "name": "nottingham forest - fulham",
+    "note": "Trending Google search (Argentina) — 1000+ searches · via BBC."
    },
    "es": {
-    "name": "jessica alba",
-    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía People.com."
+    "name": "nottingham forest - fulham",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 1000+ búsquedas · vía BBC."
    }
   },
   "id": "tr23",
   "hue": 34
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
-  "region": "MX",
-  "rank": 2,
-  "sourceUrl": "https://www.manutd.com/en/news/pochettino-brighton-are-having-a-fantastic-season",
+  "region": "AR",
+  "rank": 8,
+  "sourceUrl": "https://www.bbc.com/sport/football/live/cwx22glmj04dt",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQJT90uwJz1n-rz07gfz6BXNNPNcn5iw2HIZQnQrU3EJRPQQwiA-zYjrAchLs",
-   "credit": "Manchester United"
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ8q5Wk-2i065jKRNEdILAD50kcqtc13O5qXgKm_K6QoyPWCGtIt2X5yvaj7c",
+   "credit": "BBC"
   },
   "t": {
    "pt": {
-    "name": "brighton vs manchester united",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via Manchester United."
+    "name": "brentford - crystal palace",
+    "note": "Busca em alta no Google (Argentina) — 2000+ buscas · via BBC."
    },
    "en": {
-    "name": "brighton vs manchester united",
-    "note": "Trending Google search (Mexico) — 200+ searches · via Manchester United."
+    "name": "brentford - crystal palace",
+    "note": "Trending Google search (Argentina) — 2000+ searches · via BBC."
    },
    "es": {
-    "name": "brighton vs manchester united",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Manchester United."
+    "name": "brentford - crystal palace",
+    "note": "Búsqueda en tendencia en Google (Argentina) — 2000+ búsquedas · vía BBC."
    }
   },
   "id": "tr24",
   "hue": 71
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 3,
-  "sourceUrl": "https://www.hellomagazine.com/us/943973/ricky-martin-rare-photo-four-kids/",
+  "rank": 1,
+  "sourceUrl": "https://www.reutersconnect.com/item/serie-a-as-roma-v-frosinone/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTIxOFZDUDc",
   "image": {
-   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_tVIHcRw2R26qK0AE3rAAbzytV3x_6oilpSt9YRLc6lVdpho63PfRSVdxZXQ",
-   "credit": "HELLO!"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0ASCn2h3mLicwiCG-qQ6qiknDa-5YkieoGHdlO7BOKyr_hW4xfsOd687sLPQ",
+   "credit": "Reuters Connect"
   },
   "t": {
    "pt": {
-    "name": "ricky martin",
-    "note": "Busca em alta no Google (México) — 1000+ buscas · via HELLO!."
+    "name": "roma vs frosinone",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Reuters Connect."
    },
    "en": {
-    "name": "ricky martin",
-    "note": "Trending Google search (Mexico) — 1000+ searches · via HELLO!."
+    "name": "roma vs frosinone",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Reuters Connect."
    },
    "es": {
-    "name": "ricky martin",
-    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía HELLO!."
+    "name": "roma vs frosinone",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Reuters Connect."
    }
   },
   "id": "tr25",
   "hue": 108
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 4,
-  "sourceUrl": "https://dallassportsjournal.com/marcus-sasser-dusty-may-real-opportunity-mavericks-rockets/",
+  "rank": 2,
+  "sourceUrl": "https://www.gazzetta.it/Calcio/Serie-A/Roma/02-01-2027/roma-frosinone-live-risultato-e-gol-in-diretta-serie-a.shtml",
   "image": {
-   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTpl8E_5nrm04P-MnYkIaK1f_GYbkqnfN3SxH0qkfl0m0aj9-SxT45acQosSI",
-   "credit": "Dallas Hoops Journal"
+   "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-0l7bhv7fpQngxM-8cw14h84nYpgqrOV2ILl2iu5SK3mReQwZaiDQ8dI5REQ",
+   "credit": "La Gazzetta dello Sport"
   },
   "t": {
    "pt": {
-    "name": "marcus sasser",
-    "note": "Busca em alta no Google (México) — 200+ buscas · via Dallas Hoops Journal."
+    "name": "roma - frosinone",
+    "note": "Busca em alta no Google (México) — 500+ buscas · via La Gazzetta dello Sport."
    },
    "en": {
-    "name": "marcus sasser",
-    "note": "Trending Google search (Mexico) — 200+ searches · via Dallas Hoops Journal."
+    "name": "roma - frosinone",
+    "note": "Trending Google search (Mexico) — 500+ searches · via La Gazzetta dello Sport."
    },
    "es": {
-    "name": "marcus sasser",
-    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Dallas Hoops Journal."
+    "name": "roma - frosinone",
+    "note": "Búsqueda en tendencia en Google (México) — 500+ búsquedas · vía La Gazzetta dello Sport."
    }
   },
   "id": "tr26",
   "hue": 145
  },
  {
-  "collectedAt": "2027-01-02T06:50:41.934Z",
+  "collectedAt": "2027-01-02T16:27:24.754Z",
   "kind": "topic",
   "platform": "youtube",
   "region": "MX",
-  "rank": 5,
-  "sourceUrl": "https://www.boxingnews24.com/2026/12/canelo-alvarezs-undisputed-days-are-over-because-of-osleys-iglesias/",
+  "rank": 3,
+  "sourceUrl": "https://www.sportsmole.co.uk/football/real-sociedad/preview/real-sociedad-vs-osasuna-prediction-team-news-lineups_612219.html",
   "image": {
-   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUKbRIgvXbN1Vw83MYcW8ezRzlvtHCkabF5SXCmLF3kFp4dv_uHO9H7BpOOtE",
-   "credit": "Boxing News 24"
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQotLLHxNhIGwXE4U9oNQPa25LRggYy4eCmFdW2gGKP5bl_Lr2XE9fYZbxDUms",
+   "credit": "Sports Mole"
   },
   "t": {
    "pt": {
-    "name": "canelo álvarez",
-    "note": "Busca em alta no Google (México) — 1000+ buscas · via Boxing News 24."
+    "name": "real sociedad",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Sports Mole."
    },
    "en": {
-    "name": "canelo álvarez",
-    "note": "Trending Google search (Mexico) — 1000+ searches · via Boxing News 24."
+    "name": "real sociedad",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Sports Mole."
    },
    "es": {
-    "name": "canelo álvarez",
-    "note": "Búsqueda en tendencia en Google (México) — 1000+ búsquedas · vía Boxing News 24."
+    "name": "real sociedad",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Sports Mole."
    }
   },
   "id": "tr27",
   "hue": 182
+ },
+ {
+  "collectedAt": "2027-01-02T16:27:24.754Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 4,
+  "sourceUrl": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+  "image": {
+   "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz0D1azLU7cEpRJASm_mbds7x3y8mSsNayev46wV7vrXlL95dMJk30wRgOOlE",
+   "credit": "The New York Times"
+  },
+  "t": {
+   "pt": {
+    "name": "papa león xiv",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via The New York Times."
+   },
+   "en": {
+    "name": "papa león xiv",
+    "note": "Trending Google search (Mexico) — 200+ searches · via The New York Times."
+   },
+   "es": {
+    "name": "papa león xiv",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía The New York Times."
+   }
+  },
+  "id": "tr28",
+  "hue": 219
+ },
+ {
+  "collectedAt": "2027-01-02T16:27:24.754Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 5,
+  "sourceUrl": "https://www.dailymail.com/tvshowbiz/article-16407117/Gracie-Abrams-Paul-Mescal-engaged-ring.html",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFDW2-fp-UKu6YB-C1q_IE5PaKhLPRk8qDvdKe-O17ANs4u0jJd2kRzndVWPQ",
+   "credit": "Daily Mail"
+  },
+  "t": {
+   "pt": {
+    "name": "gracie abrams",
+    "note": "Busca em alta no Google (México) — 500+ buscas · via Daily Mail."
+   },
+   "en": {
+    "name": "gracie abrams",
+    "note": "Trending Google search (Mexico) — 500+ searches · via Daily Mail."
+   },
+   "es": {
+    "name": "gracie abrams",
+    "note": "Búsqueda en tendencia en Google (México) — 500+ búsquedas · vía Daily Mail."
+   }
+  },
+  "id": "tr29",
+  "hue": 256
+ },
+ {
+  "collectedAt": "2027-01-02T16:27:24.754Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 6,
+  "sourceUrl": "https://www.sportsmole.co.uk/football/brest/ligue-1-predictions/feature/marseille-to-continue-winning-ways-saturdays-ligue-1-predictions_612301.html",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR89w2rB1SfX4EEo197zEvCXOx6Iw6yOSvIiil4mfZHoQj0rM8ic3oGPgdOCRA",
+   "credit": "Sports Mole"
+  },
+  "t": {
+   "pt": {
+    "name": "brest vs marsella",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via Sports Mole."
+   },
+   "en": {
+    "name": "brest vs marsella",
+    "note": "Trending Google search (Mexico) — 200+ searches · via Sports Mole."
+   },
+   "es": {
+    "name": "brest vs marsella",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Sports Mole."
+   }
+  },
+  "id": "tr30",
+  "hue": 293
+ },
+ {
+  "collectedAt": "2027-01-02T16:27:24.754Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 7,
+  "sourceUrl": "https://www.sportsmole.co.uk/football/barcelona/barcelona-derby/preview/espanyol-vs-barcelona-prediction-team-news-lineups_612204.html",
+  "image": {
+   "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF9e4gNXxxGC-Y4aaukkNMIrsiRL_4sDrIlqYR243E51OQt7hlMKtCDy-7pII",
+   "credit": "Sports Mole"
+  },
+  "t": {
+   "pt": {
+    "name": "barcelona vs espanyol",
+    "note": "Busca em alta no Google (México) — 200+ buscas · via Sports Mole."
+   },
+   "en": {
+    "name": "barcelona vs espanyol",
+    "note": "Trending Google search (Mexico) — 200+ searches · via Sports Mole."
+   },
+   "es": {
+    "name": "barcelona vs espanyol",
+    "note": "Búsqueda en tendencia en Google (México) — 200+ búsquedas · vía Sports Mole."
+   }
+  },
+  "id": "tr31",
+  "hue": 330
+ },
+ {
+  "collectedAt": "2027-01-02T16:27:24.754Z",
+  "kind": "topic",
+  "platform": "youtube",
+  "region": "MX",
+  "rank": 8,
+  "sourceUrl": "https://www.sportsmole.co.uk/football/torino/preview/torino-vs-venezia-prediction-team-news-lineups_612190.html",
+  "image": {
+   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ9YWgoaSdEh-xQfHbQO_JlX8HnVP5pFk96woUpItmJTKzV-8erZ-UtyULctM",
+   "credit": "Sports Mole"
+  },
+  "t": {
+   "pt": {
+    "name": "torino vs",
+    "note": "Busca em alta no Google (México) — 100+ buscas · via Sports Mole."
+   },
+   "en": {
+    "name": "torino vs",
+    "note": "Trending Google search (Mexico) — 100+ searches · via Sports Mole."
+   },
+   "es": {
+    "name": "torino vs",
+    "note": "Búsqueda en tendencia en Google (México) — 100+ búsquedas · vía Sports Mole."
+   }
+  },
+  "id": "tr32",
+  "hue": 7
  }
 ]
